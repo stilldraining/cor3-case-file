@@ -1,0 +1,54 @@
+# People first met in chapter 7, the Act 1 finale.
+type: person
+items:
+
+  - id: malkob
+    name: "Seamus Malkob"
+    aliases: [Seamus J. Malkob, Seamus Malkob, Malkob, Reverent]
+    summary: "The old \"Brother\" from Mars. At 95 he's still alive, he thinks because of the SBS4 he was given at his initiation."
+    avatar: assets/characters/seamus_j_malkob_avatar.png
+    contact: true
+    chapter: ch7
+    facts:
+      - { text: "Born Mar. 5 2156, registered on Mars. Occupancy \"Reverent\". \"Former Brother from Mars. Has a bounty on his head. Knows about SBS4.\"", src: malkob-profile }
+      - { text: "Was given SBS4 during an initiation rite on Mars, perhaps in \"The valley\". He \"ascended\"; others later died horribly.", src: malkob-chat }
+      - { text: "Fled Mars because he knew the secret, \"And probably because that secret was inside of me … It does not let me die\".", src: malkob-chat }
+      - { text: "Introduces himself as \"Reverent\" and calls you \"child\". He leads a small congregation somewhere else now.", src: malkob-chat }
+      - { text: "He's the \"old Brother\" your diary wanted to find.", src: diary-finale }
+      - { text: "His congregation \"worshipped our home planet\", Mars. The Cult of Mars may be what he left.", src: malkob-chat, inferred: true }
+    related: [sbs4, mars, the-cult, matheus, lead-compound]
+
+  - id: drake
+    name: "Francis Drake"
+    aliases: [Francis Drake]
+    summary: "CTO of Astrocrop's Martian Generational Farm, interviewed by V3 News at its opening in 2248."
+    chapter: ch7
+    facts:
+      - { text: "Called the farm \"a way to open up Terra and its aspirations to humanity\", with \"Cheap and abundant food for everyone!\".", src: v3-news }
+      - { text: "Insisted \"ALL of our technologies are safe\", then went silent for half a minute after mentioning deep-space MRE sets.", src: v3-news }
+      - { text: "Credited as \"Martian Generational Farm CTO Francis Drake\".", src: v3-news }
+    related: [astrocrop, generational-farm]
+
+  - id: albertson
+    name: "Thomas Albertson"
+    aliases: [Thomas Albertson, Albertson]
+    summary: "A CORE Arms spokesman in sales, probably the \"salesman\" your diary meant to try about the railguns."
+    avatar: assets/characters/thomas_albertson_avatar.png
+    contact: true
+    chapter: ch7
+    facts:
+      - { text: "32, Spokesman, Sales Department, CORE Arms. \"Seems arrogant. A little bit of flattery, and who knows …\"", src: albertson-profile }
+      - { text: "Found no railgun prototypes in storage, only \"something called “Gobbler”\".", src: albertson-chat }
+      - { text: "Your diary planned to talk to \"That guy, a salesman\" about Project Artemis.", src: diary, inferred: true }
+    related: [gobbler, core, lead-artemis]
+
+  - id: kirch
+    name: "Frank M. Kirch"
+    aliases: [Colonel Kirch, Kirch]
+    summary: "A colonel in the CDC who, Nordman says, made him close the Skylift case, then \"retired\"."
+    chapter: ch7
+    facts:
+      - { text: "\"I was “advised” by Colonel Kirch, who was working in CDC at that time.\"", src: nordman-chat }
+      - { text: "\"he “retired” shortly after, and I got promoted instead.\"", src: nordman-chat }
+      - { text: "OPS_Archive lists a colonel, Frank M. Kirch.", src: ops-archive, inferred: true }
+    related: [nordman, usol, skylift-incident]

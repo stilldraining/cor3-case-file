@@ -1,0 +1,25 @@
+# People first met in chapter 12.
+type: person
+items:
+
+  - id: douglas-flanders
+    name: "Douglas Flanders"
+    aliases: [Douglas Flanders, Douglas]
+    summary: "Jean's father. Important enough that the authorities should have searched hard for his daughter; he was the one they talked to."
+    chapter: ch12
+    facts:
+      - { text: "Your diary calls Jean \"the Douglas Flanders daughter\", someone the authorities would surely have searched for.", src: diary-private-club }
+      - { text: "Suzanna: \"Douglas was handling the case … Then they just kept talking to Douglas and they wouldn't listen.\"", src: suzanna-chat }
+      - { text: "Senior Executive with office E-37-4 in the Executive Administration Wing, where Jean was caught forcing a data cabinet.", src: incident-report-ir447e }
+      - { text: "Jack: \"her father is one of the main guys in USOL … He tightened his security because of that whole affair\".", src: fung-offer }
+      - { text: "Jean suspected he kept \"physical data storage off-network\" in his office.", src: int-jf-reports }
+    related: [flanders, jean-flanders, usol, jean-flanders]
+
+  - id: em
+    name: "Em"
+    aliases: [Em]
+    summary: "A woman in rags-like-second-skin who rescued Jean from guards at a station dock and brought her to the Gravers."
+    chapter: ch12
+    facts:
+      - { text: "\"Em she said I could call her\". She meets Jean again a month later at the same dock and takes her to the Gravers' wreck.", src: jeans-diary }
+    related: [gravers, jean-flanders]

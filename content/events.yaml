@@ -1,0 +1,60 @@
+type: event
+items:
+
+  - id: skylift-incident
+    name: "The Skylift incident"
+    aliases: [Day of Doom, The Day of Doom]
+    summary: "A march on the Skylift turned into a riot, then an EMP-like wave, a crash and a torn station. Officially an accident."
+    chapter: ch2
+    date: { sort: "2191", label: "2191", note: "The After Action Report is dated 2191. The handwritten account is headed 2200." }
+    facts:
+      - { text: "The march fell on \"a local holiday - day of the first colonists\".", src: rec-a3 }
+      - { text: "Witnesses describe shots from above, marchers who looked drugged, a force field, and everyone blacking out.", src: report-e }
+      - { text: "One witness stood still for three hours by his multitool, while his clothes' GPS moved.", src: report-z5815 }
+      - { text: "\"A large EMP wave (or something similar) cut through the station.\" 8 MIA, 2 KIA.", src: rec-a3 }
+      - { text: "To the marchers it was \"The Day of Doom\": \"The fight was won — but the cost was our blood.\"", src: s17k }
+      - { text: "USOL CI ruled it a power surge plus volatile gases, and classified it TOP SECRET.", src: usol-ci-2193 }
+      - { text: "Operation \"Tripe\" (also 2191) has CORE abandoning a planet and shutting down an energy corridor at the \"Sky Arch\". It may be the same event. Not stated.", src: operation-tripe, inferred: true }
+    related: [skylift, march-of-salvation, skypovski, nordman, matheus, pcf, the-cult]
+
+  - id: march-of-salvation
+    name: "The March of Salvation"
+    aliases: [March of Salvation]
+    summary: "The marchers' name for the procession on the Skylift, led in spirit by Brother Matheus."
+    chapter: ch2
+    facts:
+      - { text: "\"The 'March of Salvation' started near the old pit.\"", src: s17k }
+      - { text: "Its aim was \"to cut their lifeline\", the Skylift that powered USOL.", src: s17k }
+    related: [skylift-incident, matheus]
+
+  - id: artemis-evacuation
+    name: "The complex evacuation"
+    aliases: []
+    summary: "Simon Cain's planned escape by VTOL in 2177, with data, people and samples."
+    chapter: ch5
+    date: { sort: "2177-01-12", label: "01.12.2177" }
+    facts:
+      - { text: "Cain \"intends\" to use 3 VTOLs. Several shuttles had already been shot down.", src: reports-2 }
+      - { text: "The radio log and the black box may record this escape, with crates sent through a sandstorm and a craft downed under fire. Not stated.", src: black-box, inferred: true }
+    related: [cain, geremy, project-artemis-term]
+
+  - id: mo2-shutdown
+    name: "MO 2 shutdown"
+    aliases: []
+    summary: "Over four months in 2178, complex MO 2 went from hibernation to the Terminus protocol."
+    chapter: ch5
+    date: { sort: "2178-02-17", label: "Feb – Jun 2178" }
+    facts:
+      - { text: "Hibernation, then critical emergency, a perimeter breach, then Terminus.", src: complex-status }
+    related: [complex-mo2, terminus-protocol]
+
+  - id: vanished-squad
+    name: "The vanished squad"
+    aliases: []
+    summary: "A 10-person squad missing since 2175. Its survivors had lost hours and memory, and some came back dead or \"in limbo\"."
+    chapter: ch0
+    date: { sort: "2201-12-05", label: "2175 – 2201" }
+    facts:
+      - { text: "Missing since 2175, questioned in 2201: 3 decayed bodies, 2 in limbo, 3 lightly wounded.", src: the-interrogation }
+      - { text: "Survivors show \"Memory loss and disorientation\", like \"all of them\".", src: the-interrogation }
+    related: [beck, blevsky, kovalsky]

@@ -1,0 +1,15 @@
+# Organisations first met in chapter 21.
+type: org
+items:
+
+  - id: cis
+    name: "CIS"
+    aliases: [CORE CIS, Core Intelligence Service, CIS Internal Affairs]
+    summary: "The Core Intelligence Service. Its agents have come to REPNODE-M7 over a possible data leak."
+    chapter: ch21
+    facts:
+      - { text: "Osiris's dossier on Chris Tong notes that CIS found no hidden agenda behind his transfer.", src: dossier-cs-tong }
+      - { text: "Tong: \"Some CORE CIS guys came to the station yesterday. They are having a meeting with local security and Council police forces.\"", src: tong-emergency }
+      - { text: "Its Internal Affairs officer believes stolen data is \"temporarily stored on one of the devices on the station's network\".", src: cis-leak-notice }
+      - { text: "Cypher+ is \"Trusted by CIS structures for legitimate decryption needs\", according to its Market description.", src: krva-bb-blueprint }
+    related: [core, gabriel-anhelicos, repnode-m7, council]

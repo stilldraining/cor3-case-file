@@ -1,0 +1,514 @@
+# Documents: every in-game file captured so far.
+# kind: image | text | video | table.  chapter: when it was uncovered (see chapters.yaml).
+# summary: one plain line, only what the document itself says.
+# points: what the document says, quoted where the wording is certain.
+# mentions: entity ids for image documents (text documents are scanned automatically).
+type: document
+items:
+
+  # ── Chapter 0 · the contract ───────────────────────────────────────────
+  - id: intro
+    title: "Opening screen"
+    file: cor3.gg intro
+    path: cor3.gg › opening screen
+    kind: text
+    chapter: ch0
+    date: { sort: "2251", label: "2251" }
+    text: "It's 2251\n\n200 years ago, humanity was able to stand at the brink of darkness, survive and reverse mutual total destruction. The organization that secretly proclaimed itself as the Core was able to gather the remnants of everything human and turn back the tide of destruction by convincing and uniting the governments of the world."
+    summary: "The game's opening text. CORE saved humanity from destruction 200 years ago and united its governments."
+    points:
+      - text: "Two centuries before 2251, humanity survived \"mutual total destruction\"."
+      - text: "The organisation \"that secretly proclaimed itself as the Core\" united the world's governments."
+
+  - id: contract
+    title: "Local copy of a contract"
+    file: contract.pdf
+    path: Desktop › contract.pdf
+    kind: image
+    chapter: ch0
+    src: assets/setup/contract.jpg
+    thumb: assets/thumbs/contract.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/0/1f71aa59f3a7d8d3d387fbefbdf19a04.jpg
+    summary: "The contract between you (the Executor) and the Handler, Aurana Strogova, who represents an unnamed third party."
+    points:
+      - text: "You are to investigate files about experiments that took place on a redacted location, from 2170 to the present."
+        quote: "experiments that took place on -redacted- from 2170 to present time"
+      - text: "You may use any means, including hiring help."
+      - text: "You may never contact the Hirer, only the Handler. Breaking this ends the contract \"and, potentially, severe bodily harm\"."
+      - text: "You should avoid using the CORIE system where possible."
+      - text: "The Hirer alone decides whether the mission succeeded. Pay is monthly, in hard currency."
+    mentions: [aurana, executor, the-hirer, corie]
+
+  - id: fromafriend
+    title: "fromafriend"
+    file: fromafriend.png
+    path: Desktop › fromafriend.png
+    kind: image
+    chapter: ch0
+    src: assets/setup/fromafriend.jpg
+    thumb: assets/thumbs/fromafriend.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/0/fromafriend.jpg
+    summary: "A photo of Earth through a porthole, burning and ringed with debris. A hand holding a small device is reflected in the glass."
+    points:
+      - text: "No text. Sender unknown beyond the file name."
+
+  - id: diary
+    title: "Personal log"
+    file: diary.txt
+    path: Desktop › diary.txt
+    kind: text
+    chapter: ch0
+    date: { sort: "2251-05-17", label: "17.05.2251" }
+    transcript: setup_diary.txt
+    summary: "Your own log. Your first day as a private investigator for \"History Unfolded\", then a later entry that sums up four leads."
+    points:
+      - text: "The contract came through a CORIE job centre. You suspect the company is \"just a shell\"."
+      - text: "The Handler said \"they think it's all connected\"."
+      - text: "The later entry lists four leads (couplings, a tainted compound, Project Artemis, a Sky Lift) and guesses \"it's all in one place\"."
+        quote: "somehow I feel like it’s all in one place"
+
+  # ── The dossier (came with the job) ────────────────────────────────────
+  - id: geological-scan
+    title: "Geological scan, grid"
+    file: Geological scan.pdf
+    path: Desktop › Documents › Geological scan.pdf
+    kind: image
+    chapter: ch0
+    date: { sort: "2168-08", label: "Aug 2168" }
+    src: assets/documents/geological_scan.jpg
+    thumb: assets/thumbs/geological_scan.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/0/3be680b950c7f717cb8218727a0af402.jpg
+    summary: "A Soyuz sector geologist's report on a deep scan that found a near-perfect 3 km ring under the surface."
+    points:
+      - text: "Andrej Makarov's crew scanned the area from low orbit with a new deep scanner called \"Kolokol\"."
+      - text: "The scan shows ore veins of unknown origin reaching into the planetary core, as dense as uranium or other dense metals."
+      - text: "The \"vein\" forms almost a perfect circle, 3 km across. Makarov suspects \"some sort of a distortion field\" rather than a mineral vein."
+      - text: "CORE forces in the area stop them sending a crew down. He suggests an unmanned solution with \"deniability\"."
+    mentions: [makarov, soyuz, core, the-ring]
+
+  - id: magnetism
+    title: "Magnetism"
+    file: Magnetism.pdf
+    path: Desktop › Documents › Magnetism.pdf
+    kind: image
+    chapter: ch0
+    date: { sort: "2172-08", label: "Aug 2172" }
+    src: assets/documents/magnetism.png
+    thumb: assets/thumbs/magnetism.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/0/99e79b18727524d608ecdbf60cd0bb64.png
+    summary: "Core Tech experiment results 195.2. Samples from a target site show gamma rays but no radiation."
+    points:
+      - text: "The author is \"… Foul\" (first name redacted), Ring 5, Core Tech."
+      - text: "All samples from the target site show gamma rays, yet there is \"no indication of any radiation\". Samples from 300 m south behaved normally."
+      - text: "\"Our brothers from ring 7\" mentioned an \"origin site\", but shared nothing else."
+      - text: "The author asks for help from other Rings and an energy-field team from the Magnetic center."
+    mentions: [foul, core, rings, magnetic-center]
+
+  - id: biofarm-revision
+    title: "Biofarm revision (meeting)"
+    file: Biofarm revision (Meeting).pdf
+    path: Desktop › Documents › Biofarm revision (Meeting).pdf
+    kind: image
+    chapter: ch0
+    date: { sort: "2183-02-15", label: "15 Feb 2183" }
+    src: assets/documents/biofarm_revision_meeting.png
+    thumb: assets/thumbs/biofarm_revision_meeting.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/0/2ff872b2212e7f9e1e9d5464394449ed.png
+    summary: "Minutes of a meeting between Astrocrop and CORE about a \"generational farm\" growing a plant from a specimen CORE supplied."
+    points:
+      - text: "Attending: Alio Corvin and Silvia Shepherd (Astrocrop planetary managers), Farhad Somrei (farm chief botanist), a redacted CORE Biotech representative, and Samantha (CORE Tech, Zvezdochka lab complex)."
+      - text: "Asked about the CMU security forces, the CORE Biotech representative says \"Those are not OUR personnel. We do not control them either\", and suggests the Magnetic center is a higher priority."
+      - text: "Somrei says the plant could feed \"the Mariner City\" and half the planet, but he has \"never seen a cellular structure like that\"."
+      - text: "Samantha says Astrocrop agreed to test the plants \"without asking questions\" in exchange for biotech research for its government on Terra."
+      - text: "Alio Corvin says \"We would need to test those foods on someone anyway\"."
+      - text: "The representative threatens to report them to the CADL and says they want no attention from the Council. Samantha's last word is that the plants \"could either save us all or doom humanity\"."
+    mentions: [corvin, shepherd, somrei, samantha, astrocrop, core, cmu, magnetic-center, mariner-city, zvezdochka, cadl, council]
+
+  - id: the-vault
+    title: "The Vault"
+    file: The Vault.pdf
+    path: Desktop › Documents › The Vault.pdf
+    kind: image
+    chapter: ch0
+    src: assets/documents/the_vault.jpg
+    thumb: assets/thumbs/the_vault.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/0/83132eb463a14f37336e53f76221c906.jpg
+    summary: "A handwritten cargo manifest for \"Train, Silver 192\", including 37 disassembled CMU drones."
+    points:
+      - text: "Cargo: 5 PRISM automated combines, 12 tons of seeds (type redacted), 40 tons of fertilizer, 37 disassembled CMU drones, 10 crates of communication equipment, 5 barrels of chemicals (\"possible leak detected\"), 10 units of heavy machinery."
+      - text: "A note by an unknown author: the drones are offline and should be disassembled, \"but why do i have a feeling im being watched?\""
+    mentions: [silver-192, cmu]
+
+  - id: the-interrogation
+    title: "The Interrogation"
+    file: The Interrogation.pdf
+    path: Desktop › Documents › The Interrogation.pdf
+    kind: image
+    chapter: ch0
+    date: { sort: "2201-12-05", label: "05.12.2201" }
+    src: assets/documents/the_interrogation.png
+    thumb: assets/thumbs/the_interrogation.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/0/e786925e20c3ed06d4596d706cd267d3.png
+    summary: "A transcript from a USOL security outpost. Major Blevsky questions Sgt. Beck about a squad that vanished on patrol."
+    points:
+      - text: "Beck heard a shrieking sound, then Alex vanished from five metres away. A voice like the Lieutenant's led them to split up."
+      - text: "Beck's chronometer showed three hours had passed, \"but I swear that the sun did not move\". He felt calm and \"purpose\", then walked out through thick fog to a monorail foundation."
+      - text: "Lt. Kovalsky reports 3 decayed bodies, 2 soldiers \"in a state of limbo\" and 3 lightly wounded, from a squad of 10, with residual radiation and \"weird\" readings on metal."
+      - text: "That squad had been missing in action since 2175, 26 years before the interrogation."
+    mentions: [blevsky, beck, kovalsky, usol, vanished-squad]
+
+  - id: experiment-1702
+    title: "Experiment 1702, L/A"
+    file: Experiment 1702.pdf
+    path: Desktop › Documents › Experiment 1702.pdf
+    kind: image
+    chapter: ch0
+    date: { sort: "2240-07", label: "July 2240" }
+    src: assets/documents/experiment_1702.jpg
+    thumb: assets/thumbs/experiment_1702.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/0/cb993ef9ffb3ee8f235cd1160e090778.jpg
+    summary: "A CORE BioTech autopsy of a specimen found about 500 m from \"the center\". It turned out to be a distorted adult human."
+    points:
+      - text: "At first it looked like a monkey-like animal. Scans showed an adult human of about 50, with organs shifted, muscles twisted and enlarged, and a brain 20% of normal size."
+      - text: "Radiation spiked at the nerve junctions, and nearby equipment hummed within a 1 m radius."
+      - text: "Senior researcher Konrad Malloy's preliminary conclusion: one of the first colonists, trapped in the area long ago and affected by \"local emanations\"."
+      - text: "He asked for the case to be given \"level 7 S\" status, restricting all documents."
+    mentions: [malloy, core]
+
+  - id: newsreel
+    title: "CCS newsreel footage"
+    file: CCS newsreel footage
+    path: Desktop › Video › CCS newsreel footage
+    kind: video
+    chapter: ch0
+    cdn: https://cdn.cor3.gg/corie/loops/0/cosmo.mp4
+    summary: "48 seconds of footage marked \"RECOVERED\". Not embedded here; opens the original."
+    points:
+      - text: "Not yet described in detail. Opens the original file (cosmo.mp4, 9.5 MB)."
+
+  # ── Chapter 1 · Nutcracker / Astrocrop ─────────────────────────────────
+  - id: broken-website-logs
+    title: "logs.txt (broken website)"
+    file: logs.txt
+    path: Desktop › broken website › logs.txt
+    kind: text
+    chapter: ch1
+    date: { sort: "2051-09-15", label: "2051-09-15", note: "As written in the log. It may be a typo for 2251." }
+    transcript: nutcracker_broken_website_logs.txt
+    summary: "Server logs from a website under attack. Brute-force logins, blocked access attempts, then failover to read-only."
+    points:
+      - text: "Repeated brute force on /login and unauthorized attempts on /admin/export and /admin/credentials, from Source IDs 655113, 882011, 117300 and 440022."
+      - text: "Source ID 440022 \"exhibits mirror-handshake pattern; verify internal routing before blocking\"."
+      - text: "The site fails over to read-only mode \"until restore\"."
+
+  # ── Chapter 2 · the Sky Lift (desktop › Reports) ───────────────────────
+  - id: r12-e
+    title: "Report GE-18 · seismic activity"
+    file: R12_E.png
+    path: Desktop › Reports › R12_E.png
+    kind: text
+    chapter: ch2
+    date: { sort: "2190-09-15", label: "15 Sept 2190" }
+    transcript: skylift_r12e_report_ge18.txt
+    summary: "An automated seismic recording at a redacted area. One minute of pulses that reach \"critical level\"."
+    points:
+      - text: "Pulses climb from MMS 2 to MMS 9 (\"damage detected\") and MMS 10 (\"critical level reached\") between 7:00 and 7:01 PM."
+      - text: "The location is redacted. Nothing in the file says it is the Sky Lift; it was filed with the Sky Lift reports."
+        inferred: true
+
+  - id: rcp78
+    title: "Report E-41 · powerline health check"
+    file: RCP78.png
+    path: Desktop › Reports › RCP78.png
+    kind: text
+    chapter: ch2
+    date: { sort: "2191-02-05", label: "05.02.2191" }
+    transcript: skylift_rcp78_report_e41.txt
+    summary: "An automated powerline check. Line C is redacted, and the Power Bridge is locked with its disconnection system stalled."
+    points:
+      - text: "Section F24: line C redacted, failure chance over 20%, engineers asked to check it manually."
+      - text: "Power Bridge, Section 01: every line redacted, connection locked, \"Automatic disconnection system: WARNING ! System stall\"."
+      - text: "The log transfer failed."
+
+  - id: rec-a3
+    title: "After Action Report · Cpt. Martin Skypovski"
+    file: REC_A3.png
+    path: Desktop › Reports › REC_A3.png
+    kind: image
+    chapter: ch2
+    date: { sort: "2191", label: "2191" }
+    src: assets/skylift/rec_a3.png
+    thumb: assets/thumbs/rec_a3.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/4/usol_aar_report.png
+    summary: "USOL CDC's report on a march at the Skylift that turned violent. Operation status, failed."
+    points:
+      - text: "Security was meant to prevent \"excesses\" at a peaceful demonstration organised by the local cult, on \"a local holiday - day of the first colonists\"."
+      - text: "Four squads (Weasel, Fulcrum, Oculus, Cerberus) guarded the Skylift entrance. On Precentor Mc Mitney's orders they carried no firearms, though almost all had a personal one."
+      - text: "When the crowd reached the entrance a negotiator was \"detained\" by the crowd and the Cerberus squad was sent in. Communications were jammed, and the squads retreated up to the docks."
+      - text: "As the ship undocked, \"a large EMP wave (or something similar) cut through the station\". A departing ship lost power and crashed into the dock, and an explosion tore off a major chunk of the station."
+      - text: "Casualties, 8 operatives missing and 2 confirmed killed."
+    mentions: [skypovski, usol, skylift, mcmitney, the-cult, skylift-incident, cdc-squads]
+
+  - id: operation-tripe
+    title: "Operation \"Tripe\""
+    file: Operation "Tripe".png
+    path: Desktop › Reports › Operation "Tripe".png
+    kind: image
+    chapter: ch2
+    date: { sort: "2191", label: "2191" }
+    src: assets/skylift/operation_tripe.png
+    thumb: assets/thumbs/operation_tripe.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/4/operation_tripe.png
+    summary: "A top-secret CORE file. Intercepted talk of abandoning a planet, a CMU unit's log, and an emergency transmission from a facility."
+    points:
+      - text: "In an intercepted conversation, someone says \"They are withdrawing. The whole planet, they are abandoning it.\" Remaining personnel are \"non essential\"; \"The Algorithm predicted that and approved.\""
+      - text: "One speaker asks \"Since when did we start to trust that machine blindly?\" and calls Farwin Duct a hypocrite \"as you are an Overseer as well\"."
+      - text: "Galahad Johnston (CMU Unit \"Delta 12\", Ring 1, Conjurer) writes that his task is to shut down \"our sacred energy transfer corridor\", or the whole planet may be destroyed. His unit heads for \"the great Sky Arch\" to switch off the secondary terminal."
+      - text: "An EMCOM crisis transmission from a facility (name redacted): AI \"gone rogue\", a reactor rerouted, then \"It's launching a shutdown pulse. Everyone BRACE.\""
+    mentions: [core, cmu, the-algorithm, duct, johnston, rings, sky-arch, emcom]
+
+  - id: report-e
+    title: "Report-E · protected witness"
+    file: Report_E.pdf
+    path: Desktop › Reports › Report_E.pdf
+    kind: image
+    chapter: ch2
+    date: { sort: "2192-02-12", label: "12 Feb 2192" }
+    src: assets/skylift/report_e.png
+    thumb: assets/thumbs/report_e.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/4/report_e.png
+    summary: "A USOL CDC officer pressures a protected witness about the Skylift march."
+    points:
+      - text: "On the plan, the witness says \"Those fuckers from PCF led the show. Or the cultists did, I do not know.\" They were told to go there and wait for something."
+      - text: "He thinks the shots came \"from somewhere above us\"; the police in front tried to negotiate."
+      - text: "He saw people walking towards the Skylift with empty eyes, \"Like fucking zombies. I think they were drugged or something.\""
+      - text: "Their hair electrified, they hit \"some sort of a force field surrounding the area\", and \"Then we all blacked out, or so I was told.\""
+      - text: "The officer notes that this witness said \"almost the same thing as the others, word for word\"."
+    mentions: [usol, pcf, the-cult, skylift, skylift-incident]
+
+  - id: report-z5815
+    title: "Report Z.5815 · the \"Engineer\""
+    file: Report, Z.5815.pdf
+    path: Desktop › Reports › Report, Z.5815.pdf
+    kind: image
+    chapter: ch2
+    date: { sort: "2192-02-14", label: "14 Feb 2192" }
+    src: assets/skylift/report_z5815.jpg
+    thumb: assets/thumbs/report_z5815.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/4/report_z.jpg
+    summary: "A second USOL CDC interrogation, this time of a witness signed in as \"Engineer\". His data doesn't match his story."
+    points:
+      - text: "John was called to the area for an \"electrical emergency\" but couldn't get through the demonstration."
+      - text: "His multitool shows he didn't move \"an inch for a total of 3 hours\", but the GPS sensors in his uniform and shoes showed movement to the south-west."
+      - text: "He says he was found \"in a deep trans\" and \"Must have been affected by something\"."
+      - text: "His gear and clothes were found near the initial power surge area, over 2 km from his work area. \"Advanced interrogation\" is suggested."
+    mentions: [john, usol, skylift-incident]
+
+  - id: usol-ci-2193
+    title: "Investigation results, USOL CDC, 2193"
+    file: Investigation results, USOL CDC, 2193
+    path: Desktop › Investigation results, USOL CDC, 2193
+    kind: text
+    chapter: ch2
+    date: { sort: "2193", label: "2193" }
+    transcript: skylift_usol_ci_report_2193.txt
+    summary: "Major Nordman of USOL CI closes the case. He blames a power surge and classifies everything as TOP SECRET."
+    points:
+      - text: "The commanding officers were \"biased and potentially corrupt\"; the events \"were not instigated but rather a coincidence of factors\"."
+      - text: "A power surge set off volatile gases in a space station's decompression chamber. The source of both is unknown."
+      - text: "CI asks for the case to be shut down immediately as TOP SECRET, staff who gave misleading information to be punished, and an honourable discharge for Officer Skypovski."
+
+  - id: sky-arc
+    title: "sky_arc.txt"
+    file: sky_arc.txt
+    path: Desktop › sky_arc.txt
+    kind: text
+    chapter: ch2
+    transcript: skylift_sky_arc.txt
+    summary: "Corrupted system notes and messages from an \"ARC\" system, much of the text replaced by symbols."
+    points:
+      - text: "The uplink keeps desyncing. A fault log lists missing identifiers \"(M7 ...?), (TS7B?)\"."
+      - text: "Someone writes \"stop sending me those manifests, they belong to the old route\"."
+      - text: "A legacy USOL authentication procedure is \"broken — DO NOT USE\"; a token line follows (not stored here)."
+      - text: "Samples are contaminated with ferric particulates, consistent with \"outer-settlement dust\". A fragment mentions rerouting \"through M^#@-02\"."
+
+  - id: s17k
+    title: "The Day of Doom"
+    file: S17K.png
+    path: Desktop › Reports › S17K.png
+    kind: image
+    chapter: ch2
+    date: { sort: "2200", label: "2200", note: "Written at the top of the page. It may be when the account was written rather than when the march happened." }
+    src: assets/skylift/s17k.jpg
+    thumb: assets/thumbs/s17k.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/4/the_day_of_doom.jpg
+    summary: "A handwritten account of the \"March of Salvation\" on the Skylift, from someone who marched."
+    points:
+      - text: "The people \"rose to cast out the Oppressors\", meaning CORE and \"those USOL pets\"."
+      - text: "The march began near \"the old pit\", where Brother Matheus \"spoke of hope, the Spirit, and the future\"."
+      - text: "Thousands moved towards \"the Haven Gateway, the great Skylift that fed USOL's power from orbit\", aiming \"to cut their lifeline\"."
+      - text: "The oppressors sealed the lifts. \"Then came the roar. Lightning tore through the tower: part of it drifted into space.\""
+      - text: "\"The fight was won — but the cost was our blood.\" Matheus survived."
+    mentions: [matheus, core, usol, skylift, skylift-incident, march-of-salvation]
+
+  # ── Chapter 3 · the couplings ──────────────────────────────────────────
+  - id: assessment-ct1702
+    title: "Assessment CT1702.3 · couplings test"
+    file: A&-!&@^@@
+    path: Desktop › A&-!&@^@@
+    kind: image
+    chapter: ch3
+    src: assets/couplings/damaged_document.jpg
+    thumb: assets/thumbs/damaged_document.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/1/damaged_document.jpg
+    summary: "A badly damaged VIIBOT report by Simon Webb on testing couplings meant for \"unmanned bipedal units\"."
+    points:
+      - text: "VIIBOT received a fresh batch from CORE Tech, to be used in \"unmanned bipedal units\", and was told to test them before production."
+      - text: "The delivery seems connected to a SOYUZ testing site. Webb asks \"Was that a mistake?\""
+      - text: "Five tests: severe degradation of the whole system's operation, extended environmental resistance, and inconsistent magnetic results. Some results are unreadable."
+      - text: "Webb calls the results \"magical\" and says he has \"never seen a material like that\". A phrase reads \"like that's a material from a sta…\", cut off by damage."
+      - text: "Bot health systems can't read the couplings, so a \"critical damage\" status lights up and shuts the whole system down. Techs say it also affects electrical grids, even insulated."
+      - text: "Staff were told to keep quiet, to avoid an international \"incident\" with SOYUZ troops."
+    mentions: [webb, viibot, core, soyuz, the-couplings]
+
+  # ── Chapter 4 · blueprints ─────────────────────────────────────────────
+  - id: blueprint-m-vi571
+    title: "Blueprint M-VI571 · DSI-15 \"Daisy\""
+    file: Blueprint @*^#5^$
+    path: Desktop › BluePrints › Blueprint @*^#5^$
+    kind: image
+    chapter: ch4
+    date: { sort: "2195-08-23", label: "23 Aug 2195" }
+    src: assets/blueprints/blueprint_m-vi571.png
+    thumb: assets/thumbs/blueprint_m-vi571.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/3/files/10f7dff55ab32a3e1341e66d5f6e6277.png
+    summary: "A CORE Arms technical drawing of a prototype called DSI-15 \"Daisy\"."
+    points:
+      - text: "Project field partly obscured (\"A…\"). Prototype: DSI-15 \"Daisy\". Blueprint number M-VI571."
+      - text: "Length 2000 mm, diameter 410 mm, velocity 1500 m/s, scale 1:100. Designed by CORE Arms."
+    mentions: [daisy, core]
+
+  # ── Chapter 5 · Project Artemis ────────────────────────────────────────
+  - id: project-artemis
+    title: "Project Artemis"
+    file: Project Artemis.pdf
+    path: Desktop › Artemis › Project Artemis.pdf
+    kind: image
+    chapter: ch5
+    date: { sort: "2150", label: "2150s – present" }
+    src: assets/artemis/project_artemis.jpg
+    thumb: assets/thumbs/project_artemis.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/3/artemis/11f11a379d28540fda414b2e18d35ecc.jpg
+    summary: "A top-secret CORE brief on Project Artemis, an orbital weapons programme disguised as asteroid defence."
+    points:
+      - text: "Founded in the 2150s \"as a matter of controlling the freshly found colonies\", disguised as an \"asteroid defence\" program with missile platforms in orbit."
+      - text: "Advances in \"NIC energy storage technology\" let CORE Arms propose railguns for ships and orbital platforms. Development started in the late 2160s, with R&D sites on Terra, Luna and Mars."
+      - text: "The sites stopped sharing information and became \"fully autonomous\". The main goal was materials durable enough for the cannons and ammunition."
+      - text: "Several centres were lost to failed experiments, pirate raids and terrorist attacks. The project was mothballed in the early 2210s."
+      - text: "It was revived \"due to resurfacing of the information from the [redacted] complex, which was considered lost during the 2180's\"."
+      - text: "The LRMD \"is a direct descendant from the Artemis project\", arming Council ships against pirates."
+    mentions: [project-artemis-term, core, lrmd, council, terra, luna, mars]
+
+  - id: reports-1
+    title: "Reports 1/2"
+    file: Reports 1.pdf
+    path: Desktop › Artemis › Reports 1.pdf
+    kind: image
+    chapter: ch5
+    date: { sort: "2174-08-18", label: "2174 – 2175" }
+    src: assets/artemis/reports_1.jpg
+    thumb: assets/thumbs/reports_1.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/3/artemis/7a11fcf2442e1a75f29f4bb13822282a.jpg
+    summary: "Three reports from Simon Cain, a complex controller, to Faux Chaplin, warning that his complex is in danger."
+    points:
+      - text: "08.18.2174, the complex is \"endangered\". Results are too valuable to transmit, so they should go into \"the local data vault\" and be physically moved off the planet."
+      - text: "02.12.2175, the local government can't contain an uprising. The complex is updating its defences and drone programming."
+      - text: "03.19.2175, materials in the latest shipment \"seem to be unstable\". A sample exploded during an \"emitting test\", wounding 5. Doctor Canti thinks they'll manage."
+    mentions: [cain, chaplin, canti, rings]
+
+  - id: reports-2
+    title: "Reports 2/2"
+    file: Reports 2.pdf
+    path: Desktop › Artemis › Reports 2.pdf
+    kind: image
+    chapter: ch5
+    date: { sort: "2176-05-20", label: "2176 – 2177" }
+    src: assets/artemis/reports_2.png
+    thumb: assets/thumbs/reports_2.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/3/artemis/d228fbbfe4a7ba408e90a04a643f9f92.png
+    summary: "Cain's last two reports. Communications are cut, the supplies stop, and he orders an evacuation."
+    points:
+      - text: "05.20.2176, clashes between USOL forces and a redacted group nearby. Communications are shut down to avoid detection; the line to the main hub is cut."
+      - text: "A redacted \"center\" keeps delivering \"irradiated materials\"."
+      - text: "01.12.2177, the materials stopped two months earlier. Cain \"intends\" to use 3 VTOLs to evacuate data, personnel and samples, though \"several shuttles have been shot down\"."
+      - text: "\"This research … it can change CORE's future. Project Artemis would be fully restored.\""
+    mentions: [cain, chaplin, usol, core, project-artemis-term, artemis-evacuation]
+
+  - id: complex-status
+    title: "Complex status"
+    file: Complex status.pdf
+    path: Desktop › Artemis › Complex status.pdf
+    kind: image
+    chapter: ch5
+    date: { sort: "2178-02-17", label: "Feb – Jun 2178" }
+    src: assets/artemis/complex_status.jpg
+    thumb: assets/thumbs/complex_status.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/3/artemis/d8b38b3a00838adbb0c130501687ed1c.jpg
+    summary: "Automated status messages from an outpost (name redacted) that nobody receives, as R'n'D complex MO 2 shuts itself down."
+    points:
+      - text: "02.17.2178, \"R'N'D complex MO 2\" enters hibernation. Personnel are moved to a safe bunker with supplies for 360 days. \"Extraction required.\""
+      - text: "03.21.2178, critical emergency. Entry points sealed, critical chemical hazards outside, radiation rising."
+      - text: "04.28.2178, seismic activity. Outer perimeter breached."
+      - text: "06.12.2178, inner perimeter breached and intrusion attempts. \"Terminus protocole initiated. Personnel pacified to prevent data leaks. All data uploaded to a secure vault.\""
+    mentions: [complex-mo2, terminus-protocol, mo2-shutdown]
+
+  - id: radio-log
+    title: "Radio communication log"
+    file: RADIO COMMUNICATION LOG.pdf
+    path: Desktop › Artemis › RADIO COMMUNICATION LOG.pdf
+    kind: text
+    chapter: ch5
+    transcript: artemis_radio_communication_log.txt
+    summary: "Two recovered radio clips (41% integrity). Simon sends a pilot off with crates, then calls for help that never comes."
+    points:
+      - text: "Simon sends the pilot to take the crates to \"the station\" through a sandstorm, flying low then climbing fast to avoid being shot down. Two more VTOLs are waiting."
+      - text: "Later, on the EMCOM emergency frequency, Simon calls from a \"CORE … outpost\" with no answer. The other speaker says they must seal the complex."
+      - text: "Simon curses the storm and \"fucking terraformers\"."
+
+  - id: black-box
+    title: "Black box recovery"
+    file: Black Box.pdf
+    path: Desktop › Artemis › Black Box.pdf
+    kind: text
+    chapter: ch5
+    transcript: artemis_black_box.txt
+    summary: "A recovered flight recorder (18% integrity). A low-flying crew under target lock dumps cargo before the craft explodes."
+    points:
+      - text: "The pilots are too low and being targeted. They debate dropping a five-ton cargo that \"may blow the whole area up\"."
+      - text: "They drop two crates through the ramp. The craft is hit, pilot Geremy stops answering, then a second impact and full system loss."
+
+  # ── Chapter 6 · the manifest (current) ─────────────────────────────────
+  - id: cargo-manifest
+    title: "cargo_manifest.txt"
+    file: cargo_manifest.txt
+    path: Desktop › manifests › cargo_manifest.txt
+    kind: table
+    chapter: ch6
+    date: { sort: "2185", label: "2185 – 2192" }
+    transcript: now_cargo_manifest.txt
+    summary: "Aurana's corrupted cargo manifest. 37 shipments with garbled ship names, and the origin, destination and captain are unreadable on every one."
+    points:
+      - text: "Each entry has a date, a garbled ship name, a registry ID (two are blank) and a cargo list. Origin, destination and captain read \"-corrupt-\" throughout."
+      - text: "Cargo ranges from scanners and reactor coils to \"Encrypted research samples, bio-containment cylinders (HIGH RISK)\" and \"Sealed fluid modules (BIOHAZARD WARNING)\"."
+    mentions: [aurana]
+
+  - id: ops-archive
+    title: "OPS_Archive.txt"
+    file: OPS_Archive.txt
+    path: Desktop › Reports › OPS_Archive.txt
+    kind: text
+    chapter: ch6
+    transcript: now_ops_archive.txt
+    summary: "A registry of 17 personnel \"submitted through automated reporting systems\". No unit or context is given."
+    points:
+      - text: "Ranks run from privates to a colonel, Frank M. Kirch. Maj. Augustus Nordman, who closed the Sky Lift case, is on the list."

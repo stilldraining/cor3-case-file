@@ -1,0 +1,17 @@
+# Objects first met in chapter 19.
+type: object
+items:
+
+  - id: fetcher-242
+    name: "Fetcher_242"
+    aliases: [Fetcher_242, Fetcher 2 AMR, Fetcher 2, cargo robot]
+    summary: "The Silver Odyssey's damaged cargo-hold logistics robot, a Fetcher 2 AMR. Its normal commands fail with P0A80, but a debug mode lets you drive it by hand."
+    chapter: ch19
+    facts:
+      - { text: "Damaged drive pods and a dented battery pack; error P0A80. Charlie couldn't fix it.", src: cargo-hold-report }
+      - { text: "\"Model - Fetcher 2 AMR [5B92] · Manufacturer - Rostov Dynamic · Software - I35-2443\".", src: fetcher-session }
+      - { text: "Debug mode, unlocked with a four-field terminal hack, opens f2_manual_test.", src: fetcher-session }
+      - { text: "By hand it can identify, load and place the hold's 58 containers. Loading and carrying drain its weak battery, from 21% at the start.", src: fetcher-cargo-hold }
+      - { text: "Two sessions left 49 of the 58 containers next to an aisle, enough for the cleaner bot to find the data storage.", src: cargo-deck-search }
+      - { text: "A third session named 55 of the 58, and a fourth named the last three. Naming them all brought nothing new.", src: fetcher-cargo-hold }
+    related: [cleaner-bot, silver-odyssey, charlie]

@@ -1,0 +1,49 @@
+# People, places and objects first met in chapter 8, the start of Act 2.
+type: person
+items:
+
+  - id: semakin
+    name: "Vladimir Semakin"
+    aliases: [Vladimir Semakin, Semakin]
+    summary: "A stranger who contacts you over an encrypted channel on the ship and asks for help with a missing-person case from Luna."
+    avatar: assets/characters/vladimir_semakin_avatar.webp
+    contact: true
+    chapter: ch8
+    facts:
+      - { text: "Added you himself, through an encrypted channel, right after the reader was repaired.", src: semakin-chat }
+      - { text: "Sent the police report and the search party report: \"a case I need your help with\".", src: semakin-chat }
+      - { text: "The witness in that report heard a stranger shout \"VLADIMIR - WE HAVE A CRIMINAL\". It may be this Vladimir. Nothing says so.", src: police-report, inferred: true }
+      - { text: "His profile: 54, \"Garbage Disposal Manager\", self-employed, no permanent registration. The report's witness was a 54-year-old garbage disposal manager, so he is the witness.", src: advisor-profiles }
+      - { text: "Once you'd looked everyone up he sent an access code for the full investigation file, then asked you to find \"the girl, or that monster\": \"I know her parents, they are the good guys, and they need closure.\"", src: semakin-code }
+      - { text: "Your diary: \"I feel that Vladimir is also not telling me everything either.\"", src: diary-ghost-site }
+      - { text: "Jack Fung: \"He works for an organization that has been monitoring those PMC's and me personally for several months … he was either CORE or an affiliate.\" Look up \"Operation Aquarium\".", src: fung-chat }
+      - { text: "Signed the 2231 Technofreedom manifesto: \"WE ARE: TIMUR, ZURHA, VLADIMIR AND HAROLD.\" PALIMPSEST: \"Operation Aquarium is connected to the name you mentioned.\"", src: manifest-technofreedom }
+      - { text: "Admits it: \"Have you heard of Osiris corporation? I am one of its members, something close to a mix of special agent and an HR.\" His job is \"to find prominent individuals and offer them a job in our organization.\"", src: vladimir-osiris }
+      - { text: "Calls Technofreedom \"a cover up to acquire the AI prototype and replace it with something much simpler … It was not our fault but nevertheless it burdens me even now.\"", src: vladimir-osiris }
+      - { text: "Says he knew Jack from before: \"we recognized each other when we met near that launch site … we worked for the competing organizations\".", src: vladimir-osiris }
+      - { text: "His \"one more thing\": the search for Jean was \"an introduction and an invitation. Now you know whom you are working for\". Jean is Aurana, your Handler.", src: vladimir-aurana }
+      - { text: "\"There is no black and white in our universe.\" \"We will provide you with the missions, but the choice is always yours.\"", src: vladimir-aurana }
+      - { text: "Your log: \"Something tells me that he is not Vladimir at all.\"", src: personal-log-flight }
+    related: [police-report, search-party-report, launch-site, luna, jean-flanders, fung, operation-aquarium, osiris, technofreedom, aurana]
+
+  - id: flanders
+    name: "Suzanna Flanders"
+    aliases: [Suzanna Flanders]
+    summary: "The mother, 64, who reported her 28-year-old daughter missing on Luna in August 2250."
+    chapter: ch8
+    facts:
+      - { text: "Says her daughter went with her boyfriend to the nearest spaceport \"for a spin\" and never came back.", src: police-report }
+      - { text: "General Manager at EXAR-SOLIS, 64.", src: advisor-profiles }
+      - { text: "Unofficially told her daughter's DNA was on barrels of acid.", src: investigation-result }
+      - { text: "Hostile at first, then: the police \"barely went into her room\" and only listened to Douglas. She sends you Jean's diary: \"Please, just bring her home\".", src: suzanna-chat }
+    related: [police-report, launch-site, jean-flanders, exar-solis, douglas-flanders]
+
+  - id: mcmaffee
+    name: "Sergeant McMaffee"
+    aliases: [McMaffee, Sergeant McMaffee]
+    summary: "The council security sergeant at CSPS station 3 who wrote up the missing-person report."
+    chapter: ch8
+    facts:
+      - { text: "\"Report by Sergeant McMaffee, stationed : [REDACTED], CSPS station 3 (council security patrol station).\"", src: police-report }
+      - { text: "Requested a search warrant for the PMC launch site.", src: police-report }
+    related: [council, police-report]

@@ -1,0 +1,14 @@
+# Objects first met in chapter 16.
+type: object
+items:
+
+  - id: passhack
+    name: "passhack.exe"
+    aliases: [passhack.exe, passhack]
+    summary: "PALIMPSEST's brute-force password solver, \"tuned for private nodes\" like Jean's jj_private. It takes about four hours."
+    chapter: ch16
+    facts:
+      - { text: "\"It is a relatively simple program. But we optimized it specifically for private server authentication patterns.\"", src: unknown-archive }
+      - { text: "\"Run it, enter the server address, and let it work.\" \"Expect several hours.\"", src: unknown-archive }
+      - { text: "Started on jj_private at 01:58 with a countdown of just under four hours.", src: passhack-run }
+    related: [palimpsest, jj-private]

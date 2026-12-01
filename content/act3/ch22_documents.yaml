@@ -1,0 +1,169 @@
+# Documents from chapter 22: the Martian Silence quest begins, played 2026-11-29 18:29 – 2026-11-30 12:46.
+type: document
+items:
+
+  - id: n2ecp-breach
+    title: "RM7-N2ECP: breached"
+    file: SAI Terminal
+    path: Network map › RM7-N2ECP › Login
+    kind: text
+    chapter: ch22
+    summary: "The UNO CPU lifts both programs enough to hack RM7-N2ECP. Inside are routine files, a white list and one letter. A further server, RM7-N2L2, appears beyond it."
+    points:
+      - text: "Fitting the UNO 6.651 CPU: frequency 12.7 GHz (was 7.2), 6 cores (was 8), vulnerability 10. The PSU ends up at its full 2 kW."
+        hint: true
+      - text: "Fit hardware with the system off: Loadout › POWER ON toggles it, then CHANGE the part, then power on again."
+        hint: true
+      - text: "Cypher+ and Porter-lite don't fit together (not enough GPU power), so uninstall one to install the other. With the UNO, Cypher+ decrypts at 15 and Porter-lite hacks at 12."
+        hint: true
+      - text: "Hacking is another ICE WALL Break, with a 9-glyph target and about 90 seconds. For this shape the anchor was the bottom-row cell straight below the top glyph."
+        hint: true
+      - text: "Afterwards Active Access shows \"By Hack\", and the server's Summary gives cluster \"REPNODE-M7 North\"."
+      - text: "Files: routine .dat, .bin, .zip and backup files, plus Valeriani_TM_Ozren_Navratil_request_3.odt. Logs: routine service messages. Transit Access: a White List of addresses."
+      - text: "A new link leads north to RM7-N2L2, CEDRT public, owner COR3, defence 13."
+    mentions: [rm7-n2ecp, rm7-n2l2, cedrt]
+
+  - id: valeriani-request
+    title: "Valeriani_TM_Ozren_Navratil_request_3.odt"
+    file: Valeriani_TM_Ozren_Navratil_request_3.odt
+    path: "RM7-N2ECP › Files › Valeriani_TM_Ozren_Navratil_request_3.odt"
+    kind: text
+    chapter: ch22
+    transcript: act3_valeriani_request.txt
+    summary: "A third, formal request from the Valeriani Foundation to REPNODE-M7's port authority for a private comlink channel to the Mars surface. The earlier ones went unanswered."
+    points:
+      - text: "Letterhead: \"Valeriani Foundation inc\", \"Terra Matter\". From Ozren Navratil, \"Caretaker of the Valeriani Foundation inc\", to the \"COR3 Port Authority, REPNODE M7 Space Station\"."
+      - text: "\"Previous correspondences having met with silence, this Fund deems the absence of reply as a tacit declination.\""
+      - text: "The Fund offers to pay all costs \"and to render such donations as may be deemed fitting\"."
+      - text: "It wants \"a dedicated comlink channel with the Mars surface, to serve the purposes of our Dynasty alone\", as \"a gesture of amity toward the Valeriani bloodline\"."
+      - text: "Signed with Navratil's Freel code, which lets you contact him. The code is different for each player."
+        hint: true
+    mentions: [ozren-navratil, valeriani-foundation, terra-mater, mars, repnode-m7]
+
+  - id: codex-private-matters
+    title: "Codex: Martian Silence › Private Matters"
+    file: Codex
+    path: "Codex › Martian Silence › 1: Private Matters"
+    kind: text
+    chapter: ch22
+    summary: "A new Codex category, Martian Silence, opens with the Valeriani letter and your note on it: Navratil wants a link to Mars too."
+    points:
+      - text: "\"Looks like I'm not the only one trying to find a commlink the surface.\""
+      - text: "\"He's after a link to Mars, same as me. Might be worth reaching out, by using his Freel Code. Could be a shortcut to what I'm after.\""
+        hint: true
+    mentions: [ozren-navratil, mars]
+
+  - id: navratil-chat
+    title: "Messenger: Ozren Navratil"
+    file: Messenger
+    path: "Messenger › Ozren Navratil"
+    kind: text
+    chapter: ch22
+    transcript: act3_navratil_chat.txt
+    summary: "You contact Navratil, posing as a freelance private detective. He wanted passage to Mariner City, which you can't offer. When you say a comlink may still be possible, he tells you about a CEDRT administrator who took his money a week ago and vanished: Garrett Sloane."
+    points:
+      - text: "Messenger › \"+ Add contact [freel code]\" takes a 6-digit Freel code. The game answers \"PERSON FOUND\", \"The request has been sent\", and the person joins your Freels list."
+        hint: true
+      - text: "Every reply had a single choice."
+        hint: true
+      - text: "Navratil: \"Can you deliver me to Mariner City and return me safely?\" You: \"Mars is locked down. Total isolation.\""
+      - text: "\"I heard that precise sentiment from a CEDRT administrator approximately one week ago. He accepted payment in advance and evaporated after two sols. I am inclined to believe it wasn't just a swindle.\""
+      - text: "\"If your abilities at rifling through CEDRT servers are as advertised, you may attempt to trace him. But expect no advance payment. His name is Garrett Sloane.\""
+    mentions: [ozren-navratil, garrett-sloane, cedrt, mars]
+
+  - id: codex-sloane-lead
+    title: "Codex: Personal Log, Garrett Sloane lead"
+    file: Codex
+    path: "Codex › Martian Silence › 1: Private Matters › Personal Log — Garrett Sloane lead"
+    kind: text
+    chapter: ch22
+    summary: "After the chat, your personal log takes up the new lead: find traces of Garrett Sloane on the CEDRT servers."
+    points:
+      - text: "\"Ozren isn't the easiest person to talk to. Cold. Haughty. But I managed to strike a deal.\""
+      - text: "\"Apparently Ozren hired him to secure a comm link with Mars, and the guy vanished. Took the payment and disappeared two sols later.\""
+      - text: "\"Now I need to dig through the CEDRT servers. There should be traces of him there - logs, access records, something.\""
+        hint: true
+    mentions: [ozren-navratil, garrett-sloane, cedrt]
+
+  - id: sloane-search
+    title: "Looking for Garrett Sloane"
+    file: SAI Terminal
+    path: "Network map › CEDRT servers"
+    kind: text
+    chapter: ch22
+    summary: "A first sweep for Sloane finds nothing. Four more CEDRT servers fall to Porter-lite, but their logs and files hold no trace of him, and CORIE has no record of the name."
+    points:
+      - text: "Hacked: RM7-E1L5 and RM7-S4L4 (CEDRT public, defence 5), RM7-E1SCP (CEDRT private, defence 12) and RM7-S4L1 (CEDRT public, cluster \"REPNODE-M7 South\", defence 12). Their logs are routine."
+      - text: "Still out of reach at hack power 12: RM7-N2L2 and RM7-S4WCP (CEDRT private), both defence 13."
+        hint: true
+      - text: "CORIE DATABASE answers \"PERSON Garrett Sloane\" with \"NO SUCH PERSON\" and \"FILE Sloane\" with \"NO SUCH FILE\". Each lookup uses one of 10 requests, which reset every few hours."
+        hint: true
+      - text: "CORIE's input line and the Freel code field only take real key presses; pasted or inserted text doesn't register."
+        hint: true
+      - text: "Every server's Files tab has an empty \"Search Tools\" panel (\"Search for valuables\"). The Market sells a search program, Seeker-IV v0.6, for 10,580 credits."
+        hint: true
+      - text: "An ICE WALL target can fit in two places at once. Either one is accepted, so place the first full match straight away instead of waiting."
+        hint: true
+    mentions: [garrett-sloane, cedrt, rm7-n2l2]
+
+  - id: sw12-sec-report
+    title: "sw12_Sec_Report_2341245.txt"
+    file: sw12_Sec_Report_2341245.txt
+    path: "RM7-E1SCP › Files › sw12_Sec_Report_2341245.txt"
+    kind: text
+    chapter: ch22
+    transcript: act3_sw12_sec_report.txt
+    summary: "A closed security investigation whose only evidence is a seized line of \"banned religious text\". Its numbers point to a hidden server."
+    points:
+      - text: "\"Investigation 2341245 is declared closed due to a lack of further progress.\" Signed \"Officer Manuel J.\""
+      - text: "\"... the elder of the Fifty and Five Keys did gather the multitude, making fifty and two souls in the Valley of Sorrow for the eighth time ... for the Fourth Seal shall summon the Tide of Change.\""
+      - text: "Read the numbers in the verse in order, counting \"the void\" as zero, and they form a station IP. Searching it on the Network Map reveals a hidden server."
+        hint: true
+    mentions: [d4rk-network]
+
+  - id: d4rk-servers
+    title: "The D4RK servers"
+    file: Network Map
+    path: "Network map › search by IP"
+    kind: text
+    chapter: ch22
+    summary: "The IP hidden in the security report opens a separate network of unowned servers labelled D4RK, linked from RM7-E1SCP. All of them are far beyond your hacking tool."
+    points:
+      - text: "D4RK RM7CE: public, server type \"D4RK T4\", no faction, cluster or owner, defence 15. Linked from RM7-E1SCP."
+      - text: "Connecting to it shows two more: D4RK RM7MI (D4RK T4, defence 15) and D4RK 2IV2 (restricted, type \"D4RK 2IV\", defence 22)."
+      - text: "Their addresses sit in a different range from the station's CEDRT servers."
+      - text: "Later a fourth appears, D4RK RM7EG (public, D4RK T4, defence 15), linked from RM7MI."
+      - text: "Connecting to RM7EG reveals B43274N: a private server of type \"D4RK/B1N\", defence 8, in yet another address range. Porter-lite only hacks CEDRT public and private servers, so it offers no hack tool here."
+        hint: true
+    mentions: [d4rk-network, sw12-sec-report, d4rk-market]
+
+  - id: d4rk-market
+    title: "The D4RK RM7MI Market"
+    file: Market
+    path: "Network map › D4RK RM7MI › Connect › Market"
+    kind: text
+    chapter: ch22
+    summary: "D4RK RM7MI runs its own Market with its own reputation (CRL). It sells server access, stronger hardware and a search tool that works on D4RK servers as well as CEDRT ones."
+    points:
+      - text: "After Connect, a small Market button sits beside Login. The account starts at CRL 1.0."
+        hint: true
+      - text: "Access: RM7-N2ECP transit access for 4 hours, 650 CR (CRL 1.0); SAI access to RM7-W3NCP until reset, 2,990 CR (needs CRL 2.0). RM7-W3NCP is not on your map."
+      - text: "Hardware (CRL 2.0): CPU Hex Lattice 14+ (14.6 GHz, 6 cores) 28,340 CR; RAM X-Vault 6-54 Spec (8 TB) 32,435 CR."
+      - text: "Software: L8K TRG 02, a SEARCH tool (power 7/28) for CEDRT, D4RK, SOYUZ public and USOL servers, 23,790 CR (CRL 1.0)."
+      - text: "Its Job tab lists the same jobs as the Home Market."
+      - text: "The fan wiki says D4RK reputation unlocks better jobs, some granting access to D4RK servers, and later the H0pp3r hack tool."
+        hint: true
+    mentions: [d4rk-network]
+
+  - id: palimpsest-cipher-image
+    title: "cufgu ab ginhu Koute.png"
+    file: cufgu ab ginhu Koute.png
+    path: "RM7-S4L4 › Files › cufgu ab ginhu Koute.png"
+    kind: text
+    chapter: ch22
+    summary: "An image of several paragraphs in an unknown script. The Codex files it under a new folder, Black Ledger, and you recognise the cipher as PALIMPSEST's."
+    points:
+      - text: "Codex › Entry 3 › Black Ledger › Personal Log — PALIMPSEST cipher: \"Familiar language. If I remember correctly, this cipher was used by the PALIMPSEST weirdos. I should contact them. Maybe they have work for me.\""
+        hint: true
+      - text: "The same server holds an audio file, Co4_T0ALL_651_e23.wav, downloaded but not yet played."
+    mentions: [palimpsest]

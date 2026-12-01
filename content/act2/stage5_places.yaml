@@ -1,0 +1,17 @@
+# Places first met in chapter 10.
+type: place
+items:
+
+  - id: velluto
+    name: "Velluto"
+    aliases: [Velluto, Velluto club]
+    summary: "A brothel (\"you know, with girls\") where the Vokrt boss spends his time, and where PALIMPSEST makes deliveries under PMC guard. Its owner is someone everyone seems to know."
+    chapter: ch10
+    facts:
+      - { text: "Antouan \"keeps visiting that \"Velluto\" place\". \"You know who that belongs to, right ?\" The gang think it's where he got the heist tip.", src: report-vokrt }
+      - { text: "\"I've heard they are making deliveries to the brothel now … THAT one … Velluto\", the eggheads, guarded by a PMC.", src: vokrt-dialogues }
+      - { text: "Its manager warns Anton off: \"No questions. No routes. No curiosity.\" and says the delivery was \"Handled … Professionals.\"", src: backroom-local }
+      - { text: "Has its own private server: security, suppliers, logistics, staff, incidents, correspondence, finance, archive.", src: privateclub-node }
+      - { text: "Its records: PALIMPSEST order V-7712, \"Chemical / Restricted\", escorted by a hired 5-person PMC unit, went silent in transit. Velluto chose to \"Maintain distance from escalation\".", src: velluto-files }
+      - { text: "Wrote off V-7712 as \"within acceptable parameters\", and released Emilia to \"external custody\" on a \"Private arrangement\".", src: velluto-staff }
+    related: [zonitch, voktr, palimpsest, emilia]

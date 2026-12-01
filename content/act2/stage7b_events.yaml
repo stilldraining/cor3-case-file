@@ -1,0 +1,37 @@
+# Events first met in chapter 13.
+type: event
+items:
+
+  - id: theta-9
+    name: "Convoy Theta-9"
+    aliases: [Convoy Theta-9, Theta-9]
+    summary: "A Private Club convoy rerouted into a fringe corridor and blown up, its losses \"accepted in advance\" and blamed on activists. One escort survived."
+    chapter: ch13
+    facts:
+      - { text: "Rerouted at 02:24 by A. Volker, slowed at 02:31, overridden from an executive terminal at 02:37; approvals came \"prior to reported trigger event\".", src: pc-route-auth }
+      - { text: "\"Operational risk accepted in advance of departure.\" \"Attribution strategy: external activist cell.\"", src: pc-executive }
+      - { text: "A fund for it was approved 18 minutes before the reroute; \"Projected financial gain outweighs operational loss by 14.7%.\"", src: pc-budget }
+      - { text: "Crew listed as killed by \"External Sabotage … Fringe Activist Cell. Note: One survivor excluded\".", src: pc-personnel }
+      - { text: "May be the convoy blast of incident 9912-47-L: a transport destroyed on an unregistered route in the early hours, with one survivor.", src: incident-9912, inferred: true }
+    related: [volker, markus-vale, convoy-blast, mo-chemical, private-club]
+
+  - id: moon-incident
+    name: "The Moon Incident"
+    aliases: [Moon Incident]
+    summary: "Something at Moon Outpost Delta that Private Club keeps sealed. Section 13 operators \"exceeded operational boundaries\", and were then erased or renamed."
+    chapter: ch13
+    facts:
+      - { text: "\"Moon Incident referenced in sealed annex\"; one file \"Cross-reference with Moon Incident Annex C\".", src: pc-employeesinfo }
+      - { text: "\"Section 13 operators exceeded operational boundaries. Narrative containment recommended.\"", src: pc-executive }
+      - { text: "Cleanup: \"Communication Blackout Extension: 420,000\".", src: pc-budget }
+    related: [outpost-delta, section-13]
+
+  - id: gamma-party
+    name: "The gamma party (2236)"
+    aliases: [gamma party]
+    summary: "June 5, 2236: Professor Zonge switches on the Black sun among 15 guests. All 15 are affected."
+    chapter: ch13
+    facts:
+      - { text: "\"Targeted individuals - 15, affected individuals - 15. Mission accomplished.\"", src: pc-sonne-2 }
+      - { text: "The young fell asleep, the middle-aged convulsed, the eldest went mad; \"there will be no trace leading to us\".", src: pc-sonne-3 }
+    related: [zonge, black-sun]

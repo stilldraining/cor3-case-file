@@ -1,0 +1,24 @@
+# People first met in chapter 21.
+type: person
+items:
+
+  - id: bolt
+    name: "Bolt"
+    aliases: [Bolt]
+    summary: "The first mercenary on the Market's Hire list: a universal, steady operator who fetched the TX-71 board from the Kuote outpost for you."
+    chapter: ch21
+    facts:
+      - { text: "UNIVERSAL, \"Works everywhere without penalties\"; Stable, \"Reduces chance of negative events\". Hired for 8,000 credits.", src: bolt-hire }
+      - { text: "His Kuote raid took about twenty minutes and needed no decisions from you.", src: bolt-raid }
+      - { text: "You told Aurana: \"those mercs are a decent bunch and I would love to keep them around.\"", src: aurana-raid-debrief }
+    related: [tx-71, kuote]
+
+  - id: gabriel-anhelicos
+    name: "Gabriel Anhelicos"
+    aliases: [Gabriel Anhelicos, Anhelicos]
+    summary: "A CIS Internal Affairs officer on REPNODE-M7, hunting stolen data that may be hidden on the station's network."
+    chapter: ch21
+    facts:
+      - { text: "Signs as \"CIS Internal Affairs officer - Gabriel Anhelicos\" in the CEDRT Work Chat.", src: cis-leak-notice }
+      - { text: "Asks every CORE member to report irregular files within 24 hours, without opening them.", src: cis-leak-notice }
+    related: [cis, repnode-m7]

@@ -1,0 +1,266 @@
+# Documents from chapter 7, the Act 1 finale (played 2026-11-15 and 2026-11-16).
+type: document
+items:
+
+  - id: trade-shipment-site
+    title: "Trade & Shipment Database"
+    file: trade-shipment.corie
+    path: Browser › https://trade-shipment.corie
+    kind: text
+    chapter: ch7
+    transcript: finale_trade_shipment_site.txt
+    summary: "The Council's trade and shipment registry, sent by Aurana. It opens in EMERGENCY MODE and needs a token assembled in the CORIE terminal."
+    points:
+      - text: "The auth request reads TR-SH-??-??-94D1-####, status \"Token Required\", with the hint \"Use CORIE CLI to resolve encrypted segments.\""
+      - text: "It names two terminal commands: auth_probe trade_shipment and auth_check \"ID\"."
+      - text: "A line hidden in the page source is enciphered. Each letter is shifted 6 places; it decodes to \"full command is auth_check fragment1-fragment2-fragment3\"."
+        hint: true
+      - text: "auth_probe lists eight codes; three are valid. Checked one at a time, the valid ones answer \"VALID. 1 / 3\", \"2 / 3\", \"3 / 3\", a running count rather than their positions."
+        hint: true
+      - text: "Joined in the wrong order, the three codes answer \"VALID. 1 / 1\" and the site stays locked. Only the right order answers a bare \"VALID\", and the site switches to OPERATIONAL with a Registry ID search."
+        hint: true
+    mentions: [aurana, council, corie]
+
+  - id: solaris-record
+    title: "SPI-S 'SOLARIS'"
+    file: QRS-5817-WX
+    path: Browser › trade-shipment.corie › ship › QRS-5817-WX
+    kind: text
+    chapter: ch7
+    date: { sort: "2172", label: "2172 – 2198" }
+    transcript: finale_solaris_record.txt
+    summary: "The database record for the real Solaris: built in 2172, last seen leaving REPNODE-M7 in Martian orbit in 2198, now missing in space."
+    points:
+      - text: "Built 15.11.2172 by Starprom Industries (SPI). Assigned trade lane Mars <> Venus."
+      - text: "Last known point of origin: \"REPNODE-M7 (ID=…), Martian orbit, Aug 2198\". Last known position \"-data corrupt-\". Status \"MIS (missing in space)\"."
+      - text: "The manifest lists fourteen \"Solaris\" shipments of the same cargo under different registry IDs. QRS-5817-WX returns this record. The two tried before it (PGM-1548-UH, ZLM-2259-KR) left the search hanging; the rest weren't tried."
+        hint: true
+      - text: "Searching the REPNODE-M7 ID returns a single image, a silo lid."
+    mentions: [repnode-m7, mars, cargo-manifest]
+
+  - id: silo-lid
+    title: "REPNODE-M7 search result"
+    file: (image)
+    path: Browser › trade-shipment.corie › ship › REPNODE-M7 ID
+    kind: image
+    chapter: ch7
+    src: assets/finale/repnode_m7_silo_lid.jpg
+    thumb: assets/thumbs/repnode_m7_silo_lid.jpg
+    cdn: https://cor3.gg/assets/a-DXef9zha.jpg
+    summary: "A round, armoured hatch with a star emblem, seen from above. Your diary wonders if REPNODE-M7's facility is \"a missile silo or something else\"."
+    points:
+      - text: "No text apart from a small stencil beside the star."
+      - text: "Finding it updated your diary: REPNODE is \"one of the REPENT deployment facilities\", usually CEDRT's, and the only active emergency zone is Mars."
+    mentions: [repnode-m7]
+
+  - id: diary-finale
+    title: "Personal log, the finale entries"
+    file: diary.txt
+    path: Desktop › diary.txt
+    kind: text
+    chapter: ch7
+    transcript: finale_diary_next_steps.txt
+    summary: "Three new diary entries: REPNODE-M7 is on Mars, the Brother is still alive, SBS4 was a bio weapon tested on humans, and everything leads back to Mars."
+    points:
+      - text: "\"That REPNODE is one of the REPENT deployment facilities. They usually belong to CEDRT, and I know only of one active emergency zone - Mars.\""
+      - text: "\"Seamus J. Malkob, his account shows as active. 95 years old thought … How is he even alive with a bounty on his head?\""
+      - text: "After Project Demeter: \"they have decided to test an actual bio weapon on humans.\" The open question is where it's produced and which products were affected."
+      - text: "\"Another lead, and once again it’s Mars. That place keeps its secrets tight.\""
+    mentions: [repnode-m7, malkob, mars, sbs4]
+
+  - id: malkob-profile
+    title: "CORIE Personal profile: Seamus Malkob"
+    file: PERSON Seamus Malkob
+    path: Messenger › CORIE DATABASE
+    kind: text
+    chapter: ch7
+    transcript: finale_profile_seamus_malkob.txt
+    summary: "The advisor's profile of the Brother: 95, registered on Mars, a \"Reverent\", with a bounty on his head."
+    points:
+      - text: "Born Mar. 5 2156. Registration Mars, unemployed, occupancy \"Reverent\", account active."
+      - text: "\"Former Brother from Mars. Has a bounty on his head. Knows about SBS4.\""
+    mentions: [malkob, mars, sbs4]
+
+  - id: malkob-chat
+    title: "Conversation with Seamus Malkob"
+    file: Messenger › Seamus Malkob
+    path: Messenger › Seamus Malkob
+    kind: text
+    chapter: ch7
+    transcript: finale_messenger_seamus_malkob.txt
+    summary: "The old Brother remembers an initiation rite on Mars where \"they\" tested something called SBS4. He ascended; others died horribly, and he fled."
+    points:
+      - text: "He took \"that rite of initiation\" on Mars, \"The valley?\", when he was still a Brother. The congregation worshipped their home planet."
+      - text: "\"They called it \"SBS4\". I remember dizziness, gut pain, and then nothing.\" His brothers told him he had \"ascended\"."
+      - text: "\"those people - they left straight after. They were happy. But then others started to die, horribly.\""
+      - text: "He fled Mars because he knew their secret, \"And probably because that secret was inside of me … It does not let me die, I suspect\"."
+      - text: "He doesn't know who \"they\" were. He has a small congregation elsewhere now."
+    mentions: [malkob, sbs4, mars, the-cult]
+
+  - id: demeter-document
+    title: "Project \"Demeter\": message to investors"
+    file: document
+    path: Desktop › Project "Demeter" › document
+    kind: image
+    chapter: ch7
+    date: { sort: "2182-07-07", label: "07.07.2182" }
+    src: assets/finale/demeter_document.jpg
+    thumb: assets/thumbs/demeter_document.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/-1/0de3e86ba0c29b423cb465e3f1c5d9f8.jpg
+    transcript: finale_demeter_document.txt
+    summary: "Astrocrop Biotech presents SBS4, a plant growth compound made \"with the help of Core Tech\", and plans to test it on animals and ship it around the solar system."
+    points:
+      - text: "Presented by Astrocrop Biotech, Dr. Alio Covin, 07.07.2182. The header box reads Project \"Dementer\"; the text says \"Demeter\"."
+      - text: "SBS4 is a \"Synthetic brassinosteroids Biostimulant, Version 4\". Crops treated with it grow at least 84% faster."
+        quote: "Synthetic brassinosteroids Biostimulant, Version 4, or as we call it - SBS4"
+      - text: "Made \"with the help of Core Tech\", from research \"aimed at restoration of planet Earth, or Terra\"."
+      - text: "Next: testing on live animals, hoping to raise growth rates or \"prolong their life span\". Human trials are \"not planned yet\"."
+      - text: "A vitamin solution with SBS4 is planned \"for distribution to our partners all around the solar system\"."
+    mentions: [astrocrop, sbs4, core, terra, corvin]
+
+  - id: demeter-photo
+    title: "SBS4 canister"
+    file: photo
+    path: Desktop › Project "Demeter" › photo
+    kind: image
+    chapter: ch7
+    src: assets/finale/demeter_photo.png
+    thumb: assets/thumbs/demeter_photo.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/-1/3fb198c10b6d4963e85b4dbd82b71f1b.png
+    summary: "A scuffed canister labelled \"SBS4 BIOSTIMULANT\", \"Product of MARTIAN GENERAL FARM\", with a warning tag."
+    points:
+      - text: "Labels: \"SBS4\", \"SBS4 BIOSTIMULANT\", \"Product of MARTIAN GENERAL FARM\". An orange WARNING tag with the number 5."
+    mentions: [sbs4, generational-farm, mars]
+
+  - id: v3-news
+    title: "V3 News archive"
+    file: Messenger › V3 News
+    path: Messenger › V3 News (channel 523841)
+    kind: text
+    chapter: ch7
+    date: { sort: "2248", label: "2248 – 2251" }
+    transcript: finale_v3_news_archive.txt
+    summary: "An archived news channel from Aurana's list. Its 2248 piece covers the opening of Astrocrop's Martian Generational Farm, whose CTO insists everything is safe."
+    points:
+      - text: "Aurana's team found five old channel IDs that \"might still be reachable\". The third is V3 News."
+      - text: "01.01.2248: the opening of a Generational Farm. CTO Francis Drake promises \"Cheap and abundant food for everyone!\", with technology researched \"with the help of the Core Tech\"."
+      - text: "Core had \"no comment\". Drake mentions MRE sets for deep space, then there's \"almost half a minute of sudden silence\" and \"can you cut it please?\""
+      - text: "He's credited as \"Martian Generational Farm CTO Francis Drake\"."
+      - text: "Other archived items: a Lunaz monorail engine (2248), Martian \"red timber\" furniture of doubtful origin (2248), a riot over \"Yammy flakes\" (2251), a museum rocket explosion on Luna (2251), and a new video card (2251)."
+    mentions: [astrocrop, generational-farm, drake, mars, core, aurana]
+
+  - id: v3-farm-photo
+    title: "Le ferme des générations"
+    file: (image)
+    path: Messenger › V3 News › La ferme des générations
+    kind: image
+    chapter: ch7
+    src: assets/finale/v3_news_generational_farm.jpg
+    thumb: assets/thumbs/v3_news_generational_farm.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/-1/adf10cce763ac7be4296883546be6838.jpg
+    summary: "An aerial night view of a farm complex: rows of greenhouses, a domed hub and wind turbines, captioned \"LE FERME DES GENERATIONS\"."
+    points:
+      - text: "Attached to V3 News' 2248 report on the Generational Farm's opening."
+    mentions: [generational-farm]
+
+  - id: albertson-profile
+    title: "CORIE Employee Profile: Thomas Albertson"
+    file: PERSON Thomas Albertson
+    path: Messenger › CORIE DATABASE
+    kind: text
+    chapter: ch7
+    transcript: finale_profile_thomas_albertson.txt
+    summary: "A 32-year-old CORE Arms spokesman in the sales department. The note says flattery might work."
+    points:
+      - text: "Rank Spokesman, Sales Department, CORE Arms badge, account active."
+      - text: "\"Seems arrogant. A little bit of flattery, and who knows …\""
+    mentions: [albertson, core]
+
+  - id: albertson-chat
+    title: "Conversation with Thomas Albertson"
+    file: Messenger › Thomas Albertson
+    path: Messenger › Thomas Albertson
+    kind: text
+    chapter: ch7
+    transcript: finale_messenger_thomas_albertson.txt
+    summary: "Posing as a buyer, you flatter the CORE Arms salesman into checking for railgun prototypes. There are none on record, only something called \"Gobbler\"."
+    points:
+      - text: "You ask about the railguns \"for Council Security\" and whether there are prototypes for sale."
+      - text: "\"my database says that there are no prototypes at the warehouse or anywhere in storage. Which is weird as well.\""
+      - text: "\"All I can see is something called “Gobbler”, whatever that is.\" He gets suspicious and asks who you work for."
+    mentions: [albertson, gobbler, council, lead-artemis]
+
+  - id: gobbler-image
+    title: "Gobbler"
+    file: FILE Gobbler
+    path: Messenger › CORIE DATABASE
+    kind: image
+    chapter: ch7
+    src: assets/finale/gobbler.jpg
+    thumb: assets/thumbs/gobbler.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/-1/31736d49434a6a56fccf2e20306cbb40.jpg
+    transcript: finale_file_gobbler.txt
+    summary: "The advisor's file on \"Gobbler\": an aerial view of a base with six hatches and launch-rail structures, beside a huge oval ring."
+    points:
+      - text: "No text. Left: a base in rough terrain with six round hatches, a long causeway, halls and angled rail-like structures. Right: a very large closed oval, fading into noise."
+      - text: "Aurana later calls it \"a \"Gobbler\" mining outpost\" with \"some complex inside a mountain\". Her employer found the complex but couldn't breach it."
+    mentions: [gobbler]
+
+  - id: nordman-profile
+    title: "CORIE Employee Profile: Augustus Nordman"
+    file: PERSON Augustus Nordman
+    path: Messenger › CORIE DATABASE
+    kind: text
+    chapter: ch7
+    transcript: finale_profile_augustus_nordman.txt
+    summary: "Nordman today: a retired USOL colonel, 69. The note: \"That one got promoted … might be my chance.\""
+    points:
+      - text: "Rank Colonel, age 69, occupancy retired, USOL badge."
+      - text: "\"That one got promoted … might be my chance. Talking to ex-CI is risky though …\""
+    mentions: [nordman, usol]
+
+  - id: nordman-chat
+    title: "Conversation with Augustus Nordman"
+    file: Messenger › Augustus Nordman
+    path: Messenger › Augustus Nordman
+    kind: text
+    chapter: ch7
+    transcript: finale_messenger_augustus_nordman.txt
+    summary: "The officer who closed the Skylift case says it was a setup, his \"gas\" verdict was dictated by Colonel Kirch of the CDC, and the Skylift is still standing, probably under CORE guard."
+    points:
+      - text: "\"the whole thing was a setup. Somebody did not want that Sky Lift to fall into the “wrong” hands … including USOL.\" He means the Martian one; there were \"several events\"."
+      - text: "\"My report states that it was some “gas” that blew up. But that is bullshit.\" He was \"advised\" to close the investigation."
+      - text: "\"I was “advised” by Colonel Kirch, who was working in CDC at that time.\" Kirch \"retired\" shortly after, and Nordman was promoted."
+      - text: "\"most of that Sky Lift is still in place, holding its secrets. It is probably guarded by CORE forces\"."
+      - text: "He shares a photo, \"all I have left from that time and place\", and asks never to be contacted again."
+    mentions: [nordman, kirch, skylift, skylift-incident, mars, core, usol]
+
+  - id: skylift-photo
+    title: "Nordman's Skylift photo"
+    file: skylift_photo.jpg
+    path: Messenger › Augustus Nordman
+    kind: image
+    chapter: ch7
+    src: assets/finale/skylift_photo.jpg
+    thumb: assets/thumbs/skylift_photo.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/-1/skylift_photo.jpg
+    summary: "A dark, scan-lined photo looking up at a huge disc-shaped structure on a tall pylon, both marked COR3, above a planet's surface."
+    points:
+      - text: "No caption. The COR3 logo is on the disc and down the pylon. Nordman sent it as all he kept \"from that time and place\"."
+    mentions: [skylift, core]
+
+  - id: aurana-report
+    title: "Report to Aurana"
+    file: Messenger › Aurana Strogova
+    path: Messenger › Aurana Strogova
+    kind: text
+    chapter: ch7
+    transcript: finale_messenger_aurana_report.txt
+    summary: "You present all four leads. Aurana confirms it's Mars, says you passed, pays you, and offers a spot on REPNODE-M7's maintenance crew."
+    points:
+      - text: "\"Yes we did, it's Mars, and now you know it. But … we needed to know if you were going to be helpful\"."
+      - text: "Your findings: SBS4 comes from the Generational Farm; the railguns lead to the \"Gobbler\" mining outpost, a complex inside a mountain; the Skylift needs direct access; the couplings' ship docked at REPNODE-M7."
+      - text: "Her employer had found the Gobbler complex before \"but was not able to breach it\". Direct access to the Skylift is \"impossible for now\"."
+      - text: "Reward: 1,000 CR. A \"new, extended contract\" and \"a spot on the REPNODE-M7 station as a member of the maintenance crew\"."
+      - text: "She sends a code to update your system, then asks you to buy your own ticket, \"because the money could be traced\"."
+    mentions: [aurana, the-hirer, mars, generational-farm, gobbler, skylift, repnode-m7, the-couplings, sbs4]

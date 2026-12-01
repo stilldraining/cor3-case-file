@@ -1,0 +1,174 @@
+type: org
+items:
+
+  - id: core
+    name: "CORE"
+    aliases: [CORE, Core Tech, CORE Tech, CORETECH, CoreTech, CORE BioTech, CORE Biotech, CORE biotech, CORE Arms, the Core, The Core]
+    summary: "The organisation that unified what was left of humanity. It appears through its divisions Core Tech, CORE BioTech and CORE Arms."
+    chapter: ch0
+    facts:
+      - { text: "The game's opening, \"The organization that secretly proclaimed itself as the Core was able to gather the remnants of everything human\" and unite the world's governments.", src: intro }
+      - { text: "CORE BioTech performed the Experiment 1702 autopsy (2240).", src: experiment-1702 }
+      - { text: "Core Tech ran the Magnetism experiments (2172) and supplied the couplings VIIBOT tested.", src: magnetism }
+      - { text: "CORE Arms proposed the railguns behind Project Artemis and designed the DSI-15 \"Daisy\".", src: project-artemis }
+      - { text: "CORE forces restricted access to the 3 km ring site in 2168.", src: geological-scan }
+      - { text: "Operation \"Tripe\" records CORE withdrawing from a whole planet on the Algorithm's advice.", src: operation-tripe }
+      - { text: "The Day of Doom calls CORE \"the Oppressors\" and USOL their \"pets\".", src: s17k }
+    related: [rings, cmu, the-algorithm, project-artemis-term, usol]
+
+  - id: rings
+    name: "Rings, Sages & Overseers"
+    aliases: [Ring 1, Ring 5, Ring 7, Ring 5 Sage, Ring 7 Overseer, Overseers, Overseer, Conjurer]
+    summary: "CORE's internal hierarchy. People are ranked by Ring, with titles like Sage, Overseer and Conjurer."
+    chapter: ch0
+    facts:
+      - { text: "Simon Cain is a \"Ring 5 Sage\" and Faux Chaplin a \"Ring 7 Overseer\".", src: reports-1 }
+      - { text: "Galahad Johnston is \"Ring 1, Conjurer\".", src: operation-tripe }
+      - { text: "Overseers decided the Algorithm should be trusted.", src: operation-tripe }
+      - { text: "Foul (Ring 5) refers to \"our brothers from ring 7\".", src: magnetism }
+      - { text: "Higher Ring numbers appear to be more senior (Ring 7 receives Ring 5's reports). Not stated.", src: reports-1, inferred: true }
+      - { text: "Magnus Vervortessen presents the NIC in 2100 as \"CORE Tech, Ring 5 Overseer\".", src: infinite-memory }
+      - { text: "A 2205 Perpetual Council session is presided by \"Ring 7, Mister J. S. Comtor, CADL\".", src: infinite-memory }
+    related: [core, the-algorithm]
+
+  - id: cmu
+    name: "CMU"
+    aliases: [CMU]
+    summary: "Units, drones and security forces called CMU. Who controls them is contested."
+    chapter: ch0
+    facts:
+      - { text: "Astrocrop asks about \"the CMU … security forces that you had patrolling the area\". CORE Biotech replies \"Those are not OUR personnel. We do not control them either.\"", src: biofarm-revision }
+      - { text: "Galahad Johnston serves in \"CMU Unit 'Delta 12'\", working for CORE's goals. Another unit is \"Omega 56\".", src: operation-tripe }
+      - { text: "The Vault's cargo includes \"37 disassembled CMU drones\" that the writer feels are watching.", src: the-vault }
+      - { text: "Captain Cassius Maelstrom of the Council Security Central Hub is listed under CMU.", src: advisor-profiles }
+    related: [core, johnston, maelstrom]
+
+  - id: usol
+    name: "USOL"
+    aliases: [USOL, USOL CDC, USOL CI]
+    summary: "A security and military force. Its CDC branch guarded the Skylift, and its CI branch investigated what went wrong."
+    chapter: ch0
+    facts:
+      - { text: "USOL CDC provided security at the Skylift march (Cpt. Martin Skypovski).", src: rec-a3 }
+      - { text: "USOL CI (Maj. Nordman) closed the case in 2193 and classified it TOP SECRET.", src: usol-ci-2193 }
+      - { text: "A USOL security outpost questioned survivors of a vanished squad in 2201.", src: the-interrogation }
+      - { text: "USOL forces clashed with a redacted group near Cain's complex in 2176.", src: reports-2 }
+      - { text: "Marchers call them \"those USOL pets\" of CORE.", src: s17k }
+      - { text: "Founded 2105 when old-world corporations merged \"under the leadership of Exar-Solis\". Ideal: \"maximum profit\". HQ on Luna; seat on the Perpetual Council.", src: infinite-memory }
+    related: [skypovski, nordman, core, skylift-incident, exar-solis]
+
+  - id: astrocrop
+    name: "Astrocrop"
+    aliases: [Astrocrop, ASTROCROP, Astrocorp]
+    summary: "An agricultural company that grew CORE's mystery plant on a \"generational farm\" in 2183."
+    chapter: ch0
+    facts:
+      - { text: "Two Astrocrop planetary managers, Alio Corvin and Silvia Shepherd, attended the biofarm meeting.", src: biofarm-revision }
+      - { text: "Agreed to test CORE's plants \"without asking questions\" in exchange for biotech research.", src: biofarm-revision }
+      - { text: "Astrocrop Biotech developed SBS4 under Project \"Demeter\", \"with the help of Core Tech\" (2182).", src: demeter-document }
+      - { text: "Opened a Generational Farm on Mars in 2248.", src: v3-news }
+    related: [corvin, shepherd, somrei, generational-farm]
+
+  - id: soyuz
+    name: "SOYUZ"
+    aliases: [SOYUZ, Soyuz]
+    summary: "A power with its own sector, troops and testing sites, wary of CORE."
+    chapter: ch0
+    facts:
+      - { text: "Andrej Makarov is a \"Soyuz sector geologist\".", src: geological-scan }
+      - { text: "VIIBOT's couplings seem tied to \"one of the SOYUZ testing sites\", and staff are told to keep quiet to avoid trouble with \"SOYUZ troops\".", src: assessment-ct1702 }
+      - { text: "The Free Space Alliance, declared 2124 by Starprom's CEO; the former BRICS nations, HQ on Ganymede and Europa, seat on the Perpetual Council.", src: infinite-memory }
+      - { text: "Private Club hijacked SOYUZ satellite MON-SAT 15713 to scan Enceladus; it was shot down from the ground.", src: pc-bullseye }
+      - { text: "Private Club boarded the SOYUZ patrol cruiser \"Samarra\" for data on a place called \"Camelot\"; the data was wiped.", src: pc-dark-star }
+    related: [makarov, viibot]
+
+  - id: viibot
+    name: "VIIBOT"
+    aliases: [VIIBOT, Viibot]
+    summary: "A company that tests parts for unmanned bipedal units. It ran the couplings assessment."
+    chapter: ch3
+    facts:
+      - { text: "Assessment CT1702.3 is on VIIBOT letterhead, lead investigator Simon Webb.", src: assessment-ct1702 }
+    related: [webb, the-couplings]
+
+  - id: pcf
+    name: "PCF"
+    aliases: [PCF]
+    summary: "A group a Skylift witness says may have led the march. Your diary guesses they're freedom fighters."
+    chapter: ch2
+    facts:
+      - { text: "\"Those fuckers from PCF led the show. Or the cultists did, I do not know.\"", src: report-e }
+      - { text: "\"PCF, some freedom fighters if i’m right.\"", src: diary }
+    related: [the-cult, skylift-incident]
+
+  - id: the-cult
+    name: "The Cult"
+    aliases: [local cult, cultists]
+    summary: "A local religious group that organised the Skylift march, according to USOL CDC."
+    chapter: ch2
+    facts:
+      - { text: "USOL CDC was to police \"the peaceful demonstration organized by the local cult\".", src: rec-a3 }
+      - { text: "\"Local cults and 'secret societies' have always used that day to stir discord.\"", src: rec-a3 }
+      - { text: "Brother Matheus' role in the march suggests a religious movement. Not stated as the same group.", src: s17k, inferred: true }
+      - { text: "A radio node prays to the Spirit to \"protect us from evil that comes from the skies\". It may be the same faith.", src: salvation-node, inferred: true }
+    related: [pcf, matheus, march-of-salvation]
+
+  - id: cdea
+    name: "CDEA"
+    aliases: [CDEA]
+    summary: "Named in your diary as possibly distributing the tainted compound, or being impersonated."
+    chapter: ch0
+    facts:
+      - { text: "\"It seems that shit has been distributed by CDEA, or some thugs trying to look like those.\"", src: diary }
+      - { text: "In 2247 its \"Flavius\" asteroid base held a drug lab with barrels of \"The Tantrum\". The news calls it \"one of the most famous drug cartels\".", src: additional-info }
+    related: [lead-compound, the-tantrum, flavius]
+
+  - id: history-unfolded
+    name: "History Unfolded"
+    aliases: [History Unfolded]
+    summary: "Your employer on paper. You suspect it's a shell company."
+    chapter: ch0
+    facts:
+      - { text: "\"That company is just a shell, that much is obvious\".", src: diary }
+      - { text: "Vladimir: you have been working for Osiris \"for quite some time … for one of our other agencies. History unfolded.\"", src: vladimir-osiris }
+    related: [the-hirer, executor, osiris]
+
+  - id: corie
+    name: "CORIE"
+    aliases: [CORIE]
+    summary: "The operating system and job network you work through. The contract tells you to avoid it where possible."
+    chapter: ch0
+    facts:
+      - { text: "\"The Executor should try to avoid using CORIE system where possible\".", src: contract }
+      - { text: "The contract \"came through an CORIE job center, so it's official and approved\".", src: diary }
+
+  - id: council
+    name: "The Council"
+    aliases: [the Council, Council]
+    summary: "A governing body. CORE avoids its attention, and LRMD weapons arm its ships."
+    chapter: ch0
+    facts:
+      - { text: "\"We do not want any attention from the Council\".", src: biofarm-revision }
+      - { text: "The LRMD aims to provide \"Council space ships with superior weapons\".", src: project-artemis }
+      - { text: "The Perpetual Council seats USOL, SOYUZ and Terra Mater; in 2205 it was presided by CADL's Ring 7 Comtor.", src: infinite-memory }
+      - { text: "Its Security runs patrol stations and a central hub (CSPS, CSCH); it raided the Flavius drug lab in 2247.", src: additional-info }
+      - { text: "Council police meet the CORE CIS agents who arrive on REPNODE-M7 over a leak.", src: tong-emergency }
+    related: [lrmd, maelstrom, cis]
+
+  - id: cadl
+    name: "CADL"
+    aliases: [CADL]
+    summary: "A body Astrocrop's concerns would be \"reported to\". Not explained further."
+    chapter: ch0
+    facts:
+      - { text: "\"Your concerns will be reported to the CADL. They will deal with it.\"", src: biofarm-revision }
+      - { text: "J. S. Comtor, \"Ring 7\", presides over the Perpetual Council for CADL in 2205.", src: infinite-memory }
+  - id: cdc-squads
+    name: "The four Skylift squads"
+    aliases: [Weasel, Fulcrum, Oculus, Cerberus]
+    summary: "The four USOL CDC tactical squads that guarded the Skylift during the march."
+    chapter: ch2
+    facts:
+      - { text: "\"Weasel\" (Sgt. Fussbender), the negotiation team. \"Fulcrum\" (Sgt. Southland), neutralises the most violent targets. \"Oculus\" (Sgt. Kenwood), oversight and recon. \"Cerberus\" (Sgt. Keen), the \"heavy\" squad.", src: rec-a3 }
+      - { text: "Only 5 of the 10 negotiators came back; a Fulcrum operative was \"detained\" by the crowd.", src: rec-a3 }
+    related: [usol, skypovski, skylift-incident]

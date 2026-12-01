@@ -1,0 +1,33 @@
+# People first met in chapter 20.
+type: person
+items:
+
+  - id: chris-tong
+    name: "Christopher Selm Tong"
+    aliases: [Christopher Selm Tong, Christopher Tong, Chris Tong, C.S. Tong, Chris, Tong, Mr. Tong, CiTo16, Cito16]
+    summary: "Your superior on REPNODE-M7: a CEDRT Ring 2 engineer and Overseer who builds drones, including the combat drone Mantis. He came to Mars looking for where his parents died."
+    avatar: assets/characters/chris_tong_avatar.png
+    chapter: ch20
+    facts:
+      - { text: "AN-RING 2 Engineer, rank Overseer, \"Ring Leader\" at CEDRT; 35, born 2 January 2216.", src: chris-tong-profile }
+      - { text: "\"His relatives all served the CORE, most of them in the CCS corps on Venus and Luna.\"", src: dossier-cs-tong }
+      - { text: "Asked for REPNODE-M7 \"due to some 'personal affinity with Martian tragedy'\"; CIS found no hidden agenda.", src: dossier-cs-tong }
+      - { text: "Posts drone designs as CiTo16 and keeps them on his own server, cito16-storage.corie.", src: cito16-storage }
+      - { text: "Designed the KRVA BB photo drone and, by Aurana's account, Mantis, \"one of the most efficient combat aerial drones on the market\".", src: aurana-tong-report }
+      - { text: "Writes to his sister Pamela that once he gives \"them\" the drone he will be free, and that he must find \"the place of my parent's final rest\" on Mars.", src: tong-email }
+      - { text: "Aurana wants you to befriend him: \"He could become a major asset for us — or a liability.\"", src: aurana-tong-report }
+      - { text: "On the emergency: \"I think it's just an excuse for a security check. Maybe someone fucked up somewhere … Hope it's not us.\"", src: tong-emergency }
+      - { text: "\"I used to be a modeller myself, but then... well, that's a story for another time.\"", src: tong-warmup }
+      - { text: "Sends you to check neglected mainframe servers as a warm-up; the first is EM[RM7-E2L2].", src: tong-warmup }
+    related: [pamela-flow, cedrt, repnode-m7, krva-bb, mantis, tx-71, em-rm7-e2l2]
+
+  - id: pamela-flow
+    name: "Pamela Flow"
+    aliases: [Pamela Flow, Pamela]
+    summary: "Chris Tong's sister. He begs her to join him on Mars under another name, with CEDRT credentials he will try to get her."
+    chapter: ch20
+    facts:
+      - { text: "\"I know we had our disagreements, and I have left at a terrible moment\". He calls her \"Sis\".", src: tong-email }
+      - { text: "\"if you decide to come use that name, not the real one\".", src: tong-email }
+      - { text: "Where she is now is unknown; she might be on the station.", src: aurana-tong-report }
+    related: [chris-tong, mars]

@@ -1,0 +1,367 @@
+# The story. Two parts:
+#   investigation: what you did and found, chapter by chapter, in the order you played (second person, like the diary).
+#   picture: the reconstructed history, era by era. Every paragraph cites its documents; `inferred: true` marks a
+#            connection drawn by the case file; `hint: true` hides it unless the reader turns Hints on.
+# Blocks: { p: "text", src: [doc ids], inferred?, hint? }  or  { figure: doc id, caption?: "text" }
+# keys: the entries shown in the context panel while this section is on screen.
+story:
+
+  investigation:
+
+    - id: ch0
+      title: "The contract"
+      lede: "You take a job you don't fully understand, from people you can't contact."
+      blocks:
+        - { p: "It's 2251. Two centuries earlier, humanity came back from the brink, and the organisation that called itself the Core united what was left.", src: [intro] }
+        - { p: "You've just become a private investigator for History Unfolded, a company you're fairly sure is a shell. The contract comes through a CORIE job centre and names a Handler, Aurana Strogova, who represents a third party. Your task is to dig up files on experiments from 2170 onward. You may never contact the Hirer, and you should avoid CORIE where you can.", src: [contract, diary] }
+        - { figure: contract, caption: "The contract. Pay is monthly, in hard currency; the Hirer alone decides whether you succeed." }
+        - { p: "The job comes with a dossier of six documents that span seventy years and have no obvious link. A geologist finds a 3 km ring under a planet's surface. Core Tech samples give off gamma rays but no radiation. Astrocrop agrees to grow a plant from a CORE specimen and test it on people. A squad turns up 26 years after it vanished. An autopsy finds one of the first colonists, changed beyond recognition.", src: [geological-scan, magnetism, biofarm-revision, the-vault, the-interrogation, experiment-1702] }
+        - { p: "Someone also sends you a photo of Earth on fire, through a porthole.", src: [fromafriend] }
+      keys: [aurana, the-hirer, history-unfolded, corie, core, executor]
+
+    - id: ch1
+      title: "Nutcracker / Astrocrop"
+      lede: "Your first lead runs through a forum and a company website."
+      blocks:
+        - { p: "This chapter took you through the Nutcracker forum and Astrocrop's website. Astrocrop is the company from the biofarm meeting that agreed to test CORE's plants without asking questions.", src: [biofarm-revision, diary] }
+        - { p: "A folder on your desktop called broken website holds the server logs of a site under attack: brute-force logins, blocked attempts on its admin pages, and a fall back to read-only mode.", src: [broken-website-logs] }
+        - { p: "The forum and website pages themselves aren't in the case file yet. They'll be added when you replay this chapter." }
+      keys: [astrocrop, generational-farm, cdea, lead-compound]
+
+    - id: ch2
+      title: "The Sky Lift"
+      lede: "USOL's own files describe a march on a space elevator that ended in disaster."
+      blocks:
+        - { p: "A folder of USOL CDC reports tells the story from several sides. Captain Martin Skypovski's after action report describes a peaceful march on the Skylift turning into a riot, then an EMP-like wave that crippled the station. Eight of his people went missing and two were killed.", src: [rec-a3] }
+        - { figure: rec-a3, caption: "Skypovski's after action report. Operation status, failed." }
+        - { p: "The witnesses don't add up. One heard shots from above, saw marchers walking like zombies, and remembers a force field before everyone blacked out. Another stood still for three hours by his multitool's record while the GPS in his clothes moved, and his gear turned up 2 km away.", src: [report-e, report-z5815] }
+        - { p: "A marcher's handwritten account calls it the Day of Doom. To them the Skylift was the Haven Gateway that fed USOL's power from orbit, and part of it drifted into space.", src: [s17k] }
+        - { p: "A top-secret CORE file, Operation \"Tripe\", has CORE abandoning a planet on the Algorithm's advice while a CMU unit heads for the Sky Arch to shut down an energy corridor.", src: [operation-tripe] }
+        - { p: "In 2193 USOL CI, under Major Nordman, closed the case: a power surge, volatile gases, TOP SECRET. Skypovski got an honourable discharge, and later became one of your contacts.", src: [usol-ci-2193] }
+      keys: [skypovski, nordman, skylift, skylift-incident, usol, pcf, the-cult, the-algorithm, sky-arch, lead-skylift]
+
+    - id: ch3
+      title: "The couplings"
+      lede: "A damaged report describes a material no one can explain."
+      blocks:
+        - { p: "The file on your desktop is barely legible: a VIIBOT assessment led by Simon Webb. CORE Tech had sent couplings for unmanned bipedal units, and every test failed in a different way. Systems degraded, magnetic readings made no sense, and bots reported \"critical damage\" and shut down.", src: [assessment-ct1702] }
+        - { figure: assessment-ct1702 }
+        - { p: "Webb had \"never seen a material like that\". The delivery seemed to come from a SOYUZ testing site, and staff were told to keep quiet. Webb is now one of your contacts.", src: [assessment-ct1702] }
+        - { p: "Your diary sets the next task: the couplings reached a secret complex by accident, so find the ship that carried them.", src: [diary] }
+      keys: [webb, viibot, the-couplings, soyuz, core, lead-couplings]
+
+    - id: ch4
+      title: "The blueprints"
+      lede: "CORE Arms drawings, most of them still locked."
+      blocks:
+        - { p: "Of the blueprints recovered, one is open: M-VI571, a CORE Arms prototype called DSI-15 \"Daisy\", 2 m long with a velocity of 1500 m/s, dated 2195.", src: [blueprint-m-vi571] }
+        - { figure: blueprint-m-vi571 }
+        - { p: "The others are still locked on your desktop." }
+      keys: [daisy, core, project-artemis-term]
+
+    - id: ch5
+      title: "Project Artemis"
+      lede: "A secret weapons programme, and the complex that went dark."
+      blocks:
+        - { p: "A top-secret brief explains Project Artemis. It began in the 2150s as \"asteroid defence\" cover for weapons to control the colonies, and became a railgun programme with research sites on Terra, Luna and Mars. It was mothballed in the 2210s and revived when information resurfaced from a complex lost in the 2180s. The LRMD is its descendant.", src: [project-artemis] }
+        - { figure: project-artemis }
+        - { p: "Simon Cain, a Ring 5 Sage, ran one of these complexes. His reports to the Overseer Faux Chaplin go from warning to desperation between 2174 and 2177: an uprising outside, unstable samples, irradiated materials, cut communications, and finally a plan to evacuate by VTOL.", src: [reports-1, reports-2] }
+        - { p: "Automated messages show complex MO 2 sealing itself in 2178 and ending with the Terminus protocol. A radio log and a black box record a pilot sent into a sandstorm with crates, and a crew dropping cargo under fire before they crash.", src: [complex-status, radio-log, black-box] }
+        - { p: "You reported back to Aurana." }
+      keys: [project-artemis-term, cain, chaplin, complex-mo2, terminus-protocol, lrmd, geremy, lead-artemis]
+
+    - id: ch6
+      title: "The manifest"
+      lede: "A cargo manifest arrives with every origin, destination and captain corrupted, and a personnel registry turns up beside it."
+      blocks:
+        - { p: "Aurana sent a folder called manifests. Inside is a cargo manifest of 37 shipments from 2185 to 2192, and every origin, destination and captain has been corrupted.", src: [cargo-manifest] }
+        - { p: "A personnel registry also appeared in your Reports folder. Among its 17 names is Major Augustus Nordman, the officer who buried the Skylift case.", src: [ops-archive] }
+        - { p: "Your diary's advice for the couplings still stands: find the ship.", src: [diary] }
+      keys: [aurana, nordman, the-couplings, lead-couplings]
+
+    - id: ch7
+      title: "Mars"
+      lede: "You find the ship, the Brother, the compound, the salesman and the man who buried the Skylift. Every one of them points to Mars."
+      blocks:
+        - { p: "Aurana sends you to the Council's Trade & Shipment Database. It's in emergency mode, and the token it wants has to be pieced together in the CORIE terminal from fragments.", src: [trade-shipment-site] }
+        - { p: "Once it opens, one of the manifest's many \"Solaris\" entries leads to a real ship: the SPI-S Solaris, built in 2172, trade lane Mars to Venus. It last left REPNODE-M7, a station in Martian orbit, in August 2198, and is now missing in space. The station's own ID brings up a single image, a silo lid.", src: [solaris-record, silo-lid] }
+        - { figure: silo-lid, caption: "REPNODE-M7's registry entry. Your diary: \"a missile silo or something else?\"" }
+        - { p: "Your diary places it: REPNODE is one of the REPENT deployment facilities, usually CEDRT's, and the only active emergency zone is Mars. Then it moves on to the old Brother.", src: [diary-finale] }
+        - { p: "The advisor finds him. Seamus Malkob is 95, a former Brother from Mars with a bounty on his head, and he \"Knows about SBS4\". He tells you about his initiation: \"they\" tested something called SBS4, he \"ascended\", they left happy, and then others began to die horribly. He thinks it's why he can't die.", src: [malkob-profile, malkob-chat] }
+        - { p: "The Astrocrop Archive gives up a locked folder, Project \"Demeter\". Inside is a 2182 letter to investors: SBS4, a growth stimulant made with Core Tech's help, to be tested on animals next and shipped across the solar system. The canister beside it says \"Product of MARTIAN GENERAL FARM\". Your diary calls it what it is, a bio weapon tested on humans.", src: [demeter-document, demeter-photo, diary-finale] }
+        - { figure: demeter-document }
+        - { p: "Aurana's list of old news channels leads to V3 News and its 2248 report on the opening of Astrocrop's Martian Generational Farm, where the CTO swears everything is safe.", src: [v3-news, v3-farm-photo] }
+        - { p: "For the railguns you try the salesman. Thomas Albertson of CORE Arms, flattered, checks his stock: no prototypes anywhere, only something called \"Gobbler\". Its file is an aerial view of a base with six hatches, next to an enormous oval.", src: [albertson-chat, gobbler-image] }
+        - { figure: gobbler-image }
+        - { p: "For the Skylift you find Augustus Nordman, now a retired colonel. He says the Martian Skylift was a setup, his \"gas\" verdict was dictated by Colonel Kirch of the CDC, and most of the Skylift is still standing, probably under CORE guard. He sends you a photo and asks never to hear from you again.", src: [nordman-profile, nordman-chat, skylift-photo] }
+        - { p: "You report to Aurana. \"Yes we did, it's Mars, and now you know it.\" It was a test, and you passed. She pays you 1,000 CR, has you update your system, and finds you a place on REPNODE-M7's maintenance crew. You have to buy the ticket yourself.", src: [aurana-report] }
+      keys: [repnode-m7, malkob, sbs4, albertson, gobbler, nordman, kirch, drake, mars, aurana]
+
+    - id: ch8
+      title: "The shuttle"
+      lede: "You leave for Mars with a vest, a box of junk and an old drive. On the way you fix a reader, and the drive starts to talk. So does a stranger."
+      blocks:
+        - { p: "The ticket costs you 3,500 CR. Aurana warns the KF-507 shuttle is slow and tells you to take everything you need: there's no coming back.", src: [aurana-departure] }
+        - { p: "You pack a colonial armour vest, good cover for walking through a CEDRT, a box of junk to sort on the way, and a worn uSSD drive from the shelf. Then you wake from another cursed dream on the shuttle, head pounding, and decide to fix the old disk reader to pass the time.", src: [boarding-room] }
+        - { p: "The reader chokes on the drive: damaged partition table, ECC errors, \"READER MALFUNCTION\". Its log points to CoreTech's support site, where the Core calls itself humanity's guiding hand and lists the reader's firmware.", src: [mr7-first-read, coretech-site] }
+        - { figure: mr7-first-read, caption: "The drive the reader calls \"SECRET DATA #1\"." }
+        - { p: "Repaired and then updated, the reader opens one file, EVID-CIS-MAIN-C2R1856.2, a timeline of 20 evidence fragments. Six come back: a glowing ring, a chamber in session, a glitched face, and a body-cam frame from 2027 stamped \"NO.MERCY\".", src: [evid-file, r-cache-7f2b, restored-screen] }
+        - { figure: r-cache-7f2b }
+        - { p: "Then a stranger, Vladimir Semakin, adds you over an encrypted channel. He sends two reports from Luna: a 28-year-old woman vanished near a PMC-guarded launch site, a witness saw a man open a hidden garage in a hill, and inside it searchers found her stripped car and barrels carrying several people's DNA.", src: [semakin-chat, police-report, search-party-report] }
+        - { figure: police-report }
+      keys: [aurana, mr7-reader, ussdp-78x, core, semakin, flanders, launch-site, luna]
+
+    - id: ch9
+      title: "The Tantrum"
+      lede: "A radio prayer, five profiles and a cold case. The missing woman is dead, the drug in the barrels has a name, and someone has noticed you asking."
+      blocks:
+        - { p: "The shuttle's radio finds a channel called salvation. It leads to a hidden node that wants a line of scripture finished, then plays a prayer to the Spirit, begging protection from \"evil that comes from the skies\". Two more fragments come back.", src: [salvation-node] }
+        - { p: "You look up everyone in Vladimir's case. He is the witness himself, a garbage disposal manager. The missing woman is Jean Flanders, 28, from Webb Dome; her mother is a manager at Exar-Solis. The suspect is James Fung, a PMC corporal, and the man who closed the case is Captain Maelstrom.", src: [advisor-profiles] }
+        - { p: "Satisfied, Vladimir gives you a code for the site written on the police report. The classified result is grim: Jean's DNA on barrels of acid, Fung a possible serial killer with PTSD, his employer denying he exists, case cold.", src: [investigation-result] }
+        - { figure: investigation-result }
+        - { p: "An extra file names what was in the barrels: The Tantrum, a hallucinogen last seen in a CDEA cartel lab in 2247, and a group called PALIMPEST. You know that drug. So many people died of it. As soon as you write that down, someone unknown writes to you: \"It seems you have been looking for us.\"", src: [additional-info, note-palimpest] }
+        - { p: "Along the way you open the Infinite Memory archive: the Core's \"Island\", the first NIC batteries, the founding of USOL and SOYUZ, the crash of the first Mars colony ship, and a Council cover-up chaired by a Ring 7 of CADL.", src: [infinite-memory] }
+      keys: [semakin, jean-flanders, fung, maelstrom, exar-solis, the-tantrum, palimpsest, cdea, rings]
+
+    - id: ch10
+      title: "PALIMPSEST"
+      lede: "The people behind the drug find you first. They speak in riddles, deny the killing, and send you after someone else."
+      blocks:
+        - { p: "Vladimir signs off: he'll find you himself, later. Then the Unknown contact answers your questions. PALIMPSEST don't kidnap people, \"too much drama\", but the barrels were theirs: a serum to help people \"see the Truth\", which someone else took and \"perverted\". Think about who is distributing it, they say, and where it was found.", src: [unknown-chat] }
+        - { p: "First a test. A scrambled image of nine tiles, a code word, and a terminal node that asks you to point out the one light on its star chart that only pretends to be a star. You find it, and PALIMPSEST answer with a manifesto: no map, no banner, no followers; \"PALIMPSEST will be waiting to meet you.\"", src: [cube-image, palimpsest-node, star-chart] }
+        - { figure: cube-image }
+        - { p: "Your own notes turn toward the PMCs. Then PALIMPSEST ask for a favour: one of their shipments vanished after its escort was \"deconstructed to small pieces\". They point you to a gang, the Vokrt, and its leader Anton \"Antouan\" Zonitch.", src: [note-palimpest-2, unknown-chat] }
+        - { p: "Their file on the Vokrt: someone is arming them, their leader has changed and lives at a brothel called Velluto, and they keep a private server, backroom.local. Bugged conversations add that PALIMPSEST deliver to Velluto under PMC guard, and that the gang got a tip that \"was precise\".", src: [report-vokrt, vokrt-dialogues] }
+      keys: [palimpsest, voktr, zonitch, velluto, the-tantrum, private-club, serhio]
+
+    - id: ch11
+      title: "Velluto"
+      lede: "A gang's server, a brothel's secrets, a blown-up convoy, and a door you open for someone else."
+      blocks:
+        - { p: "The number from the bugged tape opens the Vokrt server. Their old password list holds one key that isn't theirs, and Anton's private file shows the feared gang boss begging Velluto's manager to let a woman called Emilia go. The price: stay out of Velluto's business, with no questions about \"the delivery\", which professionals are handling.", src: [backroom-local] }
+        - { p: "Anton catches you and threatens you, until you say her name. He swears the Vokrt never touched the shipment (\"go against the cartel?\") and sends the police file instead.", src: [antonovich-chat] }
+        - { p: "The file is grim: a transport torn apart on an unregistered route, 48 fragments of human remains, and a charge so professional it matches no terrorist, cartel or PMC munition.", src: [incident-9912, explosives-report, dna-analysis] }
+        - { figure: dna-analysis }
+        - { p: "PALIMPSEST point you at a closed radio channel. You get into Velluto's server, then Private Club PMC's employee node, and it throws you out the moment you open the files. That was enough: \"You made a breach, we followed.\"", src: [unknown-radio, privateclub-node, unknown-breach] }
+        - { p: "Their side of the bargain: Jean Flanders's \"boyfriend\" worked for Private Club PMC and betrayed them. Start with their site.", src: [unknown-breach] }
+      keys: [zonitch, emilia, velluto, convoy-blast, private-club, palimpsest, jean-flanders]
+
+    - id: ch12
+      title: "JayJay"
+      lede: "You knock on Private Club's front door, then go to the one person who never stopped looking for Jean."
+      blocks:
+        - { p: "PALIMPSEST's token opens the route to Private Club PMC. Their site sells VIP protection and, for the right recruit, \"a new life\". You apply to join, and they say they'll be in touch.", src: [private-club-site, pc-application] }
+        - { p: "Your diary sorts the threads: Jean vanished on Private Club's ground, her boyfriend Jack worked for them, and she was \"the Douglas Flanders daughter\". So why did nobody find her? You decide to ask her mother.", src: [diary-private-club] }
+        - { p: "Suzanna Flanders nearly shuts you out, then breaks. The police barely looked at Jean's room and only talked to her father. Jean wrote as JayJay and ran with the Gravers, \"anarchists\" who go where they shouldn't. She sends you everything Jean left.", src: [suzanna-chat] }
+        - { p: "Jean's diary is a girl suffocating under a USOL dome. She stows away on a ship, is chased at a dock and pulled to safety by a woman called Em, and follows her to the Gravers in a wrecked ship. She finds a private forum, a feud with one of its members, and a fall that should have killed her.", src: [jeans-diary] }
+      keys: [jean-flanders, flanders, douglas-flanders, gravers, em, private-club]
+
+    - id: ch13
+      title: "Clearance"
+      lede: "A Graver called Daniel gets you into the PMC's archive, and it is worse than a cover-up."
+      blocks:
+        - { p: "Daniel Bailey, one of Jean's Gravers, doesn't think she's missing at all. He wants something first: MO Chemical's Harry Wells, who he says cooks drugs for drifters and leaves acid barrels for them, and whom USOL protects. You get into hwells.home, beat its firewall maze and plant the Gravers' white-list.", src: [daniel-profile, daniel-chat, hwells-home] }
+        - { p: "Daniel calls you \"one of us\" and pays with a PMC signal relay and a login for Private Club's site. Logged in, you bind four of their servers to your session and talk the system up to clearance level 3. Two more drive fragments come back, and a passenger ship, the Silver Odyssey, says hello.", src: [daniel-done, pc-nodes, silver-odyssey-msg] }
+        - { p: "The archive is a confession in spreadsheet form. A convoy, Theta-9, rerouted and overridden from an executive terminal, blown up, written off \"in advance of departure\" and blamed on activists, with one survivor rewarded \"for completing the task\". A blacksite called the Ghost Facility. A Section 13 that keeps losing people at Moon Outpost Delta and handing out new identities.", src: [pc-route-auth, pc-executive, pc-employeesinfo, pc-personnel] }
+        - { p: "MO Chemical is everywhere: a \"strategic asset\" that \"Requires Narrative Shielding\", Harry Wells on the payroll, acid shipments rerouted to private docks. And on a Graver watchlist, a subject \"JJ\", removed two weeks before a disappearance report.", src: [pc-partners, pc-legal, pc-budget, pc-employeesinfo] }
+        - { p: "At level 3 come the Schwarze Sonne files: a \"Black sun\" device meant to make people obedient, tested at a Lunar professor's party in 2236. All fifteen guests were affected; the people behind it still want it placed somewhere, \"unnoticed\".", src: [pc-sonne-1, pc-sonne-2, pc-sonne-3, pc-sonne-4, pc-sonne-supplemental] }
+      keys: [daniel-bailey, harry-wells, mo-chemical, private-club, theta-9, ghost-facility, section-13, black-sun]
+
+    - id: ch14
+      title: "Camp Vernon"
+      lede: "Private Club's last file is about Jack, and it points you to where they keep him."
+      blocks:
+        - { p: "The ghost-sites node opens Private Club's file on James \"Jack\" Fung: a decorated USOL marine on paper, a riot-squad veteran with PTSD in fact. At a \"Gargoyle\" launch site on Luna they drug him and ask two things: who he works for, and where \"that girl\" is. He says \"QQ Energy\" and doesn't know. They ship him to Camp Vernon and destroy the site.", src: [ghostsites-node, pc-ghost-site] }
+        - { p: "Your diary reads it as Jack helping kidnap the girl, then helping her escape and covering her trail. You want him out, and you start to doubt Vladimir.", src: [diary-ghost-site] }
+        - { p: "PALIMPSEST will storm Camp Vernon, for a price. Private Club blew up a convoy carrying their acid and moved the cargo to a shuttle, now lost in a debris cluster. A Private Club satellite, OSN-LUNA17, logged it; after a forensics test you pull its archive and find DC7-447-X, flagged by hand just before the logs were cut.", src: [unknown-vernon, osn-luna17-log, diary-osn] }
+        - { p: "It matches their cargo. \"PMC knew. They marked it. They tried to retrieve it. And they failed.\" Their team is ready, and \"Things are about to escalate.\"", src: [unknown-cargo] }
+      keys: [fung, camp-vernon, qq-energy, palimpsest, osn-luna17, dc7-447-x]
+
+    - id: ch15
+      title: "Callsign"
+      lede: "The man you were trying to rescue finds you first."
+      blocks:
+        - { p: "PALIMPSEST's team reaches Camp Vernon and finds nothing to storm. The cells are open, Jack is gone, and most of the Private Club garrison lies dead, \"outclassed and outgunned\" by someone else. The mainframe was left intact, perhaps on purpose, and they bring you its documents.", src: [unknown-raid] }
+        - { p: "Your diary can hardly believe them: a camo cloak, energy weapons, \"rare even for CORE\", left behind as if for you. QQ Energy is the only lead left. Two more fragments come back: a 1989 camcorder tape stamped \"CLASSIFIED BY CORE\", and a recording from 2191.", src: [diary-camp-vernon, x17c-92aa, vid-null-07] }
+        - { p: "Then Jack writes to you. \"Jack\" is only a callsign; he was planted in Private Club, grew attached to Jean, and when the order came to capture her he helped her run and staged a failed kidnapping. He lost her at a garage near the base and doesn't know if she lived.", src: [fung-chat] }
+        - { p: "He wants you to find her, and gives you the one thing he has: her private server, jj_private. He knows you are on a ship. He calls Vladimir a CORE man who has been watching him, and tells you to look up Operation Aquarium. You take his 1,000 credits and agree, for now.", src: [fung-chat] }
+      keys: [fung, jean-flanders, jj-private, vernon-massacre, semakin, operation-aquarium]
+
+    - id: ch16
+      title: "Aquarium"
+      lede: "The old news says who Vladimir was. Vladimir says who you work for."
+      blocks:
+        - { p: "Fung sends the address, jj_private, and warns that the server comes and goes. Your own log plans the next move: Operation Aquarium was on the news, so find the dead news archive and break in.", src: [fung-address, personal-log-aquarium] }
+        - { p: "PALIMPSEST know a back door. The archive once mirrored itself through a grid node, ATLAS_INFORMATION, that still takes old credentials but guards its 1,000 files with a key-file test. You find the key, and while you do, they read the archive and build you passhack.exe for Jean's server.", src: [unknown-atlas, atlas-node, unknown-archive] }
+        - { p: "The archive tells the story. On 17 October 2231, at the New Karfagen colony, G-Rack's \"Aquarium\" defence system locked onto a cruise liner during a live demonstration and destroyed it. Two days later its CTO was beaten in a classified room: his engineers had rigged the launch, the system was a bad clone of a Holoscene AI, and one engineer, Alexey, never existed. In the code was a manifesto from Technofreedom, signed Timur, Zurha, Vladimir and Harold.", src: [new-karfagen-disaster, interrogation-protocol, manifest-technofreedom] }
+        - { p: "With passhack running, you put the name to Vladimir. He doesn't deny it. Technofreedom was a cover to steal an AI prototype; he works for Osiris, finding people worth recruiting; and so, he says, do you, through History Unfolded. The rest waits for Mars, and for \"me or She\". First, find Jean. Then he leaves you with \"One more thing before you go\", and goes quiet.", src: [vladimir-osiris, passhack-run] }
+      keys: [semakin, osiris, technofreedom, operation-aquarium, history-unfolded, jj-private]
+
+    - id: ch17
+      title: "Only Aurana"
+      lede: "The woman you were sent to find hired you."
+      blocks:
+        - { p: "passhack cracks jj_private before dawn. Sixteen files wait inside, and every one is about Jean.", src: [jj-private-server] }
+        - { p: "An agent's reports track how she was handled: her anger at her father was the \"primary leverage point\", and his secrets the target. She mapped his office, asked Gravers how to run USOL's shafts, broke in at 22:14, was caught, and slipped away.", src: [int-jf-reports, graver-forum-shafts, incident-report-ir447e] }
+        - { p: "Her journal picks up from there. She decides Jack used her, hides with the Gravers, and lets a nameless man from \"a fringe group of secrecy\" give her a purpose. The last entry ends: \"I am no longer Jean. I am Aurana.\"", src: [jean-journal] }
+        - { p: "Vladimir's one more thing is the same news: the search was Osiris's \"introduction and an invitation\", and your Handler will debrief you on the station. Jack admits he pushed Jean while spying on her father, says he works for those who keep \"the balance\", and offers you a job of his own.", src: [vladimir-aurana, fung-offer] }
+        - { p: "Your log sums it up, \"a hell of a flight\", and a ticket to REPNODE-M7 appears on the desktop. The drive stands at 19 of 20 fragments, and something on board is still worth finishing first.", src: [personal-log-flight, ticket-68756, frame-88291] }
+      keys: [aurana, jean-flanders, fung, osiris, douglas-flanders, jj-private]
+
+    - id: ch18
+      title: "Tin can"
+      lede: "The ship's cleaner has been doing someone's love letters."
+      blocks:
+        - { p: "The Silver Odyssey's own channel gives the game away. Its systems are failing, and an officer loses patience with Charlie, who is drinking over a \"Jane\" and has cut everyone else out. The scolding spells out how to reach the cleaner bot.", src: [silver-odyssey-crew] }
+        - { p: "You get in, crack its maintenance protocol, and find its task list stuffed with Charlie's letters to Jane, from smitten to bitter. You delete them all.", src: [cleaner-bot-session] }
+        - { p: "Then you take the wheel. The bot crawls the passenger deck tile by tile until the connection drops and it locks you out for two hours.", src: [robot-cleaner-run] }
+        - { p: "The second time, the deck is dirty again and you clean all of it. Behind one yellow door is the air support unit, and you tip the bot's whole bin onto it. The elevator offers a Tech Deck, locked for another day, and the cabin doors you knock on stay silent.", src: [robot-cleaner-floor] }
+        - { p: "A day later the crew apologises to everyone for the air and swears the filters are fine. The tech deck opens: a corridor of shut rooms, and behind the first one a diary. But it has to go to your own cabin, and none of the doors you knock on answers. Knock on too many and the bot is taken off you with error 719.", src: [silver-odyssey-apology, robot-cleaner-tech-deck] }
+      keys: [charlie, cleaner-bot, silver-odyssey]
+
+    - id: ch19
+      title: "Twenty of twenty"
+      lede: "The last door you knock on is your own."
+      blocks:
+        - { p: "The diaries can only be delivered to your own cabin, and nothing marks which door that is. Run after run you fetch a diary from the tech deck and knock a few more doors. Most stay silent; knock too often and the bot is pulled from you again. Then one door takes the diary, and the window closes.", src: [robot-cleaner-cabin] }
+        - { p: "What arrives is a folder of the crew's own files. A repair report says the cargo hold's logistics robot, Fetcher_242, is bent and leaking battery, failing with P0A80, and that Charlie couldn't fix it.", src: [cargo-hold-report] }
+        - { p: "So you fix it your way. The robot answers your terminal, admits to a debug mode, and after another four-field hack lets you drive it. The hold is packed solid, and every load and carried step eats a battery that starts at 21%. You free eleven containers and name the groups of thirty-eight before it runs low.", src: [fetcher-session, fetcher-cargo-hold] }
+        - { p: "Next morning the bot rides to the tech deck again, takes the red diary from its room and brings it home. The drop adds VCH_archive to the folder. Opening it matches the data to your drive's evidence file, and the last fragment comes back: a thermal camera over Mars, stamped CORE SURVEILLANCE. The drive is complete, twenty of twenty.", src: [robot-cleaner-diary-3, aud-legacy-12] }
+        - { p: "At noon the bot rides on, down to the hold the Fetcher opened up. Looking inside a container costs it nothing, so it works down the aisles checking each one. The three marked Bobby's bits hold nothing of interest; the data turns up in a passenger's luggage instead. Taken home like the diaries, it pays 800 credits and leaves a locked program, 5CRYPt0L (3), in the folder.", src: [cargo-deck-search] }
+        - { p: "In the afternoon the bot fetches the last diary, the yellow one, and a single knock delivers it. It brings a recording, record_1043: a crew member reminds the captain that security, while the ship was docked, asked for the hacker's things. The crew told them it had all been got rid of, and the captain wants anything left spaced, promising to check himself. The Fetcher, back at 21%, pulls two more containers out of the back rows, leaving only three in the corner unnamed. That evening a fourth session names those three as well; all 58 are known, and nothing new comes of it.", src: [robot-cleaner-diary-1, record-1043, fetcher-cargo-hold] }
+      keys: [cleaner-bot, fetcher-242, charlie, mr7-reader]
+
+    - id: ch20
+      title: "REPNODE-M7"
+      lede: "You step off the ship, and your new boss turns out to be worth watching."
+      blocks:
+        - { p: "With every fragment and diary in hand, you press LEAVE THE SHIP. The game warns there's no coming back for anything unfinished. When the desktop returns you are a Pathfinder, and your diary has been rewritten as the whole story so far, ending with you about to land \"as a CEDRT engineer in disguise\".", src: [deployment-mode, diary-act3] }
+        - { p: "Aurana talks about Jean's old life, Vladimir and Jack, then gets to work. REPNODE-M7 belongs to CEDRT and works like \"a giant orbital firewall\", blocking everything to and from Mars. You stay officially with History Unfolded. Your first job is your cover: get to know your boss, Chris Tong.", src: [aurana-arrival] }
+        - { p: "Her dossier makes him a strict, private Overseer who builds drones and asked for this posting out of a \"personal affinity with Martian tragedy\". A forum screenshot shows him as CiTo16, posting a drone called KRVA BB with a link to his own server that nobody can open.", src: [dossier-cs-tong, forum-krva-bb, chris-tong-profile] }
+        - { p: "A new Network Map leads through the station's servers to RM7-E1L2CT, and the link opens: Tong's drone archive. KRVA BB comes down encrypted, so you buy a decryptor in the Market. Its metadata points to a storage path on the same server, which pays out 14,000 credits but needs admin access.", src: [network-map, cito16-storage, krva-bb-blueprint] }
+        - { p: "A legal hacking tool, also from the Market, gets you in. Three files concern Tong. In an email to his sister Pamela he promises he'll be free once he hands \"them\" the drone, and that he's going to Mars to find where his parents died. A note describes the TX-71, a prototype drone board kept lightly guarded on the Kuote outpost. A blueprint shows the Mantis drone.", src: [e1l2ct-hack, tong-email, tx71-board-note, r4d4-blueprint] }
+        - { p: "Aurana knows Mantis as one of the deadliest combat drones on the market. Befriend him, she says; he could be an asset or a liability. Terra Mater has been stockpiling TX-71 boards. Kuote is too far to go yourself, so the codes go onto a chip for a hired mercenary. Your introduction, she says, is complete.", src: [aurana-tong-report] }
+      keys: [chris-tong, pamela-flow, cedrt, rm7-e1l2ct, tx-71, mantis, terra-mater, kuote, repnode-m7]
+
+    - id: ch21
+      title: "The leak"
+      lede: "Your first mercenary brings home the board, and the station starts hunting for a leak."
+      blocks:
+        - { p: "The Market's Hire tab offers one mercenary, Bolt, steady and at home anywhere. The Kuote job is already filled in. You pay a deposit and watch the Expeditions window for twenty quiet minutes until he reports success. The rest is paid on return, and the TX-71 board lands in your stash.", src: [bolt-hire, bolt-raid] }
+        - { p: "Meanwhile an emergency notice calls every engineer to their superior. Tong knows little: CORE CIS agents have arrived and are meeting station security and Council police, and everyone must check their consoles and servers for \"a leak\".", src: [tong-emergency] }
+        - { p: "Bolt reports that someone else was after the board. Aurana shrugs it off as coincidence, or \"the owner of the diary\" finally acting. You keep the board. Your real work starts now, she says, and it's time to report to Tong. Then, asked about the leak, she tells you to lie low: every Osiris person and asset on the station has been warned in person, and you reached her first.", src: [aurana-raid-debrief] }
+        - { p: "In the CEDRT Work Chat, a CIS Internal Affairs officer, Gabriel Anhelicos, says stolen data may be hidden on one of the station's devices. Report any irregular files, he says, and don't open them. You report for duty. Tong has read your cover, admits he \"used to be a modeller\", and sends you to look at some neglected mainframes.", src: [cis-leak-notice, tong-warmup] }
+        - { p: "His IP reveals a hidden server in emergency mode, EM[RM7-E2L2], on deck 2-29. Task access gets you in, and the game calls it compromised. It holds a recovered connection log, encrypted behind an ICE WALL.", src: [em-e2l2-server] }
+        - { p: "Breaking the ICE WALL decrypts the log. One address failed its way in, read the latest backup and the drive list, could not wipe the drives or the logs, and reached the server's SAI root. The trail leads on to another server, through RM7-N2ECP, which your hacking tool can't breach. Tong's Market jobs, decrypting files and editing black lists, start paying towards better hardware.", src: [e2l2-connection-log, n2ecp-server, market-jobs] }
+      keys: [bolt, tx-71, cis, gabriel-anhelicos, em-rm7-e2l2, rm7-n2ecp, chris-tong, aurana, osiris]
+
+    - id: ch22
+      title: "Martian Silence"
+      lede: "Better hardware opens RM7-N2ECP, and inside is someone else trying to reach Mars."
+      blocks:
+        - { p: "Three more decryption jobs pay for the UNO CPU. Fitted with the system powered down, it lifts Cypher+ to 15 and Porter-lite to 12, just enough for RM7-N2ECP's defence. Another ICE WALL later, you're in.", src: [n2ecp-breach, market-jobs] }
+        - { p: "Among routine files sits a letter: the Valeriani Foundation, under a Terra Mater letterhead, asking the station's port authority for the third time for a private comlink to the Mars surface. Its caretaker, Ozren Navratil, offers to pay whatever it costs.", src: [valeriani-request] }
+        - { p: "You want a link to Mars too. Navratil signed with his Freel code, and the Codex opens a new thread, Martian Silence. Beyond N2ECP, a further server, RM7-N2L2, sits one step out of your hacking tool's reach.", src: [codex-private-matters, n2ecp-breach] }
+        - { p: "You add Navratil by his Freel code and introduce yourself as a freelance detective. He wanted passage to Mariner City, which nobody can give him while Mars is sealed off. A comlink, though, someone already promised him: a CEDRT administrator named Garrett Sloane took his money a week ago and vanished two sols later. Navratil doubts it was a simple swindle. Find Sloane, he says, and expect no payment up front.", src: [navratil-chat, codex-sloane-lead] }
+        - { p: "The first sweep for Sloane turns up nothing about him. Four more CEDRT servers fall, but their logs are routine and CORIE has never heard of him. They hold other secrets instead: a closed security report quoting a banned scripture whose numbers lead to a hidden D4RK network, and an image in PALIMPSEST's cipher. The two servers still out of reach, RM7-N2L2 and RM7-S4WCP, need a stronger hacking rig or a search tool.", src: [sloane-search, sw12-sec-report, d4rk-servers, palimpsest-cipher-image] }
+      keys: [ozren-navratil, garrett-sloane, valeriani-foundation, terra-mater, rm7-n2ecp, rm7-n2l2, d4rk-network, palimpsest, mars]
+
+  picture:
+
+    - id: era-core
+      period: "2050s – 2160s"
+      title: "The Core and the colonies"
+      blocks:
+        - { p: "Around 2051, humanity survives \"mutual total destruction\". The Core unites the world's governments and becomes the power behind everything that follows.", src: [intro] }
+        - { p: "In the 2150s CORE founds Project Artemis to control the newly found colonies, disguised as asteroid defence. By the late 2160s CORE Arms is building railguns, with R&D sites on Terra, Luna and Mars that stop sharing information and run autonomously.", src: [project-artemis] }
+        - { p: "In 2168 a Soyuz sector geologist scans a 3 km, near-perfect ring beneath a planet's surface. It reads as dense as uranium, and may be a distortion field rather than rock. CORE forces keep everyone out.", src: [geological-scan] }
+        - { p: "In 2092 the Core Colonial Structure meets after \"the discovery of the Island\", vowing to lead humanity to the stars and keep \"all the truth\" to themselves. In 2100, on the Island, a Ring 5 Overseer unveils NIC batteries, a by-product of CORE's classified NullT energy transfer.", src: [infinite-memory] }
+        - { p: "In 2105 old-world corporations led by Exar-Solis merge into USOL on Luna. In 2124 the former BRICS nations declare the Free Space Alliance, SOYUZ. In 2150 the first Mars colony ship, Mars Uno, crash-lands; its survivors endure something they never speak of and wall themselves off from later settlers.", src: [infinite-memory] }
+      keys: [core, project-artemis-term, the-ring, makarov, soyuz]
+
+    - id: era-complex
+      period: "2172 – 2178"
+      title: "The complex goes dark"
+      blocks:
+        - { p: "In 2172 Core Tech finds samples from a target site giving off gamma rays with no radiation, and hears of an \"origin site\" from Ring 7. They ask for help from the Magnetic center.", src: [magnetism] }
+        - { p: "From 2174 Simon Cain's complex comes under pressure: an uprising the local government can't contain, an exploding sample, clashes between USOL and a redacted group nearby, and irradiated materials delivered from a redacted center until they stop. In 2177 Cain plans to evacuate data, people and samples by VTOL, believing the work will restore Project Artemis.", src: [reports-1, reports-2] }
+        - { p: "In 2175 a ten-person squad vanishes on patrol. Some of them will reappear 26 years later.", src: [the-interrogation] }
+        - { p: "In 2178 complex MO 2 hibernates, seals itself, and runs the Terminus protocol: personnel \"pacified\", data locked in a vault.", src: [complex-status] }
+        - { p: "The radio log and black box most likely record Cain's evacuation: a pilot sent through a sandstorm with crates, and a downed craft that dropped part of a five-ton cargo.", src: [radio-log, black-box], inferred: true }
+        - { p: "MO 2 may be Cain's complex, and the \"complex considered lost\" whose information later revived Artemis. Nothing states either link.", src: [complex-status, project-artemis], inferred: true, hint: true }
+      keys: [cain, chaplin, complex-mo2, terminus-protocol, magnetic-center, vanished-squad, artemis-evacuation]
+
+    - id: era-farm
+      period: "2182 – 2183"
+      title: "The biofarm"
+      blocks:
+        - { p: "Astrocrop grows a plant from a CORE specimen on a generational farm, in exchange for biotech research for its government on Terra. Its botanist has never seen cells like it. The plant could feed Mariner City and half the planet.", src: [biofarm-revision] }
+        - { p: "Security is thin. The CMU patrols have gone, and CORE Biotech says they were never its people. The Magnetic center comes first. Alio Corvin says they would need to test the food on someone anyway.", src: [biofarm-revision] }
+        - { p: "Your diary describes a compound added to food and tested on people, which caused accidents across the solar system. It's the same shape as this deal, but no document connects them yet.", src: [diary, biofarm-revision], inferred: true }
+        - { p: "In 2182 Astrocrop Biotech tells investors about Project \"Demeter\": SBS4, a growth stimulant made with Core Tech's help to restore Terra. Animal tests come next, perhaps to \"prolong their life span\", and a vitamin solution with SBS4 is to be shipped to partners across the solar system.", src: [demeter-document] }
+        - { p: "SBS4 canisters are labelled \"Product of MARTIAN GENERAL FARM\". At an initiation rite on Mars, \"they\" give SBS4 to Brothers of the congregation. Seamus Malkob survives and stops ageing; others die horribly.", src: [demeter-photo, malkob-chat] }
+        - { p: "The letter is signed by a Dr. Alio Covin, and the 2183 meeting has an Alio Corvin. They may be the same person under a misspelling.", src: [demeter-document, biofarm-revision], inferred: true }
+        - { p: "This is the compound in your diary. The CORE specimen plant and SBS4 may be parts of the same programme; no document joins them directly.", src: [diary-finale, biofarm-revision, demeter-document], inferred: true }
+      keys: [astrocrop, generational-farm, sbs4, malkob, samantha, corvin, cmu, magnetic-center, lead-compound]
+
+    - id: era-cargo
+      period: "2185 – 2198"
+      title: "Shipments"
+      blocks:
+        - { p: "Aurana's manifest covers 37 shipments in these years: scanners, reactor parts, mining gear, \"encrypted research samples\" and biohazard cargo, all with their origins, destinations and captains erased.", src: [cargo-manifest] }
+        - { p: "Undated, but part of the same traffic: a train, Silver 192, carrying farm machinery and 37 disassembled CMU drones, and CORE Tech's couplings arriving at VIIBOT by way of a SOYUZ testing site.", src: [the-vault, assessment-ct1702] }
+        - { p: "The SPI-S Solaris, built in 2172 for the Mars to Venus lane, appears in the manifest under many garbled names. In August 2198 it leaves REPNODE-M7 in Martian orbit and goes missing.", src: [solaris-record, cargo-manifest] }
+      keys: [cargo-manifest, silver-192, the-couplings, cmu, viibot, repnode-m7]
+
+    - id: era-skylift
+      period: "2190 – 2193"
+      title: "The Skylift"
+      blocks:
+        - { p: "In 2190 seismic sensors at a redacted site record pulses reaching \"critical level\". In 2191 a power bridge locks and its disconnection system stalls.", src: [r12-e, rcp78] }
+        - { p: "On the day of the first colonists, a march moves on the Skylift, which fed USOL's power from orbit. Brother Matheus spoke as it set off; the marchers aimed to cut USOL's lifeline. USOL CDC holds the entrance unarmed on orders, then retreats to the docks. An EMP-like wave cuts through the station, a ship crashes into the dock, and part of the tower drifts into space.", src: [rec-a3, s17k] }
+        - { p: "Witnesses describe shots from above, drugged-looking marchers, a force field, lost hours and clothes that moved without their owner.", src: [report-e, report-z5815] }
+        - { p: "In the same year CORE abandons a whole planet on the Algorithm's advice. A CMU unit is sent to the Sky Arch to shut down an \"energy transfer corridor\" before it destroys the planet, and a facility's AI goes rogue and fires a shutdown pulse.", src: [operation-tripe] }
+        - { p: "The Skylift and the Sky Arch may be the same place, and Operation \"Tripe\" the other side of the Skylift incident.", src: [operation-tripe, s17k], inferred: true }
+        - { p: "In 2193 USOL CI calls it a power surge and buries it as TOP SECRET.", src: [usol-ci-2193] }
+        - { p: "Nordman, who signed that verdict, later says it was dictated by Colonel Kirch of the CDC, who then \"retired\" while Nordman was promoted. In his view the whole thing was a setup to keep the Skylift out of anyone's hands, USOL's included. The Skylift was on Mars.", src: [nordman-chat] }
+      keys: [skylift, skylift-incident, march-of-salvation, matheus, skypovski, nordman, kirch, the-algorithm, sky-arch, usol, core]
+
+    - id: era-after
+      period: "2195 – 2240"
+      title: "Aftermath"
+      blocks:
+        - { p: "In 2195 CORE Arms draws up the DSI-15 \"Daisy\", a 2 m prototype that travels at 1500 m/s.", src: [blueprint-m-vi571] }
+        - { p: "In 2201 the squad lost in 2175 is found: three decayed bodies, two soldiers \"in a state of limbo\", and three with light wounds and memory loss. One survivor remembers hours passing while the sun stood still.", src: [the-interrogation] }
+        - { p: "In the 2210s Project Artemis is mothballed.", src: [project-artemis] }
+        - { p: "In 2240 CORE BioTech autopsies a specimen found near \"the center\". It is a human, one of the first colonists, changed by \"local emanations\".", src: [experiment-1702] }
+        - { p: "The same place may be behind the lost hours, the radiation without a source, and the changed colonist: the ring, the \"origin site\", the center. The files never say so.", src: [the-interrogation, magnetism, experiment-1702, geological-scan], inferred: true, hint: true }
+        - { p: "In 2248 Astrocrop opens a Generational Farm on Mars. Its CTO, Francis Drake, promises cheap food for everyone and insists all its technology is safe. Core declines to comment.", src: [v3-news] }
+        - { p: "In 2205 the Perpetual Council, chaired by CADL's Ring 7 J. S. Comtor, hears USOL and SOYUZ trade accusations over a massacre on the Horizon platform. Comtor closes it: \"all CORE assets are with us\".", src: [infinite-memory] }
+        - { p: "In 2236 a \"Black sun\" device, pitched on Ganymede as a way to make people submissive and powered by a cell from a Martian research facility, was tested on fifteen guests at a party thrown by a professor of the 5th Lunar College. Its makers wanted control, not corpses.", src: [pc-sonne-1, pc-sonne-supplemental, pc-sonne-2, pc-sonne-4] }
+      keys: [daisy, vanished-squad, beck, malloy, project-artemis-term, the-ring, drake, generational-farm]
+
+    - id: era-now
+      period: "2250 – 2251"
+      title: "Now"
+      blocks:
+        - { p: "Project Artemis has been revived, and the LRMD arms Council ships.", src: [project-artemis] }
+        - { p: "Someone well informed hires you, through a Handler, to dig up the experiments from 2170 onward, and tells you they think it's all connected.", src: [contract, diary] }
+        - { p: "Everything so far points to a single planet: one CORE abandoned, with a ring under its surface, a Skylift, a farm, a lost complex and storms. Your diary has the same feeling. No document names it.", src: [operation-tripe, biofarm-revision, radio-log, diary], inferred: true, hint: true }
+        - { p: "Aurana names it: Mars. The Hirer already knew; your investigation was a test of whether you'd be useful. The Hirer has found the Gobbler complex but can't get in, and the Skylift is out of reach. You are to go to REPNODE-M7 as maintenance crew.", src: [aurana-report] }
+        - { p: "In January 2247 Council Security raids a CDEA drug lab on the Flavius asteroid and seizes barrels of an unknown drug, The Tantrum.", src: [additional-info] }
+        - { p: "In August 2250 a 28-year-old woman disappears on Luna on her way to a private launch site guarded by a PMC. Searchers later find an artificial hill with her stripped car inside and barrels carrying several people's DNA. The suspect is an ex-military PMC operator; the site is sealed.", src: [police-report, search-party-report] }
+        - { p: "She was Jean Flanders. Her DNA is on barrels of acid and The Tantrum; the suspect, James \"Jack\" Fung, vanishes, and Captain Maelstrom closes the case as cold.", src: [investigation-result, additional-info] }
+        - { p: "You leave for REPNODE-M7 on a KF-507 shuttle, carrying an old drive whose evidence file includes body-cam footage dated 2027.", src: [aurana-departure, evid-file, r-cache-7f2b] }
+        - { p: "The makers of The Tantrum, a group called PALIMPSEST, insist it began as a serum to \"see the Truth\" and was corrupted by its distributors. Their deliveries travel under PMC guard to a brothel called Velluto, where the leader of an armed gang, the Vokrt, now spends his time.", src: [unknown-chat, vokrt-dialogues, report-vokrt] }
+        - { p: "A PALIMPSEST shipment is lost when its transport is destroyed by a professional charge on an unregistered route; one escort may have lived. The Vokrt deny it. Jean Flanders's \"boyfriend\", it turns out, worked for Private Club PMC and betrayed them.", src: [incident-9912, explosives-report, unknown-breach] }
+        - { p: "Velluto writes the lost order off as \"within acceptable parameters\". On a \"Private arrangement\" with the Vokrt boss, it then releases Emilia to \"external custody\"; her file number, 7712-EM, matches the lost order, V-7712.", src: [velluto-staff] }
+        - { p: "Before she vanished, Jean Flanders, daughter of Douglas Flanders, lived a double life as \"JayJay\" among the Gravers, trespassers who live in wrecks and distrust USOL and every other faction.", src: [jeans-diary, suzanna-chat] }
+        - { p: "Private Club PMC works for MO Chemical and its consultant Harry Wells, moving acid under rewritten manifests. It deliberately sacrificed one of its own convoys, Theta-9, and blamed activists. It keeps a blacksite, the Ghost Facility, and watched the Gravers, including a \"JJ\".", src: [pc-route-auth, pc-executive, pc-partners, pc-legal, pc-employeesinfo], inferred: true }
+        - { p: "Jack Fung, a former USOL marine working inside Private Club and apparently for QQ Energy, was meant to deliver \"that girl\" to them and lost her instead. Private Club holds him at Camp Vernon. Its strike on a PALIMPSEST acid convoy left the cargo adrift in a lunar debris cluster as DC7-447-X.", src: [pc-ghost-site, diary-ghost-site, unknown-vernon, unknown-cargo], inferred: true }
+        - { p: "Jack, an infiltrator inside Private Club who says he doesn't serve \"the CORE … you can think of\", helped Jean escape their capture order and faked her death. Someone has since emptied Camp Vernon and killed its guards. Jean may be alive; her own server, jj_private, may say where.", src: [fung-chat, unknown-raid], inferred: true }
+        - { p: "Vladimir Semakin is an Osiris recruiter who signed the Technofreedom manifesto after the 2231 New Karfagen disaster. He says your employer, History Unfolded, belongs to Osiris too, and that the disaster covered the theft of an AI prototype.", src: [vladimir-osiris, manifest-technofreedom] }
+        - { p: "Jean Flanders did not die near the launch site. She escaped her father's office, joined Osiris's people and became Aurana, the Handler who hired you.", src: [jean-journal, vladimir-aurana] }
+        - { p: "On REPNODE-M7, a CEDRT station that blocks traffic to and from Mars, your superior Chris Tong designs drones, among them the combat drone Mantis. He promises his sister he'll be free once he delivers a drone to someone, and is searching for where his parents died on Mars.", src: [aurana-arrival, tong-email, aurana-tong-report] }
+        - { p: "Terra Mater is quietly stockpiling TX-71 prototype boards, which make drones 10% better or more. One sat under light guard on the Kuote asteroid outpost until your mercenary took it, beating someone else who was after it.", src: [tx71-board-note, aurana-tong-report, aurana-raid-debrief] }
+        - { p: "CORE's intelligence service, CIS, has come to REPNODE-M7 because stolen data may be hidden on the station's network. Osiris tells its people there to lie low.", src: [tong-emergency, cis-leak-notice, aurana-raid-debrief] }
+      keys: [cis, chris-tong, terra-mater, tx-71, aurana, the-hirer, lrmd, council, executor, mars, repnode-m7, gobbler, launch-site, semakin, mr7-reader]

@@ -1,0 +1,104 @@
+type: place
+items:
+
+  - id: skylift
+    name: "The Skylift"
+    aliases: [Skylift, Sky Lift, Space Lift, Haven Gateway]
+    summary: "A space elevator on Mars with docks at the top. A march on it ended in an EMP-like wave and a station torn apart."
+    chapter: ch2
+    facts:
+      - { text: "Called \"the Haven Gateway, the great Skylift that fed USOL's power from orbit\".", src: s17k }
+      - { text: "USOL CDC defended its entrance, then withdrew into the building and up to the docks.", src: rec-a3 }
+      - { text: "\"Part of it drifted into space\" after the roar.", src: s17k }
+      - { text: "Which planet it's on isn't stated anywhere yet. Your diary thinks it's \"likely located on a planet\".", src: diary }
+    related: [skylift-incident, sky-arch, usol]
+
+  - id: sky-arch
+    name: "The Sky Arch"
+    aliases: [Sky Arch]
+    summary: "Where a CMU unit went to switch off the \"secondary terminal\" of an energy transfer corridor."
+    chapter: ch2
+    facts:
+      - { text: "\"We are embarking on a journey towards the great Sky Arch, to switch off the secondary terminal\".", src: operation-tripe }
+      - { text: "It may be the Skylift; sky_arc.txt's name and its \"ARC\" logs point that way. Not stated.", src: sky-arc, inferred: true }
+    related: [skylift, johnston]
+
+  - id: the-ring
+    name: "The 3 km ring"
+    aliases: []
+    summary: "A near-perfect circle, 3 km across, found by deep scan in 2168. Possibly a distortion field, not a mineral vein."
+    chapter: ch0
+    facts:
+      - { text: "Dense \"ore veins of unknown origin\" form \"almost a perfect circle … with a diameter of 3 kilometers\".", src: geological-scan }
+      - { text: "Makarov suspects \"some sort of a distortion field that disrupts our scans\".", src: geological-scan }
+    related: [makarov, soyuz]
+
+  - id: complex-mo2
+    name: "R'n'D complex MO 2"
+    aliases: [MO 2]
+    summary: "A research complex that hibernated, then ran the \"Terminus protocol\" in 2178."
+    chapter: ch5
+    facts:
+      - { text: "Hibernation on 02.17.2178, with personnel in a safe bunker for 360 days of supplies.", src: complex-status }
+      - { text: "By 06.12.2178 its personnel were \"pacified to prevent data leaks\" and all data was uploaded to a secure vault.", src: complex-status }
+      - { text: "sky_arc.txt mentions rerouting \"through M^#@-02\". It may be the same place. Not stated.", src: sky-arc, inferred: true }
+    related: [mo2-shutdown, terminus-protocol]
+
+  - id: magnetic-center
+    name: "The Magnetic center"
+    aliases: [Magnetic center]
+    summary: "A CORE facility with energy-field specialists, apparently a higher priority than the biofarm."
+    chapter: ch0
+    facts:
+      - { text: "Foul asks for \"a dedicated energy field specialist team from Magnetic center\".", src: magnetism }
+      - { text: "\"They think that the Magnetic center is a greater priority than this project.\"", src: biofarm-revision }
+
+  - id: mariner-city
+    name: "Mariner City"
+    aliases: [Mariner City]
+    summary: "A city the biofarm's plant was expected to feed."
+    chapter: ch0
+    facts:
+      - { text: "The plant could \"feed not only the Mariner City but half of the planet as well\".", src: biofarm-revision }
+
+  - id: zvezdochka
+    name: "Zvezdochka lab complex"
+    aliases: [Zvezdochka]
+    summary: "The CORE Tech lab complex where Samantha works."
+    chapter: ch0
+    facts:
+      - { text: "Samantha is \"CORE Tech scientific supervisor, Zvezdochka lab complex\".", src: biofarm-revision }
+    related: [samantha]
+
+  - id: terra
+    name: "Terra"
+    aliases: [Terra]
+    summary: "Earth. Home of an Artemis test site and of Astrocrop's government."
+    chapter: ch0
+    facts:
+      - { text: "Artemis built R&D and test sites \"on Terra, Luna and Mars\".", src: project-artemis }
+      - { text: "Research was promised \"to your government back on Terra\".", src: biofarm-revision }
+
+  - id: luna
+    name: "Luna"
+    aliases: [Luna]
+    summary: "The Moon. Site of Project Artemis research."
+    chapter: ch5
+    facts:
+      - { text: "One of the three named locations of Artemis R&D sites.", src: project-artemis }
+      - { text: "Home to CSPS station 3 and a PMC-guarded private launch site, where a 28-year-old woman went missing in August 2250.", src: police-report }
+      - { text: "USOL and Exar-Solis have their HQ on Luna; Exar-Solis runs its Helium-3 refineries.", src: infinite-memory }
+    related: [exar-solis]
+  - id: mars
+    name: "Mars"
+    aliases: [Mars]
+    summary: "Where every lead ends. Site of Artemis research, the Skylift, SBS4's farm and the REPNODE-M7 station."
+    chapter: ch5
+    facts:
+      - { text: "One of the three named locations of Artemis R&D sites.", src: project-artemis }
+      - { text: "Aurana: \"it's Mars, and now you know it.\"", src: aurana-report }
+      - { text: "The only active emergency zone your diary knows of. REPNODE-M7 orbits it.", src: diary-finale }
+      - { text: "Seamus Malkob was given SBS4 at an initiation rite there.", src: malkob-chat }
+      - { text: "Nordman calls the Skylift \"the Martian one\".", src: nordman-chat }
+      - { text: "Astrocrop's Generational Farm is on Mars; SBS4 is a \"Product of MARTIAN GENERAL FARM\".", src: v3-news }
+      - { text: "The first colony ship, \"Mars Uno\", crash-landed; its survivors became a closed community that \"forever segregated them\" from later colonists.", src: infinite-memory }

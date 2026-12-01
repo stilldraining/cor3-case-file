@@ -1,0 +1,80 @@
+# Documents from chapter 15, the end of Act 2 stage 7 (played 2026-11-17 21:23–21:31).
+type: document
+items:
+
+  - id: unknown-raid
+    title: "Unknown: the raid on Camp Vernon"
+    file: Unknown
+    path: Messenger › Unknown
+    kind: text
+    chapter: ch15
+    transcript: act2_messenger_unknown_vernon_raid.txt
+    summary: "PALIMPSEST's team reaches Camp Vernon to find Jack gone and the Private Club garrison already massacred by someone else. They loot the place and take documents from its mainframe."
+    points:
+      - text: "\"Jack was not there. All rooms were open, holding cells as well. There was no one in the whole area.\""
+      - text: "\"most of those PMC fuckers were dead. Someone slaughtered them … They were outclassed and outgunned.\""
+      - text: "\"we have been able to scrap some documents from their mainframe. It was left untouched somehow, maybe by accident, but I think it was a deliberate action. So be careful opening them.\""
+      - text: "\"Someone did all the hard work for us … I would even say that we kinda owe you a bit, so feel free to contact us if necessary.\""
+    mentions: [palimpsest, camp-vernon, fung, private-club, qq-energy, vernon-massacre]
+
+  - id: diary-camp-vernon
+    title: "Personal log: who is that guy?"
+    file: diary.txt
+    path: Desktop › diary.txt
+    kind: text
+    chapter: ch15
+    transcript: act2_diary_camp_vernon.txt
+    summary: "Your diary on the Camp Vernon documents: a camo cloak and energy weapons, rare even for CORE, left behind as if for you to find. QQ Energy is the last clue."
+    points:
+      - text: "\"Who is that guy ? All those documents … holy shit. Camo cloak ? Energy weapons ? It's rare even for CORE.\""
+      - text: "\"I wonder why all those documents were left on the base. Like someone wanted me to find them.\""
+      - text: "\"The only last clue I have is \"QQ Energy\". Finding out about that company could lead me to the guy.\""
+    mentions: [fung, qq-energy, core, camp-vernon, jean-flanders]
+
+  - id: fung-chat
+    title: "James Curtis Fung: \"a convenient callsign\""
+    file: James Curtis Fung
+    path: Messenger › James Curtis Fung
+    kind: text
+    chapter: ch15
+    transcript: act2_messenger_fung.txt
+    summary: "Jack makes contact. He says he was planted in Private Club, helped Jean escape and staged a failed kidnapping, lost her near the base, and wants you to find her. He gives you her private server, jj_private, and warns you off Vladimir."
+    points:
+      - text: "\"you understand by now that \"Jack\" is not my real name. Let's call it a \"convenient callsign\"\"; \"I was not on Mars, and I do not work for the CORE, at least not the one you can think of\"."
+      - text: "\"I have been tasked to infiltrate this PMC company … when the PMC's received their \"capture\" order … I helped her escape and make it look like a failed kidnapping attempt with a very unfortunate end.\""
+      - text: "\"when we came to that garage near the base, I kinda left her, because I spotted someone walking nearby that could not have been there … After that - I have no clue what happened to her.\""
+      - text: "\"she had many enemies, one of them is very powerful and influential.\""
+      - text: "\"I will have to make sure my cover is not blown. Means eliminating some people … But you are on a ship (yes, I know where you are), and I have a use for you.\""
+      - text: "\"Jane had a private server that she mentioned only twice … So here's the address jj_private.\" He promises answers \"about CORE, Mars or any other stuff\", \"for a price\"."
+      - text: "On Vladimir: \"He works for an organization that has been monitoring those PMC's and me personally for several months … he was either CORE or an affiliate.\" He points to \"Operation Aquarium\", an attack on a CORE facility \"about a decade ago\"."
+      - text: "Finishing the chat pays 1,000 CR and 100 reputation (achievement \"Getting Paid\")."
+    mentions: [fung, jean-flanders, private-club, core, mars, semakin, jj-private, operation-aquarium, launch-site]
+
+  - id: x17c-92aa
+    title: "X17C_92AA"
+    file: X17C_92AA
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch15
+    date: { sort: "1989-06-14", label: "14 June 1989" }
+    src: assets/act2/x17c_92aa_still.png
+    thumb: assets/thumbs/act2_x17c_92aa.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/nkltjlkvewjhckjehvkj43hgk4j34.mp4
+    summary: "Fragment 15: camcorder footage dated 14 June 1989 and watermarked \"CLASSIFIED BY CORE\", climbing a dim stairwell."
+    points:
+      - text: "Format video; its Historical Time is \"<date corrupted>\". Restored at 21:25, right after Unknown's report on Camp Vernon."
+      - text: "A camcorder overlay reads \"PLAY\", \"PM 09:37\", \"JUN. 14 1989\". A seal with the letters CWS sits beside the watermark \"CLASSIFIED BY CORE\"."
+      - text: "The camera climbs a dark stairwell under a single lamp; a hand in a pale sleeve grips the rail. Then the picture cuts to black."
+    mentions: [core, mr7-reader]
+
+  - id: vid-null-07
+    title: "VID_NULL_07"
+    file: VID_NULL_07
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: audio
+    chapter: ch15
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/j2ewjh354blvkerjtlrelkvje.mp3
+    summary: "Fragment 16: a 6-second audio recording, Historical Time 2191. Not described here: Claude can't listen to audio."
+    points:
+      - text: "Format audio, Historical Time 2191. Restored at 21:25 with x17c_92aa."
+    mentions: [mr7-reader]

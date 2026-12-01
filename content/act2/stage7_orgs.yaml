@@ -1,0 +1,19 @@
+# Organisations first met in chapter 12.
+type: org
+items:
+
+  - id: gravers
+    name: "The Gravers"
+    aliases: [Gravers, gravers, Graving, graving]
+    summary: "Explorers, or anarchists, who trespass into wrecks and forbidden places in home-made gear. Jean ran with them as \"JayJay\"."
+    chapter: ch12
+    facts:
+      - { text: "Suzanna: \"basically anarchists, most of them criminals in some capacity, always places they shouldn't be\". Forum: grvforum.corie.", src: suzanna-chat }
+      - { text: "They meet in a wrecked ship; \"USOL and other factions did these people dirty\". \"it's like they're the only real people left\".", src: jeans-diary }
+      - { text: "They run an invite-only private forum; \"sometimes it feels like they're operating a crime syndicate\".", src: jeans-diary }
+      - { text: "Daniel Bailey is one of them; they have been building a case against MO Chemical's Harry Wells \"for months\".", src: daniel-done }
+      - { text: "Private Club's board: \"low-priority threat but high PR sensitivity\"; \"“Selective incident escalation” discussed. Decision postponed.\"", src: pc-executive }
+      - { text: "Private Club recon and intelligence staff shadow \"“Graver” Clusters\" and archive their forum talk.", src: pc-employeesinfo }
+      - { text: "Jean hid with them after the break-in: \"no one pretends the world is stable\". She later left: \"I have outgrown this family too.\"", src: jean-journal }
+      - { text: "A Graver thread on running USOL's corporate shafts: \"Drop. Always drop. Security response usually funnels upwards.\"", src: graver-forum-shafts }
+    related: [jean-flanders, em, daniel-bailey, private-club]

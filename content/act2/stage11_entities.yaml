@@ -1,0 +1,16 @@
+# People and objects first met in chapter 18.
+type: person
+items:
+
+  - id: charlie
+    name: "Charlie"
+    aliases: [Charlie]
+    summary: "A Silver Odyssey crewman who locked everyone out of the ship's systems while drinking over \"Jane\", a woman he met briefly and kept writing to."
+    chapter: ch18
+    facts:
+      - { text: "The crew: \"stop killing yourself over that “Jane” girl you briefly met? Your drinking marathon starts affecting your job and ship’s security\".", src: silver-odyssey-crew }
+      - { text: "\"I’d do it myself if someone was not so paranoid to cut everyone’s access off!\"", src: silver-odyssey-crew }
+      - { text: "His four letters to Jane sat in the cleaner bot's task list, ending \"Still yours, Charlie\".", src: cleaner-bot-session }
+      - { text: "\"Jane\" may be Jean Flanders, travelling under another name.", src: cleaner-bot-session, inferred: true }
+      - { text: "He is also the ship's technician: the cargo hold report says he couldn't repair Fetcher_242.", src: cargo-hold-report }
+    related: [silver-odyssey, cleaner-bot, fetcher-242]

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COR3 Case File</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<!-- No inline code: styles and scripts are the artifact's own files. -->
+<link rel="stylesheet" href="app/styles.css">
+</head>
+<body class="font-sans antialiased">
+  <div id="app">
+    <noscript><p class="p-8">This case file needs JavaScript.</p></noscript>
+    <p id="boot" class="p-8 text-sm text-muted-foreground">Loading the case file…</p>
+  </div>
+  <div id="layer-nav"></div>
+  <div id="layer-sheet"></div>
+  <div id="layer-dialog"></div>
+  <div id="layer-command"></div>
+  <div id="layer-popover"></div>
+  <div id="hovercard" data-slot="hover-card-content" data-state="closed" class="pointer-events-none fixed z-50 w-80 rounded-md border bg-popover p-4 text-popover-foreground shadow-md outline-hidden data-[state=closed]:hidden data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95"></div>
+  <div id="tooltip" data-slot="tooltip-content" data-state="closed" class="pointer-events-none fixed z-[70] w-fit max-w-xs rounded-md bg-foreground px-3 py-1.5 text-xs text-balance text-background data-[state=closed]:hidden data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95"></div>
+  <script src="app/icons.js"></script>
+  <script src="app/data.js"></script>
+  <script src="app/app.js"></script>
+</body>
+</html>

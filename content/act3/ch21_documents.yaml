@@ -1,0 +1,205 @@
+# Documents from chapter 21: the first mercenary and the station leak, played 2026-11-28 22:35 – 2026-11-29 10:19.
+type: document
+items:
+
+  - id: bolt-hire
+    title: "Market › Hire: Bolt"
+    file: Hire
+    path: Home Server › Market › Hire
+    kind: text
+    chapter: ch21
+    summary: "The Market's Hire tab opens once Aurana has sent you for the TX-71. One mercenary is on offer, Bolt, and the Kuote job comes already filled in."
+    points:
+      - text: "\"Here you can hire mercenaries to carry out tasks you cannot perform yourself. The mercenary list updates over time.\""
+      - text: "Bolt: UNIVERSAL (\"Works everywhere without penalties\") and Stable (\"Reduces chance of negative events\"). Estimated cost 8,000 credits, reputation 0.5 needed, a raid of about 20 minutes."
+      - text: "Three more slots are locked behind credits and reputation: 40,000 at 1.0, 80,000 at 3.0 and 100,000 at 5.0. \"Build your reputation on the market and pay for access.\""
+        hint: true
+      - text: "The location (\"Koute Asteroid Outpost\") and goal (\"Capture TX-71 Board\") are preset, with risk Low. No separate step for loading the codes onto a chip appeared."
+        hint: true
+      - text: "You pay a deposit up front (3,200 of 8,000) and the rest when the mercenary returns. The terms: \"The operator may be lost during the mission. No compensation will be provided and all expenses are non-refundable\"."
+        hint: true
+      - text: "The contract checkbox only ticks once the Hire onboarding is finished."
+        hint: true
+    mentions: [bolt, kuote, tx-71]
+
+  - id: bolt-raid
+    title: "Expedition: the Kuote outpost"
+    file: Expeditions
+    path: Taskbar › Expeditions
+    kind: text
+    chapter: ch21
+    summary: "Bolt's raid on the Kuote outpost. It runs for twenty minutes without asking you for a decision, succeeds, and the TX-71 board arrives in your stash."
+    points:
+      - text: "The Expeditions window tracks active raids, received items and the history of past missions. Mercenaries send reports, and \"Sometimes they will request your decision. These choices can greatly affect the outcome of the mission.\""
+        hint: true
+      - text: "Reports: \"Mission accepted. Preparing for deployment.\", then \"Delivery confirmed. Mission complete.\", \"Mission successful. Returning to base.\" and \"Faction reputation updated\" (CORE, CRL 10.0)."
+      - text: "Paying the remaining 4,800 sends the loot to the Stash mailbox and adds 10 reputation. Bolt's record now shows one raid."
+        hint: true
+      - text: "The loot: \"TX-71 BOARD · VALUABLES ELECTRONICS\". \"Although the developer is unknown, the board seems to be fully compatible with different types and classes of aerial drones\"."
+    mentions: [bolt, kuote, tx-71, core]
+
+  - id: tong-emergency
+    title: "Chris Tong: the emergency"
+    file: Christopher Tong
+    path: Messenger › Christopher Tong
+    kind: text
+    chapter: ch21
+    transcript: act3_tong_emergency.txt
+    summary: "An emergency notice calls all engineers to their superiors. Tong knows little: CORE CIS agents have arrived, and everyone must check their consoles and servers for \"a leak\"."
+    points:
+      - text: "CEDRT Official: \"REPNODE M-7 EMERGENCY NOTIFICATION · ALL ENGINEERING PERSONNEL PLEASE REPORT TO YOUR DIRECT SUPERIORS FOR EMERGENCY REPAIRS\"."
+      - text: "Tong: \"Some CORE CIS guys came to the station yesterday. They are having a meeting with local security and Council police forces.\""
+      - text: "\"new instructions: everyone is to check all communication consoles and servers. There is a leak somewhere.\""
+      - text: "\"I think it's just an excuse for a security check. Maybe someone fucked up somewhere … Hope it's not us.\""
+    mentions: [chris-tong, cis, council, repnode-m7, cedrt]
+
+  - id: aurana-raid-debrief
+    title: "Aurana: after the raid"
+    file: Aurana Strogova
+    path: Messenger › Aurana Strogova
+    kind: text
+    chapter: ch21
+    transcript: act3_messenger_aurana_2.txt
+    summary: "You report that someone else was after the board. Aurana says your real work starts now, sends you to Tong, and then tells you every Osiris asset on the station must lie low."
+    points:
+      - text: "You: \"There was someone else looking for that board. My guys got rid of them.\" Aurana: \"Probably just a coincidence. That or the owner of the diary finally decided to act.\""
+      - text: "You keep the board in your stash: \"I have a feeling it will be of good use to us later on.\""
+      - text: "Her plan for you: reputation \"with various groups and individuals\", specific items and money. Do Market jobs, hire mercenaries, \"your real work starts now\"."
+      - text: "\"I think it's time to contact Chris Tong … postponing further would seem suspicious.\" She gives you a code to join the CEDRT group chat."
+      - text: "On the leak: \"all our personnel on the station as well as affiliated assets are advised to lay low for now. Including you.\" Such warnings come \"in person\", and you reached her first."
+      - text: "\"Fine, do that. I will keep in touch. Stay low for now.\""
+    mentions: [aurana, osiris, chris-tong, tx-71, cedrt]
+
+  - id: cis-leak-notice
+    title: "CIS: a possible data leak"
+    file: CEDRT Work Chat
+    path: Messenger › CEDRT Work Chat
+    kind: text
+    chapter: ch21
+    transcript: act3_cedrt_cis_leak.txt
+    summary: "CIS Internal Affairs officer Gabriel Anhelicos tells the station's CORE staff that stolen data may be hidden on one of its devices. Look for irregular files, report them, and don't open them."
+    points:
+      - text: "\"There has been a data leak because of which some sensitive information might have been disclosed to a wider public. Whether that happened or not, in fact, is not certain.\""
+      - text: "\"We believe that the data might have been stolen and temporarily stored on one of the devices on the station's network.\""
+      - text: "\"look for the irregular files or information that you may come upon. Report your findings immediately. Do not attempt to open or interact with said files in any way.\""
+      - text: "\"We will be looking to hear from you in the next 24 hours.\""
+    mentions: [gabriel-anhelicos, cis, repnode-m7, core, cedrt]
+
+  - id: tong-warmup
+    title: "Chris Tong: reporting for duty"
+    file: CEDRT Work Chat
+    path: Messenger › CEDRT Work Chat
+    kind: text
+    chapter: ch21
+    transcript: act3_cedrt_cis_leak.txt
+    summary: "You finally report to Tong. He has read your cover file, admits he once built models himself, and sends you to look at some neglected mainframe servers as a warm-up."
+    points:
+      - text: "\"I was told that we would be getting a new engineer but the ship landed some time ago and I did not receive any information about you.\""
+      - text: "Your cover file says you were \"in CCS terraforming crews even. Tough choices you made, and I respect that.\""
+      - text: "When you say your passion is drones: \"I used to be a modeller myself, but then... well, that's a story for another time.\""
+      - text: "You're on \"a maintenance crew for all the major nodes\"; your tasks will appear in the Market's Jobs tab, \"specifically marked for you\"."
+      - text: "The warm-up: \"several mainframe servers that have not been maintained for quite a while … try to trace the source of the problem, whatever it is.\" He gives you an IP address."
+    mentions: [chris-tong, cedrt, em-rm7-e2l2]
+
+  - id: em-e2l2-server
+    title: "EM[RM7-E2L2]"
+    file: SAI Terminal
+    path: Network map › search › EM[RM7-E2L2]
+    kind: text
+    chapter: ch21
+    summary: "The server behind Tong's IP: a restricted CEDRT machine in emergency mode on deck 2-29. It holds a recovered, encrypted connection log, and the game says it was compromised."
+    points:
+      - text: "Some servers only appear when you search the Network Map for their exact IP, and only if they link to a server you can already reach."
+        hint: true
+      - text: "Restricted Server, type EMERMODE, owner CEDRT, location \"REPNODE-M7 deck 2-29\", cluster REPNODE-M7 East. Its link runs through RM7-E1L3."
+      - text: "Tong's task gives you a \"Task Access\" login, so no hacking tool is needed. Logging in unlocks the achievement \"Compromised Server\"."
+        hint: true
+      - text: "Files: cache_2528.tgz and connection_logs_recovered.eb52x. The logs and white list are empty. The game: \"Open it and decrypt it to understand what happened to the server.\""
+      - text: "Decrypting the log starts ICE WALL Break. Glyphs on the pyramid are revealed over time: find the one spot where the target shape fits. One click places the whole shape, not one cell. Hover to see a green outline of where it would land; the cell under the cursor is the shape's leftmost upward triangle in its bottom row. Three rounds in about two minutes, 16–18 seconds lost per wrong placement, and failing locks it for about twenty minutes."
+        hint: true
+    mentions: [cedrt, repnode-m7, chris-tong, rm7-n2ecp]
+
+  - id: e2l2-connection-log
+    title: "EM[RM7-E2L2]: the recovered connection log"
+    file: connection_logs_recovered.eb52x
+    path: "EM[RM7-E2L2] › Files › connection_logs_recovered.eb52x"
+    kind: text
+    chapter: ch21
+    transcript: act3_e2l2_connection_logs.txt
+    summary: "A partly restored record of a break-in. One address fails to log in, reads the latest backup and the drive list, fails to wipe the drives or the logs, and finally reaches the server's SAI root."
+    points:
+      - text: "\"[REINSTATED BACKUP // PARTIAL RESTORE]\" … \"SERVER STATUS: DEGRADED\", \"DATA INTEGRITY: 41%\"."
+      - text: "The same source fails at /auth/session three times, then at the token refresh, the SAI handshake and the SAI access layer, and is denied the backup index."
+      - text: "Then it gets through: /backup/latest ACCESSED and READ, /system/drives READ, /connection/logs READ."
+      - text: "Two tries each to wipe the drives and to delete the connection logs fail."
+      - text: "\"/sai/root PARTIAL\", then \"/sai/root ACCESSED\". Alerts follow: \"Unauthorized SAI access detected\", \"Backup index modified\", \"Data erasure attempt interrupted\"."
+      - text: "Trace summary: \"Primary intrusion source is likely\" the repeated address. The address isn't recorded here."
+      - text: "The game's hint after decrypting: the file mentions another server, to be found on the Network Map, and \"The route to it goes through RM7-N2ECP\"."
+        hint: true
+    mentions: [em-rm7-e2l2, rm7-n2ecp]
+
+  - id: n2ecp-server
+    title: "RM7-N2ECP"
+    file: SAI Terminal
+    path: Network map › RM7-N2ECP
+    kind: text
+    chapter: ch21
+    summary: "A private CEDRT server next to RM7-E1L3. You can connect, but your hacking tool is too weak to get in."
+    points:
+      - text: "CEDRT private, no access, defence rate 12, linked from RM7-E1L3."
+      - text: "\"Some servers restrict access to connected nodes until you gain access to the SAI. Obtaining SAI access may reveal hidden routes and unlock additional parts of the network.\""
+        hint: true
+      - text: "\"If your hacking tools are not powerful enough to breach a server, you will need to install more advanced hardware.\" Porter-lite's hack power is 8. The Market sells a CPU, UNO 6.651, for 14,490 credits."
+        hint: true
+    mentions: [cedrt, em-rm7-e2l2]
+
+  - id: market-jobs
+    title: "Market › Job"
+    file: Job
+    path: Home Server › Market › Job
+    kind: text
+    chapter: ch21
+    summary: "Tong's maintenance work comes as Market jobs: decrypting files, editing a server's black list, deleting a file. Each pays credits and reputation."
+    points:
+      - text: "Jobs seen: File Decryption (838 credits, 151 reputation), IP Injection (721, 130) and File Elimination (1,274, 230). The list refreshes every few hours."
+        hint: true
+      - text: "READ MORE, then Sign. Some jobs take a pledge in credits, which comes back when you complete the job. Every job has a time limit; one that runs out shows FAILED and keeps the pledge."
+        hint: true
+      - text: "File Decryption puts an .eb52x file in Downloads. Decrypting it runs ICE WALL Break; the decrypted file disappears and the job shows READY TO COMPLETE."
+        hint: true
+      - text: "IP Injection: log in to the named server with Task Access and add the job's IP to its transit Black List."
+        hint: true
+      - text: "File Elimination (\"Access Acquisition\") needs your own access to the target server. Its server had defence 12, too much for Porter-lite."
+        hint: true
+      - text: "Hand a job in from READ MORE › Info › Complete."
+        hint: true
+      - text: "Some File Decryption jobs hand out a tougher .eb52p file (crypt rate 13). Cypher+ can't open it until your decrypt power is higher; with the UNO CPU it reaches 15."
+        hint: true
+      - text: "Clients include Stroika Development, Phasma Robotics, CCS, SNN and Asencio Genetic Engineering."
+    mentions: [chris-tong, cedrt, snn]
+
+  - id: codex-suspicious-ip
+    title: "Codex: CEDRT Mainframe and Suspicious IP"
+    file: Codex
+    path: "Codex › Entry 3: The Way › 3.2: Broken Server"
+    kind: text
+    chapter: ch21
+    summary: "Your own notes on EM[RM7-E2L2]: someone hacked it and tried to erase it, and the address that broke in looks like a proxy from outside the station."
+    points:
+      - text: "\"This one looks like it was hacked. The system is barely holding, lots of errors and the drives seem to be faulty. It looks like someone was attempting to erase the data from here.\""
+      - text: "The plan: \"REINSTATE THE LATEST BACKUP and see if I can find anything useful here. Maybe some connection logs.\""
+      - text: "On the intruder's address: it is \"not from the local station network\". \"I'd bet this is some sort of a proxy - I need to try and trace it to its origins.\""
+    mentions: [em-rm7-e2l2]
+
+  - id: codex-cis-sweep
+    title: "Codex: Personal Log, the CIS sweep"
+    file: Codex
+    path: "Codex › Entry 3: The Way › 2251 Crisis / June"
+    kind: text
+    chapter: ch21
+    summary: "Your note on the leak hunt: too many officials for a simple leak, and a broad network scan would be noticed, so you'll check the station's servers one by one."
+    points:
+      - text: "\"Did someone hack the station communications to contact mars ? I doubt that many officials in one place means just that.\""
+      - text: "Even Chris Tong's security level doesn't give him the real story."
+      - text: "\"The best solution would be to run an encrypted broad network scanner but such activity would be found very soon.\" So: \"access all available servers and workstations one by one and just try my luck\"."
+    mentions: [cis, chris-tong, aurana, mars, repnode-m7]

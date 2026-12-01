@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build output (regenerate with `node src/build.mjs` and the web/ build)
+/index.html
+/app/
+/drafts/
+web/dist/
+src/.styles.out.css
+
+# Private play log
+NOTES.md
+
+# Downloaded game content (images, recordings, transcripts, download manifest)
+/assets/
+/text/
+/manifest.json
+
+# Large or downloaded media and models
+*.mp4
+*.mp3
+*.wav
+*.ogg
+*.mov
+*.webm
+*.zip
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.ckpt
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+secrets*.json
+
+# Local settings
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

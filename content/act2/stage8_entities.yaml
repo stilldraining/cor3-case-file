@@ -1,0 +1,16 @@
+# Places first met in chapter 15.
+type: place
+items:
+
+  - id: jj-private
+    name: "jj_private"
+    aliases: [jj_private]
+    summary: "Jean Flanders's private server, which she \"mentioned only twice\". Fung gives you the address; the way in is yours to find."
+    chapter: ch15
+    facts:
+      - { text: "\"if she would have wanted to leave some bread crumbs for her mother, whom she adored, she would have done it there.\"", src: fung-chat }
+      - { text: "Fung will confirm the address \"after I double check it and its availability. You would have to find your way in yourself though.\"", src: fung-chat }
+      - { text: "\"It seems the server is unstable so might not be always available … try to access it as soon as possible.\"", src: fung-address }
+      - { text: "passhack.exe started on it at 01:58 on 18 Nov; about four hours to crack.", src: passhack-run }
+      - { text: "Cracked at 06:04 on 18 Nov. Owner \"J.J.\"; 16 files: the INT-JF reports, an incident report, a Graver thread and Jean's untitled journal.", src: jj-private-server }
+    related: [jean-flanders, fung, passhack]

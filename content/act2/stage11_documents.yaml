@@ -1,0 +1,108 @@
+# Documents from chapter 18, Act 2 stage 9 (first part), played 2026-11-18 06:27–09:50.
+type: document
+items:
+
+  - id: silver-odyssey-crew
+    title: "Silver Odyssey: Dear Charlie"
+    file: Silver Odyssey Ship Channel
+    path: Messenger › Silver Odyssey Ship Channel
+    kind: text
+    chapter: ch18
+    transcript: act2_messenger_silver_odyssey_crew.txt
+    summary: "The ship channel posts more than it means to. The portal is down for troubleshooting, and a crew officer scolds Charlie, who is drinking over a \"Jane\" he barely met, and leaks the cleaner bot's login in the process."
+    points:
+      - text: "\"The portal is currently in troubleshooting more, its proper operation will be reinstated shortly.\""
+      - text: "\"neither ship archive nor even the cleaner bot are working. Somehow many of the supplemental systems are failing.\""
+      - text: "\"Would you please stop killing yourself over that “Jane” girl you briefly met? Your drinking marathon starts affecting your job and ship’s security\"."
+      - text: "\"is it really that hard to open the damn terminal, write connect cleaner_bot_4_2 … and fix that damn tin can ?\" Then: \"To Crew: REMOVE the last message immediately !\""
+      - text: "A game hint at 06:56 says the message hides \"a bot address and a password\". They arrived about 07:00; until then the connect fails with \"CONNECTION FAILED\"."
+        hint: true
+    mentions: [silver-odyssey, charlie, cleaner-bot]
+
+  - id: cleaner-bot-session
+    title: "cleaner_bot_4_2: Charlie's tasks"
+    file: cleaner_bot_4_2
+    path: Terminal › connect cleaner_bot_4_2
+    kind: text
+    chapter: ch18
+    transcript: act2_cleaner_bot_terminal.txt
+    summary: "The ship's PurBot 4E cleaner. Put into maintenance mode, its task list turns out to hold four love letters from Charlie to \"Jane\", each angrier than the last. Removing them frees the bot for direct control."
+    points:
+      - text: "\"Model - PurBot 4E [Code 33R12-85] · Manufacturer - Viibot Automation · Operating protocol - userbasic\"."
+      - text: "Task 3475: \"Dear Jane, I know we have only briefly talked, but I was so amused by your smile and posture that I could not stop thinking about you for the last 5 days.\""
+      - text: "Task 3476: \"I am en route to our next destination as you know … The only problem is that I do not know where you will be.\""
+      - text: "Task 3478: \"This makes me think that you are an arrogant person that does not deserve a man like me … P.S.: I will be waiting, in case you change your mind. Still yours, Charlie\""
+      - text: "\"/cb_remove tasks\" → \"All tasks removed successfully.\""
+      - text: "/cb_set operating protocol opens a \"Terminal Hack\" window: four fields (Version, Method, Channel, Cipher), three values each, 6 tries, 200 seconds, and a \"Mismatched N\" count after each try. The answer is new every run. Change one field per try: a lower count means the new value is right, a higher one means the old value was. If the window closes without \"ACCESS GRANTED\", run it again; rig status will still say \"maintenance required\"."
+        hint: true
+      - text: "Charlie's \"Jane\", met briefly on a voyage, may be Jean; PALIMPSEST also once wrote \"Jane's server\" for jj_private."
+        inferred: true
+    mentions: [cleaner-bot, charlie, silver-odyssey]
+
+  - id: robot-cleaner-run
+    title: "Robot Cleaner: the first floor"
+    file: Robot Cleaner
+    path: Terminal › cb_direct_control
+    kind: text
+    chapter: ch18
+    summary: "Direct control of the cleaner: a map of three corridors of cabins, with dirt to clean, cabin doors to knock on, yellow doors to closed rooms, an elevator, and striped ladders at the ends that cause an error if touched."
+    points:
+      - text: "Panels: \"Time for cleaning\" (a 40-minute countdown), Robot Status, an Event Log (\"collect dirt\" per tile), Waste bin capacity and Battery capacity."
+      - text: "Each move is a server command taking about a second; a key pressed sooner logs \"Command in progress\" and is ignored. The battery fell from 100% to 19% over about 400 moves and then held."
+      - text: "At 09:47 the game lost its connection mid-run (\"Connecting...\"). After a reload, cb_direct_control answered \"[UNAVAILABLE UNTIL NEXT CLEANUP PROCEDURE.] [NEXT CLEANUP SCHEDULED AFTER 01H:58M:04S]\"."
+      - text: "Per the mistarg wiki: clean the whole floor, park on the air system (one of the yellow-door rooms) and empty the waste bin onto it, try the elevator (\"wait 24 more hours\"), knock on cabin doors until someone knocks on yours, then wait for the ship channel to allow the tech floor. Five wrong green doors cause error 719, touching a ladder error 707, and pressing D or closing the window a cooldown."
+        hint: true
+    mentions: [cleaner-bot, silver-odyssey]
+
+  - id: robot-cleaner-floor
+    title: "Robot Cleaner: floor clean, air system found"
+    file: Robot Cleaner
+    path: Terminal › cb_direct_control
+    kind: text
+    chapter: ch18
+    summary: "The second run, 18 Nov 11:55–12:26. The floor had reset to dirty, so the whole passenger deck was cleaned again. Behind one yellow tech door was the air support unit, which took the dirt. The elevator's tech deck stays locked for another day."
+    points:
+      - text: "Progress from the dropped 09:47 run was not kept: the floor was fully dirty again, with 100% battery and a fresh 40-minute timer."
+      - text: "Standing on a yellow door offers \"O · Open tech door\"; the Event Log says \"door open\"."
+      - text: "One room holds an orange tile; parked on it, the panel reads \"Air Support unit · E Service\". The trash icon by Waste bin capacity asks \"Throw away trash — Emergency waste disposal — Are you sure you want to throw out the trash?\" Yes logs \"drop dirt\" (10.138 L → 0.000 L)."
+      - text: "The elevator panel lists \"1 Passenger Deck (current)\" and \"2 Tech Deck (locked)\". Choosing 2: \"Tech Deck locked. Wait 24 more hour(s).\""
+      - text: "Standing on a green cabin door offers \"K · Knock at the door\"; a knock logs only \"knock door\". Three doors were knocked without any notification."
+      - text: "At 12:26 a connection blip closed the window, and cb_direct_control answered \"[NEXT CLEANUP SCHEDULED AFTER 23H:55M:24S]\"."
+      - text: "A game hint at 14:42 calls the dumping sabotage: \"The sabotage triggered emergency protocols. The crew is dealing with the aftermath. Wait for the situation to develop.\""
+        hint: true
+      - text: "Which tech room holds the air unit, and which cabin is yours, differ per player but stay fixed (mistarg wiki). The answer for this save is not recorded. A room only shows its air unit after the robot has driven through it."
+        hint: true
+    mentions: [cleaner-bot, silver-odyssey]
+
+  - id: silver-odyssey-apology
+    title: "Silver Odyssey: the crew apologises"
+    file: Silver Odyssey Ship Channel
+    path: Messenger › Silver Odyssey Ship Channel
+    kind: text
+    chapter: ch18
+    transcript: act2_messenger_silver_odyssey_apology.txt
+    summary: "A day after the dirt went into the air system, the crew posts a public apology and insists the air is fine. With it comes the \"My name is roomba\" achievement, and the tech deck opens."
+    points:
+      - text: "\"The Silver Odyssey crew would like to expend our sincere apologies to all the passengers and promise that all malfunctions will be fixed shortly.\""
+      - text: "\"Please be assured that the air filtration system is working as intended and there is no reason to worry about it.\""
+      - text: "Posted 19 Nov 12:23, when the robot's 24-hour lockout ended, together with the achievement \"My name is roomba\"."
+      - text: "A game hint at the same time: \"The tech deck is accessible during the emergency cleanup. Navigate through it, find the 3 items, and deliver them to the cabin.\""
+        hint: true
+    mentions: [silver-odyssey, cleaner-bot]
+
+  - id: robot-cleaner-tech-deck
+    title: "Robot Cleaner: the tech deck"
+    file: Robot Cleaner
+    path: Terminal › cb_direct_control
+    kind: text
+    chapter: ch18
+    summary: "The third run, 19 Nov. The elevator now goes up to a small tech deck of closed rooms. Behind the first door is a diary. Carrying it, every cabin door still offers only a knock, and after too many wrong knocks the bot is pulled from you with error 719."
+    points:
+      - text: "The elevator panel now reads \"2 Tech Deck\" with no lock. The tech deck is one corridor with eight yellow doors into rooms shown as unknown, a robot station by the elevator, and a striped ladder at one end."
+      - text: "Opening a door (\"door open\") shows a gold-outlined container inside the room. Parked on it: \"Diary found · T Pick up diary\"."
+      - text: "The legend gains \"Unknown Area\", \"Locked Area\" and \"Container\"."
+      - text: "Every cabin door on the passenger deck offers only \"K · Knock at the door\", even while carrying a diary."
+      - text: "After the knocks, the window turned to a large \"719\" and \"[MANUAL CONTROL OVERRIDE] Property of CORE Teche Since 2100\"."
+      - text: "Wrong knocks add up across runs: three on 18 Nov and four on 19 Nov gave error 719 on the fourth. Find your own cabin first (someone knocks back on it, per the mistarg wiki), then bring the three diaries there one at a time. Which door is yours differs per player."
+        hint: true
+    mentions: [cleaner-bot, silver-odyssey]

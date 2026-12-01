@@ -1,0 +1,316 @@
+# People. summary = the one-line answer to "who is this?".
+# facts: { text, src (document id), quote?, inferred?: true (my connection, not stated), hint?: true (may help solve a puzzle) }
+# aliases are matched case-sensitively, as whole words, to auto-link names in transcripts.
+type: person
+items:
+
+  - id: executor
+    name: "The Executor"
+    aliases: [Executor]
+    summary: "You. A new private investigator for \"History Unfolded\", hired through a CORIE job centre."
+    chapter: ch0
+    facts:
+      - { text: "Your user ID is FREEL_[your ID].", src: diary }
+      - { text: "The contract calls you the Executor. It forbids contacting the Hirer and asks you to avoid CORIE where possible.", src: contract }
+      - { text: "Your first diary entry is dated 17.05.2251, your first day on the job.", src: diary }
+    related: [aurana, the-hirer, history-unfolded]
+
+  - id: aurana
+    name: "Aurana Strogova"
+    aliases: [Aurana Strogova, Aurana, Strogova]
+    summary: "The Handler. Your only permitted contact with the people who hired you."
+    avatar: assets/characters/aurana_strogova_avatar.png
+    contact: true
+    chapter: ch0
+    facts:
+      - { text: "Signs the contract as a \"Handler\" representing a third party.", src: contract }
+      - { text: "Told you \"they think it's all connected\".", src: diary }
+      - { text: "You describe her as cold and dedicated, \"Ex-military i would say, if not something more serious\".", src: diary }
+      - { text: "Sent you the corrupted cargo manifest.", src: cargo-manifest }
+      - { text: "Sent the Trade & Shipment Database link and, later, five old news channel IDs.", src: v3-news }
+      - { text: "\"Yes we did, it's Mars, and now you know it.\" The investigation was a test of whether you'd be helpful.", src: aurana-report }
+      - { text: "Paid you, offered a new contract and a place on REPNODE-M7's maintenance crew, and asked you to buy your own ticket so the money can't be traced.", src: aurana-report }
+      - { text: "Vladimir says your next debrief comes \"When you reach Mars. Either me or She\", perhaps meaning her.", src: vladimir-osiris, inferred: true }
+      - { text: "She was Jean Flanders. Jean's last journal entry: \"Jean Flanders is dead. She died the night I escaped that office. I am no longer Jean. I am Aurana.\"", src: jean-journal }
+      - { text: "Vladimir: \"you would have to speak to your handler, Aurana, regardless … there is no more Jean. Only Aurana.\" She will contact and debrief you on the station.", src: vladimir-aurana }
+      - { text: "Where the name came from \"is a story that only She will tell you. If she decided to do it. I guess you will have to gain her trust for that.\"", src: vladimir-aurana }
+      - { text: "After the break-in she did \"intelligence recon, intelligence reports\" for a nameless man's group, \"one of many, ushering in hope\".", src: jean-journal }
+      - { text: "On the station: \"I feel free. My whole life was basically a golden cage … My work for Osiris means a lot to me.\"", src: aurana-arrival }
+      - { text: "Keeps you officially at History Unfolded, with your cover as a CEDRT engineer, and sets your first task: get to know Chris Tong.", src: aurana-arrival }
+      - { text: "Gives you CODEX and a Network Map, and calls your first week \"an introduction — successfully completed\".", src: aurana-tong-report }
+      - { text: "After the TX-71 raid: \"your real work starts now\". Earn reputation, credits and items; take Market jobs; hire mercenaries.", src: aurana-raid-debrief }
+      - { text: "When CIS arrives over a leak, she tells you that every Osiris person and asset on the station must lie low, \"Including you\".", src: aurana-raid-debrief }
+    related: [the-hirer, executor, repnode-m7, osiris, jean-flanders, chris-tong, cedrt, bolt, cis]
+
+  - id: skypovski
+    name: "Martin Skypovski"
+    aliases: [Martin Skypovski, Skypovski]
+    summary: "A USOL CDC captain who led security at the Skylift when the march turned deadly."
+    avatar: assets/characters/martin_skypovski_avatar.png
+    contact: true
+    chapter: ch2
+    facts:
+      - { text: "Wrote the After Action Report on the Skylift operation. Its status, failed.", src: rec-a3 }
+      - { text: "USOL CI later recommended his honourable discharge.", src: usol-ci-2193 }
+    related: [usol, skylift-incident, nordman]
+
+  - id: webb
+    name: "Simon Webb"
+    aliases: [Simon Webb, Webb]
+    summary: "Lead investigator on VIIBOT's test of the strange couplings."
+    avatar: assets/characters/simon_webb_avatar.png
+    contact: true
+    chapter: ch3
+    facts:
+      - { text: "Signed Assessment CT1702.3, the couplings test.", src: assessment-ct1702 }
+      - { text: "Wrote that he had \"never seen a material like that\".", src: assessment-ct1702 }
+    related: [viibot, the-couplings, simon]
+
+  - id: the-algorithm
+    name: "The Algorithm"
+    aliases: [The Algorithm, Algorithm]
+    summary: "A machine whose predictions CORE's leadership follows. It is also a Messenger contact (avatar \"A1\")."
+    avatar: assets/characters/the_algorithm_avatar.png
+    contact: true
+    chapter: ch2
+    facts:
+      - { text: "\"The Algorithm predicted that and approved\" the withdrawal from a planet.", src: operation-tripe }
+      - { text: "A speaker objects, \"Since when did we start to trust that machine blindly?\" The answer: since the Overseers said so.", src: operation-tripe }
+      - { text: "Galahad Johnston closes his log with \"let the Algorithm guide us\".", src: operation-tripe }
+    related: [core, rings]
+
+  - id: snn
+    name: "SNN"
+    aliases: [SNN]
+    summary: "A Messenger contact shown with an SNN logo. Who or what it is isn't known yet."
+    avatar: assets/characters/snn_avatar.png
+    contact: true
+    facts: []
+
+  - id: hacker
+    name: "Hooded contact"
+    aliases: []
+    summary: "A Messenger contact with a hooded, glitched avatar (file name \"hacker\"). Display name not recorded yet."
+    avatar: assets/characters/hacker_avatar.jpg
+    contact: true
+    facts: []
+
+  - id: nordman
+    name: "Augustus Nordman"
+    aliases: [Augustus Nordman, Nordman]
+    summary: "The USOL CI major who closed the Sky Lift investigation in 2193. Now retired, he says it was a setup."
+    chapter: ch2
+    facts:
+      - { text: "Signed the 2193 investigation results as \"USOL CI, Major Nordman\".", src: usol-ci-2193 }
+      - { text: "Blamed a power surge igniting volatile gases, and called the commanding officers \"biased and potentially corrupt\".", src: usol-ci-2193 }
+      - { text: "Listed in OPS_Archive as \"Maj. Augustus Nordman\".", src: ops-archive }
+      - { text: "Now a retired USOL colonel, 69. User ID 685179.", src: nordman-profile }
+      - { text: "Says the Skylift incident \"was a setup\" and his \"gas\" verdict \"is bullshit\". He was \"advised\" by Colonel Kirch of the CDC to close it, and promoted when Kirch \"retired\".", src: nordman-chat }
+      - { text: "\"most of that Sky Lift is still in place, holding its secrets. It is probably guarded by CORE forces\".", src: nordman-chat }
+    avatar: assets/characters/augustus_nordman_avatar.png
+    contact: true
+    related: [usol, skypovski, skylift-incident, kirch]
+
+  - id: matheus
+    name: "Brother Matheus"
+    aliases: [Brother Matheus, Matheus]
+    summary: "A spiritual leader of the March of Salvation on the Skylift, who survived it."
+    chapter: ch2
+    facts:
+      - { text: "\"Brother Matheus spoke of hope, the Spirit, and the future\" as the march began.", src: s17k }
+      - { text: "After the roar, \"Matheus stood beside me, bloodied but alive.\"", src: s17k }
+      - { text: "Your diary asks you to find an old \"Brother\" mentioned in one of the documents. Matheus is the only Brother named so far.", src: diary, inferred: true, hint: true }
+    related: [march-of-salvation, the-cult, skylift-incident]
+
+  - id: mcmitney
+    name: "Precentor Mc Mitney"
+    aliases: [Mc Mitney]
+    summary: "Gave the order that USOL CDC carry no firearms at the Skylift march."
+    chapter: ch2
+    facts:
+      - { text: "\"Due to Precentor Mc Mitney's orders we were not allowed to carry firearms, as the march was supposed to be peaceful.\"", src: rec-a3 }
+    related: [skylift-incident, usol]
+
+  - id: john
+    name: "John, the \"Engineer\""
+    aliases: []
+    summary: "A protected witness whose sensors say he stood still for three hours while his clothes moved."
+    chapter: ch2
+    facts:
+      - { text: "Signed in as \"Engineer\". Called to the area for an electrical emergency.", src: report-z5815 }
+      - { text: "His multitool shows no movement for 3 hours, but GPS sensors in his uniform and shoes moved south-west.", src: report-z5815 }
+      - { text: "His gear was found near the initial power surge area, more than 2 km from his work area.", src: report-z5815 }
+    related: [skylift-incident]
+
+  - id: cain
+    name: "Simon Cain"
+    aliases: [Simon Cain, Cain]
+    summary: "Ring 5 Sage and controller of a CORE research complex who ordered its evacuation in 2177."
+    chapter: ch5
+    facts:
+      - { text: "Signs as \"Simon Cain, Ring 5 Sage, [redacted] complex controller\".", src: reports-1 }
+      - { text: "Reported to Ring 7 Overseer Faux Chaplin from 2174 to 2177.", src: reports-1 }
+      - { text: "Planned to evacuate data, personnel and samples with 3 VTOLs.", src: reports-2 }
+      - { text: "Probably the \"Simon\" in the radio log, who sends a pilot off with crates. Not confirmed.", src: radio-log, inferred: true }
+    related: [chaplin, rings, artemis-evacuation, simon]
+
+  - id: simon
+    name: "\"Simon\" (radio log)"
+    aliases: []
+    summary: "The voice in the Artemis radio log. It isn't stated which Simon he is."
+    chapter: ch5
+    facts:
+      - { text: "Sends the best pilot off with crates, \"One last time\".", src: radio-log }
+      - { text: "Calls on EMCOM as \"CORE … outpost\" with no answer.", src: radio-log }
+    related: [cain, webb]
+
+  - id: chaplin
+    name: "Faux Chaplin"
+    aliases: [Faux Chaplin, Chaplin, Faux]
+    summary: "The Ring 7 Overseer at a station who received Simon Cain's reports."
+    chapter: ch5
+    facts:
+      - { text: "Addressed as \"Ring 7 Overseer, Faux Chaplin, [redacted] station\".", src: reports-1 }
+      - { text: "Cain's last message ends \"I hope this message reaches you.\"", src: reports-2 }
+    related: [cain, rings]
+
+  - id: canti
+    name: "Doctor Canti"
+    aliases: [Canti]
+    summary: "A doctor at Cain's complex after a sample exploded."
+    chapter: ch5
+    facts:
+      - { text: "\"Doctor Canti thinks we will be ok by ourselves\" after 5 were wounded.", src: reports-1 }
+    related: [cain]
+
+  - id: geremy
+    name: "Geremy"
+    aliases: [GEREMY, Geremy]
+    summary: "A pilot on the craft in the black box recording."
+    chapter: ch5
+    facts:
+      - { text: "Pilot 1 calls out \"GEREMY! ARE YOU OK?\" after the first impact.", src: black-box }
+
+  - id: johnston
+    name: "Galahad Johnston"
+    aliases: [Galahad Johnston, Johnston]
+    summary: "Ring 1 \"Conjurer\" in CMU Unit Delta 12, sent to shut down an energy transfer corridor."
+    chapter: ch2
+    facts:
+      - { text: "Signs his personal log \"CMU Unit 'Delta 12', Galahad Johnston, Ring 1, Conjurer\".", src: operation-tripe }
+      - { text: "Calls USOL \"cowards\" and the locals \"filthy animals\".", src: operation-tripe }
+    related: [cmu, rings, sky-arch, the-algorithm]
+
+  - id: duct
+    name: "Farwin Duct"
+    aliases: [Farwin Duct, Duct]
+    summary: "An Overseer accused of hypocrisy in an intercepted conversation."
+    chapter: ch2
+    facts:
+      - { text: "\"You, Farwin Duct, are a hypocrite, as you are an Overseer as well.\"", src: operation-tripe }
+    related: [rings]
+
+  - id: malloy
+    name: "Konrad Malloy"
+    aliases: [Konrad Malloy, Malloy]
+    summary: "A CORE BioTech senior researcher who performed the Experiment 1702 autopsy."
+    chapter: ch0
+    facts:
+      - { text: "Concluded the specimen was \"one of the first colonists\" trapped in the area.", src: experiment-1702 }
+    related: [core]
+
+  - id: makarov
+    name: "Andrej Makarov"
+    aliases: [Andrej Makarov, Makarov]
+    summary: "A Soyuz sector geologist who found the 3 km ring."
+    chapter: ch0
+    facts:
+      - { text: "Signs the 2168 geological scan.", src: geological-scan }
+    related: [soyuz, the-ring]
+
+  - id: foul
+    name: "… Foul"
+    aliases: [Foul]
+    summary: "The Ring 5 Core Tech author of the Magnetism results. First name redacted."
+    chapter: ch0
+    facts:
+      - { text: "Author line, \"[redacted] Foul, Ring 5 [redacted], Core Tech\".", src: magnetism }
+    related: [rings, core]
+
+  - id: blevsky
+    name: "Major Blevsky"
+    aliases: [Blevsky]
+    summary: "The interrogator at a USOL security outpost in 2201."
+    chapter: ch0
+    facts:
+      - { text: "On the survivors, \"Same as all of them. Memory loss and disorientation.\"", src: the-interrogation }
+    related: [beck, kovalsky, vanished-squad]
+
+  - id: beck
+    name: "Sgt. Beck"
+    aliases: [Beck]
+    summary: "A survivor of a squad that vanished on patrol and was missing for 26 years."
+    chapter: ch0
+    facts:
+      - { text: "Lost three hours in what felt like minutes, while \"the sun did not move\".", src: the-interrogation }
+    related: [vanished-squad, blevsky]
+
+  - id: kovalsky
+    name: "Lt. Kovalsky"
+    aliases: [Kovalsky]
+    summary: "The officer who reported on the bodies and survivors of the vanished squad."
+    chapter: ch0
+    facts:
+      - { text: "Suggests further study of the soldiers \"using advanced techniques of different sorts\". Blevsky calls him a \"Heartless bastard\".", src: the-interrogation }
+    related: [vanished-squad]
+
+  - id: corvin
+    name: "Alio Corvin"
+    aliases: [Alio Corvin, Corvin]
+    summary: "An Astrocrop planetary manager at the 2183 biofarm meeting."
+    chapter: ch0
+    facts:
+      - { text: "\"We would need to test those foods on someone anyway\".", src: biofarm-revision }
+      - { text: "The 2182 Project \"Demeter\" letter that unveils SBS4 is signed \"Dr. Alio Covin\" of Astrocrop Biotech. It may be the same person, misspelt.", src: demeter-document, inferred: true }
+    related: [astrocrop, sbs4]
+
+  - id: shepherd
+    name: "Silvia Shepherd"
+    aliases: [Silvia Shepherd, Shepherd]
+    summary: "An Astrocrop planetary manager who asked where the CMU security forces had gone."
+    chapter: ch0
+    facts:
+      - { text: "Asked about \"the CMU? The security forces that you had patrolling the area?\"", src: biofarm-revision }
+    related: [astrocrop, cmu]
+
+  - id: somrei
+    name: "Farhad Somrei"
+    aliases: [Farhad Somrei, Somrei]
+    summary: "The farm's chief botanist, growing the plant from CORE's specimen."
+    chapter: ch0
+    facts:
+      - { text: "\"I have never seen a cellular structure like that.\"", src: biofarm-revision }
+    related: [astrocrop]
+
+  - id: samantha
+    name: "Samantha"
+    aliases: [Samantha]
+    summary: "A CORE Tech scientific supervisor from the Zvezdochka lab complex. Surname redacted."
+    chapter: ch0
+    facts:
+      - { text: "Reminded Astrocrop of the deal: test the plants \"without asking questions\".", src: biofarm-revision }
+      - { text: "\"Those damn plants could either save us all or doom humanity.\"", src: biofarm-revision }
+    related: [zvezdochka, core, astrocrop]
+
+  - id: the-hirer
+    name: "The Hirer"
+    aliases: [Hirer]
+    summary: "Whoever is really behind your contract. Unnamed, and off limits."
+    chapter: ch0
+    facts:
+      - { text: "You may not contact the Hirer at any point. The Hirer decides whether the mission succeeds.", src: contract }
+      - { text: "You suspect they already know a lot: \"they seem to be very well informed\".", src: diary }
+      - { text: "They already knew it was Mars. Aurana: \"we needed to know if you were going to be helpful\".", src: aurana-report }
+      - { text: "Aurana's employer had found the Gobbler complex \"but was not able to breach it\", and has offered you an extended contract.", src: aurana-report }
+      - { text: "Vladimir: \"Now you know whom you are working for\": Osiris, through History Unfolded, with Jean Flanders, now Aurana, as your Handler.", src: vladimir-aurana }
+    related: [aurana, history-unfolded, gobbler, osiris]

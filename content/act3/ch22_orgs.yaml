@@ -1,0 +1,14 @@
+# Organisations first met in chapter 22.
+type: org
+items:
+
+  - id: valeriani-foundation
+    name: "Valeriani Foundation"
+    aliases: [Valeriani Foundation inc, Valeriani Foundation, Valeriani]
+    summary: "A family foundation under the Terra Mater letterhead, serving \"the Valeriani bloodline\". It wants its own comlink channel to the Mars surface."
+    chapter: ch22
+    facts:
+      - { text: "Its letterhead reads \"Valeriani Foundation inc\" over \"Terra Matter\".", src: valeriani-request }
+      - { text: "Calls itself \"the Fund\" and its cause one of \"enduring dynastic import\".", src: valeriani-request }
+      - { text: "Offers to cover all costs and make donations in return for a Mars channel \"to serve the purposes of our Dynasty alone\".", src: valeriani-request }
+    related: [ozren-navratil, terra-mater, mars, repnode-m7]

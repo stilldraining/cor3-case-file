@@ -1,0 +1,241 @@
+# Documents from chapter 8, the start of Act 2 (played 2026-11-17).
+type: document
+items:
+
+  - id: aurana-departure
+    title: "Aurana: safe travels"
+    file: Aurana Strogova
+    path: Messenger › Aurana Strogova
+    kind: text
+    chapter: ch8
+    transcript: act2_messenger_aurana_departure.txt
+    summary: "After you buy the ticket, Aurana tells you the shuttle is slow, to finish any business you have left, and that your new base will be ready when you dock."
+    points:
+      - text: "The ticket to REPNODE-M7 (TERAX, KF-507-8) was bought on 17 Nov. The confirmation said 4,500 CR, but the game took 3,500."
+      - text: "\"one of those KF-507 transit shuttle models\": slow to reach you, slower to reach Mars."
+      - text: "\"Your new base of operations would be ready the moment you dock at a space station … Additional resources would be available to you later.\""
+      - text: "\"make sure to take everything you need from your current location.\" Departing warns: \"You won't be able to come back here\"."
+    mentions: [aurana, repnode-m7, mars]
+
+  - id: boarding-room
+    title: "Prepare for flight, and waking up"
+    file: (scene)
+    path: cor3.gg › Depart
+    kind: text
+    chapter: ch8
+    transcript: act2_wake_up.txt
+    summary: "You pack an armour vest, a box of junk and a uSSD drive, leave, and wake from a bad dream on the ship, deciding to fix the old disk reader."
+    points:
+      - text: "The CCS \"Class-3 Colonial\" armour vest: \"Walking through a CEDRT in it would certainly help with infiltration and raise less suspicion from security.\""
+      - text: "The box of junk is \"Never found time to sort this one out\"; you mean to go through it on the flight."
+      - text: "The departure sends you to the real m7.repnodemassive.tech page, a trailer of a ruined city, then back to \"Wake up\"."
+      - text: "On waking: \"Another cursed dream. Something is messing with my head. Damn space travel.\" Then the plan: repair \"the drive or the disk reader\" to stave off the headaches."
+    mentions: [repnode-m7, ussdp-78x, mr7-reader]
+
+  - id: mr7-first-read
+    title: "MR-7 reader, first read"
+    file: USSDP-78X
+    path: MR-7 Media Reader 78x › USSDP-78X
+    kind: image
+    chapter: ch8
+    src: assets/act2/ussdp_78x_drive.png
+    thumb: assets/thumbs/act2_ussdp_78x_drive.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/SM_Core_Tech_Info_Disk_01.png
+    transcript: act2_mr7_reader_first_read.txt
+    summary: "The drive the reader calls \"SECRET DATA #1\". Its first read fails: damaged partition table, ECC errors, then \"READER MALFUNCTION\"."
+    points:
+      - text: "A grey CORETECH uSSD, serial SN-A2089-99D-3K201, firmware v1.12.03, 256 GB, \"Disk health warning\" with 67% media wear."
+      - text: "OS name Coretech_infodisk_batch4corp; security footprint CORE-CADL-BASIC."
+      - text: "The log points to a support page, coretech.corie, and the controller CST-HR23 Rev.B."
+        hint: true
+      - text: "It ends \"SYS:FATAL READER MALFUNCTION\" and offers FIX."
+    mentions: [ussdp-78x, mr7-reader, core, cadl]
+
+  - id: coretech-site
+    title: "CoreTech: Let us guide you"
+    file: coretech.corie
+    path: Browser › https://coretech.corie
+    kind: text
+    chapter: ch8
+    transcript: act2_coretech_home.txt
+    summary: "The Core's own corporate site. It sells the reader's firmware, and describes itself as humanity's \"guiding hand\" and \"architects of continuity\"."
+    points:
+      - text: "\"Before The Core there was chaos in the face of change. Through consolidation we have brought about a new age of peace\". 78,964 stations, 20.76B members."
+      - text: "MAGNETIC TECH: \"mField ® technology for use in civilian mining operations … as well as weapon systems development in the collaboration with CORE Arms.\""
+      - text: "Chips \"both “classical” silicon based and new Nergalium-79 based\"; long-range data transfer on \"IWT ® technology\", the same IWT your CORIE terminal runs on."
+      - text: "Under Additional PC & Server Components, the MR-7 row offers firmware v1.16.05, v1.15.04, v1.13.01 and v1.12.03."
+        hint: true
+    mentions: [core, mr7-reader]
+
+  - id: evid-file
+    title: "EVID-CIS-MAIN-C2R1856.2"
+    file: EVID-CIS-MAIN-C2R1856.2
+    path: MR-7 Media Reader 78x › USSDP-78X
+    kind: text
+    chapter: ch8
+    summary: "The one file on the repaired drive: a timeline of 20 evidence fragments. 6 are unlocked so far."
+    points:
+      - text: "Repairing the reader (\"Discreader repairing\": clear E-27, E-41 and E-52, calibrate, SYNC to 100%, READ) unlocks 4 fragments of 20."
+      - text: "Updating the reader's firmware from the terminal unlocks 2 more, 6 in all."
+      - text: "R_CACHE_7F2B: a body-cam still, see its own entry."
+      - text: "A9F3C1_0047: a short video of a glowing ring in the dark. Not embedded here."
+      - text: "SND_44100_AA19: a video of a large chamber in session, rows of seats around a central floor. Not embedded here."
+      - text: "The ring in A9F3C1_0047 may be the 3 km ring. Nothing says so."
+        inferred: true
+        hint: true
+    mentions: [mr7-reader, ussdp-78x, the-ring]
+
+  - id: r-cache-7f2b
+    title: "R_CACHE_7F2B"
+    file: R_CACHE_7F2B
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: image
+    chapter: ch8
+    date: { sort: "2027", label: "2027.05.20" }
+    src: assets/act2/r_cache_7f2b.png
+    thumb: assets/thumbs/act2_r_cache_7f2b.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/jevhlj54klvhl45n4jlkbjrevl76mnh32jkhk.png
+    summary: "A body-camera frame: a military vehicle blown off its wheels on a dirt road through savanna. Stamped 2027, more than two centuries before now."
+    points:
+      - text: "Overlay: \"2027.05.20 21'39'09 N / BODY CAM 2 21'55'06 E\"."
+      - text: "Top left, a skull emblem with the words \"NO.MERCY\"."
+      - text: "Flat-topped acacia-like trees, dry grass and dust: a hot, dry, Earth-like landscape, not a colony."
+      - text: "The coordinates read as roughly 21° N, 21° E, which on Earth falls in the central Sahara."
+        inferred: true
+    mentions: [terra]
+
+  - id: restored-screen
+    title: "17_NOISE_B_441_02"
+    file: 17_NOISE_B_441_02
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: image
+    chapter: ch8
+    date: { sort: "2204", label: "2204" }
+    src: assets/act2/restored_screen.png
+    thumb: assets/thumbs/act2_restored_screen.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/erjohg43jongh4j3kbcjk3hnjkefvhrfjkerv.png
+    summary: "A heavily glitched frame of a monitor in a dark room, showing a pale face in profile beside columns of unreadable data."
+    points:
+      - text: "One of the first fragments restored. The reader's timeline labels it 17_noise_b_441_02, with a Historical Time of 2204."
+      - text: "rec_19_11_00, announced at the same time, is a separate fragment on the timeline, not this image."
+    mentions: [mr7-reader]
+
+  - id: semakin-chat
+    title: "Vladimir Semakin: a case"
+    file: Vladimir Semakin
+    path: Messenger › Vladimir Semakin
+    kind: text
+    chapter: ch8
+    transcript: act2_messenger_semakin.txt
+    summary: "An unknown contact adds you over an encrypted channel and sends two reports about a missing woman, \"a case I need your help with\"."
+    points:
+      - text: "He reaches you, not the other way round: \"A NEW USER HAS ADDED YOU TO THEIR CONTACT LIST · Source: Encrypted channel\"."
+      - text: "\"Please review these documents. They contain important information about a case I need your help with.\""
+    mentions: [semakin, police-report, search-party-report]
+
+  - id: police-report
+    title: "Police Report: Missing Person"
+    file: Police Report - Missing Person
+    path: Messenger › Vladimir Semakin
+    kind: image
+    chapter: ch8
+    date: { sort: "2250-08-18", label: "Luna, August 18, 2250" }
+    src: assets/act2/police_report_missing_person.webp
+    thumb: assets/act2/police_report_missing_person.webp
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/fdhkjgerhvekjwhcewkjhkjre/43klhgherjkvhrbkjrvntlrkjhvlerkvre.webp
+    transcript: act2_police_report_missing_person.txt
+    summary: "A 28-year-old woman disappears on Luna on the way to a private launch site guarded by a PMC. A witness saw a man open a hidden garage in a hill."
+    points:
+      - text: "Filed by Sergeant McMaffee, CSPS station 3 (council security patrol station). Reported by her mother, Suzanna Flanders, 64."
+      - text: "She went \"for a spin\" with her boyfriend, last seen leaving interstate 65 towards a private launch site. The PMC guards say the car never arrived; jammers block scans inside."
+      - text: "The witness, a 54-year-old garbage disposal manager, heard a drooling man shout \"VLADIMIR - WE HAVE A CRIMINAL - MOUNT THE HORSES\"."
+      - text: "The man pushed a rock, a voice asked \"Please state your name and rank\", and a garage door slid open, before a patrol car dragged him away."
+      - text: "A handwritten note in blue ink at the bottom right reads \"f-10bt-ust.corie\", an in-game site."
+        hint: true
+    mentions: [luna, flanders, mcmaffee, launch-site, semakin]
+
+  - id: search-party-report
+    title: "Search Party Report"
+    file: Search Party Report
+    path: Messenger › Vladimir Semakin (also on the desktop)
+    kind: image
+    chapter: ch8
+    date: { sort: "2250-08-21", label: "August 21, 2250" }
+    src: assets/act2/search_party_report.png
+    thumb: assets/thumbs/act2_search_party_report.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/fdhkjgerhvekjwhcewkjhkjre/erbhjrekbhtrkjhckjehbkjrhvjkekbjrh.png
+    transcript: act2_search_party_report.txt
+    summary: "Three days later the search team finds an artificial hill, the stripped car inside it, and barrels carrying several people's DNA. The suspect is an ex-military PMC operator."
+    points:
+      - text: "From CSCH (council security central hub). \"an artificial hill with a cavity in it was found\"."
+      - text: "\"Near the car, several barrels with some [REDACTED] were located … Traces of multiple DNA's were found on the barrels as well.\""
+      - text: "\"Suspect in question - [REDACTED] Ex military, corporate forces, PMC operator. Whereabouts unknown.\""
+      - text: "\"The launch site is sealed … The automatic security system is armed and requires additional codes for access.\""
+    mentions: [launch-site, luna, council]
+
+  - id: a9f3c1-0047
+    title: "A9F3C1_0047"
+    file: A9F3C1_0047
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch8
+    src: assets/act2/a9f3c1_0047_still.png
+    thumb: assets/thumbs/act2_a9f3c1_0047.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/kljrehg43oigh34ibj323oi54jb4l5kj32.mp4
+    summary: "A 2.5-second clip restored with the first sync: a jagged, glowing ring of structures around a single bright point of light in the dark."
+    points:
+      - text: "Format video. Its Historical Time field is blank, the only restored fragment without one."
+      - text: "The ring turns slowly; nothing in the frame is labelled."
+    mentions: [mr7-reader]
+
+  - id: rec-19-11-00
+    title: "REC_19_11_00"
+    file: REC_19_11_00
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: audio
+    chapter: ch8
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/43jo5jbklerfjvlkecjoi3hj56kln5jlkbv4jkjv4.mp3
+    summary: "A 7-second audio recording, Historical Time 2066, restored with the first sync. Not described here: Claude can't listen to audio."
+    points:
+      - text: "Format audio, Historical Time 2066. The reader announced it as restored together with r_cache_7f2b."
+      - text: "It shares its year, 2066, with uio_sync_771, the Icarius mission broadcast. It may be part of the same event."
+        inferred: true
+    mentions: [mr7-reader, uio-sync-771]
+
+  - id: snd-44100-aa19
+    title: "SND_44100_AA19"
+    file: SND_44100_AA19
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch8
+    date: { sort: "2040-06-04", label: "4 June 2040" }
+    src: assets/act2/snd_44100_aa19_still.png
+    thumb: assets/thumbs/act2_snd_44100_aa19.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/pmo6j5049u2398vh329h4toijk43chkj.mp4
+    summary: "A live SNN news broadcast from 4 June 2040: \"HISTORICAL AGREEMENT UNDER CORE'S GUIDANCE\", signed by national delegations in a guarded round chamber."
+    points:
+      - text: "Historical Time 2040. The ticker reads \"SNN · JUNE 04, 2040 · AM 11:37 · HISTORICAL AGREEMENT UNDER CORE'S GUIDANCE\", marked LIVE."
+      - text: "Delegates sit at a ring of desks under a row of national flags, with armed guards in tactical gear behind them; at the centre table, men sign papers."
+      - text: "A banner behind the chamber carries a looped, three-pointed knot emblem."
+      - text: "Restored after the reader's firmware update, with img_cache_f91."
+    mentions: [core, mr7-reader]
+
+  - id: img-cache-f91
+    title: "IMG_CACHE_F91"
+    file: IMG_CACHE_F91
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch8
+    date: { sort: "2230-11-06", label: "6 November 2230" }
+    src: assets/act2/img_cache_f91_still.png
+    thumb: assets/thumbs/act2_img_cache_f91.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/lktntjbklerjhvlk43h4jk3hvkj23hckj4h5bkj4b.mp4
+    summary: "A live V3 broadcast of a Perpetual Council session on 6 November 2230: \"FACTIONS DISPUTE NEW CORE SECURITY DIRECTIVES\". A delegate throws his papers in the air."
+    points:
+      - text: "Historical Time 2230. The ticker reads \"LIVE | PERPETUAL COUNCIL SESSION\", \"FACTIONS DISPUTE NEW CORE SECURITY DIRECTIVES\", \"NOVEMBER 6, 2230 | ETC 09:11\", with the V3 logo."
+      - text: "Nameplates on the table read SOYUZ and OSIRIS. A man in white stands and flings his papers; the woman at the OSIRIS seat watches."
+      - text: "The clip breaks up into digital corruption at the end."
+      - text: "Restored after the reader's firmware update, with snd_44100_aa19."
+      - text: "The \"Perpetual Council\" is probably the Council met in earlier chapters."
+        inferred: true
+    mentions: [council, soyuz, core, v3-news, mr7-reader]

@@ -1,0 +1,17 @@
+# Objects first met in chapter 7.
+type: object
+items:
+
+  - id: sbs4
+    name: "SBS4"
+    aliases: [SBS4]
+    summary: "Astrocrop's plant growth compound, made with Core Tech's help. Seamus Malkob was given it at a Martian initiation rite, and people died."
+    chapter: ch7
+    facts:
+      - { text: "\"Synthetic brassinosteroids Biostimulant, Version 4\", from Astrocrop's Project \"Demeter\" (2182). Crops grow at least 84% faster.", src: demeter-document }
+      - { text: "Astrocrop planned animal tests, hoped to \"prolong their life span\", and meant to ship a vitamin solution with SBS4 \"all around the solar system\".", src: demeter-document }
+      - { text: "The canister reads \"SBS4 BIOSTIMULANT\", \"Product of MARTIAN GENERAL FARM\".", src: demeter-photo }
+      - { text: "\"They called it \"SBS4\". I remember dizziness, gut pain, and then nothing.\" Afterwards \"others started to die, horribly\".", src: malkob-chat }
+      - { text: "The cargo manifest's \"Sealed fluid modules (BIOHAZARD WARNING)\" line ends in an SBS4 code, which opens the Demeter folder.", src: cargo-manifest, hint: true }
+      - { text: "Your diary concludes \"they have decided to test an actual bio weapon on humans\".", src: diary-finale }
+    related: [astrocrop, generational-farm, malkob, lead-compound, core]

@@ -1,0 +1,39 @@
+# Objects first met in chapter 20.
+type: object
+items:
+
+  - id: krva-bb
+    name: "KRVA BB"
+    aliases: [KRVA BB, KRVA_BB, KRVA_BB.eb52x]
+    summary: "Chris Tong's photo drone, Mark 3: \"designed for low altitude flights and reconnaissance\", though he'd rather it were used for photo-hunting."
+    chapter: ch20
+    facts:
+      - { text: "Presented by CiTo16 on the techf0r.corie forum, with a link that didn't work.", src: forum-krva-bb }
+      - { text: "Its design file, KRVA_BB.eb52x, is encrypted; Cypher+ opens it as a Mark 3 blueprint \"issued for approval\".", src: krva-bb-blueprint }
+    related: [chris-tong, mantis]
+
+  - id: mantis
+    name: "Mantis"
+    aliases: [Mantis, Mantis drone, R4D4, R4RD]
+    summary: "A combat drone designed by Chris Tong, which Aurana calls \"one of the most efficient combat aerial drones on the market\". His blueprint is labelled R4D4 Mark 2."
+    chapter: ch20
+    facts:
+      - { text: "\"Mantis_drone_R4RD(TONG).png\": drone \"R4D4\" Mark 2, a large-scale prototype issued for approval.", src: r4d4-blueprint }
+      - { text: "Aurana: \"that is one of the most efficient combat aerial drones on the market.\"", src: aurana-tong-report }
+      - { text: "It may be the drone Tong must hand over to win his freedom.", src: tong-email, inferred: true }
+    related: [chris-tong, krva-bb, tx-71]
+
+  - id: tx-71
+    name: "TX-71 board"
+    aliases: [TX-71, TX-71 board, tx-71]
+    summary: "A prototype drone-controller board that lifts performance by 10% or more. Terra Mater is stockpiling them; a mercenary fetched the one from the Kuote outpost, and it is in your stash."
+    chapter: ch20
+    facts:
+      - { text: "\"fully compatible with different types and classes of aerial drones, enhancing the general performance by 10+ percent on average\".", src: tx71-board-note }
+      - { text: "Not on the open market: \"still considered a prototype\".", src: tx71-board-note }
+      - { text: "An earlier prototype sits on the \"Koute\" asteroid outpost, \"very lightly protected\".", src: tx71-board-note }
+      - { text: "Terra Mater \"has been looking for those prototypes and stockpiling them\".", src: aurana-tong-report }
+      - { text: "To fetch it, the outpost's codes must go onto a physical chip and a mercenary must be hired.", src: aurana-tong-report }
+      - { text: "No chip step appeared: the Hire panel came with Kuote and the TX-71 preset. Bolt brought the board back, and it is now in your stash.", src: bolt-raid }
+      - { text: "Someone else was looking for the same board. You keep it, sensing \"it will be of good use to us later on\".", src: aurana-raid-debrief }
+    related: [kuote, terra-mater, chris-tong, mantis, bolt]

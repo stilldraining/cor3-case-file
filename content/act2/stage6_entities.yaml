@@ -1,0 +1,17 @@
+# People first met in chapter 11.
+type: person
+items:
+
+  - id: emilia
+    name: "Emilia"
+    aliases: [Emilia]
+    summary: "A woman at Velluto whom the Vokrt boss is trying to buy out. His secret, and his weak spot."
+    chapter: ch11
+    facts:
+      - { text: "Anton: \"She is not like the others … She listens.\" The manager: \"You are getting attached.\" \"I already am.\"", src: backroom-local }
+      - { text: "Her name is enough to make Anton deal: \"I wonder if your boys will still show up when they find out about Emilia.\"", src: antonovich-chat }
+      - { text: "Velluto granted \"Antonovich\" the removal of a companion \"from active rotation\". Probably her.", src: velluto-files, inferred: true }
+      - { text: "Velluto's registry: companion C-034, \"Active (Restricted)\" under a \"Private arrangement pending\" (entry 7712-EM).", src: velluto-staff }
+      - { text: "The relocation notes: \"Removed\", \"transferred to external custody\", \"No further contact permitted\". The arrangement went through.", src: velluto-staff }
+      - { text: "Her status entry is numbered 7712-EM, like PALIMPSEST's lost order V-7712: her release looks tied to that delivery.", src: velluto-staff, inferred: true }
+    related: [zonitch, velluto]

@@ -1,0 +1,29 @@
+# Organisations first met in chapter 13.
+type: org
+items:
+
+  - id: mo-chemical
+    name: "MO Chemical"
+    aliases: [MO Chemical, EmoChemical]
+    summary: "Harry Wells's chemical company and Private Club client CL-441: acid shipments, rerouted convoys, and money paid to keep regulators away."
+    chapter: ch13
+    facts:
+      - { text: "Daniel: \"their product lines extend beyond their official catalogues and are focused on very new models\".", src: daniel-chat }
+      - { text: "Client CL-441, \"Requires Narrative Shielding\", \"linked to 3 convoy reclassification events\".", src: pc-partners }
+      - { text: "\"Projected revenue from acid derivative compounds increases 28% following corridor adjustment.\"", src: pc-partners }
+      - { text: "The board: \"strategic asset\"; a memo: \"high yield, low transparency asset … Liability insulation required.\"", src: pc-executive }
+      - { text: "Paid 2,900,000 for \"Regulatory Shielding\" against \"Shipment Batch A-77\".", src: pc-budget }
+      - { text: "Private Club acid shipments are \"rerouted through private dock registry linked to MO Chemical\".", src: pc-employeesinfo }
+      - { text: "Its yard log: acid drums with \"compound residue inconsistent with intake declaration\", two \"not located\", pry marks, and intruders who \"can smell it\".", src: hwells-files }
+    related: [harry-wells, private-club, volker, theta-9]
+
+  - id: section-13
+    name: "Section 13"
+    aliases: [Section 13]
+    summary: "Private Club's black-ops division. Its operators at Moon Outpost Delta end up dead, missing, detained or given new identities."
+    chapter: ch13
+    facts:
+      - { text: "Level 5 operators in \"Deep Cover\", \"Identity Reassignment\" and \"Internal Neutralization\"; several list \"Moon Outpost Delta\" as their last assignment.", src: pc-employeesinfo }
+      - { text: "\"Two Section 13 operators declared non-operational. Identity reassignment request filed\".", src: pc-executive }
+      - { text: "\"Continuity does not require biological persistence.\"", src: pc-personnel }
+    related: [private-club, outpost-delta, moon-incident, ghost-facility]

@@ -1,0 +1,38 @@
+# Places first met in chapter 13.
+type: place
+items:
+
+  - id: ghost-facility
+    name: "The Ghost Facility"
+    aliases: [Ghost Facility, Administrative Hold Facility]
+    summary: "Private Club's blacksite, with wardens, sedated detainees and \"unlisted holding chambers\". Its director reports straight to the board."
+    chapter: ch13
+    facts:
+      - { text: "Staffed by Blacksite Operations: \"Detainee Management\", \"Detainee Transfer Oversight\", \"Facility Director\"; a blueprint revision \"includes unlisted holding chambers\".", src: pc-employeesinfo }
+      - { text: "A medic \"Filed internal concern regarding detainee sedation protocol\"; a Section 13 operator is \"Held at Ghost Facility\".", src: pc-employeesinfo }
+      - { text: "\"Administrative Hold Facility expansion approved.\" Plan Blackglass, for an escape: \"Asset neutralization authorized.\"", src: pc-executive }
+      - { text: "Linked by a hidden corridor, \"Administrative Hold-Link-01 | Classified | Blacksite Node | Hidden\".", src: pc-route-auth }
+    related: [volker, section-13, private-club]
+
+  - id: outpost-delta
+    name: "Moon Outpost Delta"
+    aliases: [Moon Outpost Delta, Outpost Delta]
+    summary: "A Private Club outpost on the Moon where something went wrong with Section 13, the \"Moon Incident\"."
+    chapter: ch13
+    facts:
+      - { text: "Last assignment of at least seven Section 13 operators, most now terminated, deceased or detained.", src: pc-employeesinfo }
+      - { text: "\"Moon Outpost Delta internal instability.\"", src: pc-executive }
+    related: [section-13, moon-incident, luna]
+
+  - id: silver-odyssey
+    name: "Silver Odyssey"
+    aliases: [Silver Odyssey, Silver Odyssey Ship Channel]
+    summary: "A VoidCarrier Group passenger and cargo ship that welcomes you aboard. Its portal is silo.local.corie."
+    chapter: ch13
+    facts:
+      - { text: "\"part of the “VoidCarrier Group” space fleet, delivering passengers and cargo for more than 30 years\".", src: silver-odyssey-msg }
+      - { text: "It hopes \"your voyage would be pleasant\", so you seem to be on board.", src: silver-odyssey-msg, inferred: true }
+      - { text: "Its supplemental systems are failing: \"neither ship archive nor even the cleaner bot are working\". The portal silo.local.corie is \"in troubleshooting\".", src: silver-odyssey-crew }
+      - { text: "Its cleaner bot, cleaner_bot_4_2, can be driven from your terminal.", src: cleaner-bot-session }
+      - { text: "While it was docked, security asked for the hacker's belongings. The crew said they had got rid of everything, and the captain ordered anything left to be spaced.", src: record-1043 }
+    related: [mars, charlie, cleaner-bot]

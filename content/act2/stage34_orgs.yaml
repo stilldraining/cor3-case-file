@@ -1,0 +1,56 @@
+# Organisations first met in chapter 9.
+type: org
+items:
+
+  - id: exar-solis
+    name: "Exar-Solis"
+    aliases: [Exar-Solis, EXAR-SOLIS]
+    summary: "The Lunar corporation that led the 2105 merger into USOL and holds the Helium-3 monopoly. Suzanna Flanders is one of its general managers."
+    chapter: ch9
+    facts:
+      - { text: "\"under the leadership of Exar-Solis\", old-world corporations merged into USOL in 2105, at Exar-Solis HQ on Luna.", src: infinite-memory }
+      - { text: "Keeps \"the exclusive rights for production of Helium-3 on the Lunar refineries\".", src: infinite-memory }
+      - { text: "Suzanna Flanders is a General Manager there.", src: advisor-profiles }
+    related: [usol, luna, flanders]
+
+  - id: private-club
+    name: "Private Club PMC"
+    aliases: [Private Club, Private Club PMC, PRIVATE CLUB PMC]
+    summary: "A private military company. James Fung's profile lists it as his employer; it denies he ever worked there."
+    chapter: ch9
+    facts:
+      - { text: "James Curtis Fung's employer: \"PMC Contractor, PRIVATE CLUB PMC\".", src: advisor-profiles }
+      - { text: "Its representative \"claimed that no person under that name has been working with them\".", src: investigation-result }
+      - { text: "The launch site where Jean vanished was guarded by a \"local [REDACTED] PMC\". It may be this one.", src: police-report, inferred: true }
+      - { text: "A PMC security detail guards PALIMPSEST's deliveries to Velluto. Which PMC isn't said.", src: vokrt-dialogues, inferred: true }
+      - { text: "Its employee node holds employees_info, biometric_data and dna_registry; breaking in let PALIMPSEST take what they needed.", src: privateclub-node }
+      - { text: "PALIMPSEST: Jean Flanders's \"boyfriend\" worked for Private Club and \"backstabbed his employer somehow\". Their site is Private-Club.PMC.corie.", src: unknown-breach }
+      - { text: "Its public site sells VIP protection, offers to give recruits \"a new life\", and keeps an archive behind a login.", src: private-club-site }
+      - { text: "Its archive, opened at clearance 2 and 3: a blacksite called the Ghost Facility, a Section 13 that loses people at Moon Outpost Delta, and contracts with MO Chemical and Harry Wells.", src: pc-employeesinfo }
+      - { text: "Its board accepted Convoy Theta-9's losses \"in advance of departure\" and pinned the blast on \"external activist cell\".", src: pc-executive }
+      - { text: "It also sells raids: a hijacked SOYUZ satellite over Enceladus, a trap on Terra, a strike on the SOYUZ cruiser Samarra.", src: pc-dark-star }
+      - { text: "Holds Jack Fung at Camp Vernon; its satellite OSN-LUNA17 tracked PALIMPSEST's lost cargo, and it \"tried to retrieve it. And they failed.\"", src: unknown-cargo }
+      - { text: "Most of its Camp Vernon garrison was killed: \"outclassed and outgunned\".", src: unknown-raid }
+    related: [fung, launch-site, velluto, convoy-blast, mo-chemical, harry-wells, section-13, ghost-facility, volker, theta-9, camp-vernon, osn-luna17, vernon-massacre]
+
+  - id: palimpsest
+    name: "PALIMPSEST"
+    aliases: [PALIMPEST, PALIMPSEST, PALIMPEST Group, PALIMPSEST Group]
+    summary: "A shadowy group linked to The Tantrum drug: \"nerds that like to test out substances and have philosophical discussions\", or dangerous criminals."
+    chapter: ch9
+    facts:
+      - { text: "\"Some call them freaks, others - dangerous criminals\".", src: additional-info }
+      - { text: "You wonder: \"Kids playing criminals ? Or some criminals posing as weird kids.\"", src: note-palimpest }
+      - { text: "Right after you read about them, an Unknown contact writes: \"It seems you have been looking for us.\"", src: note-palimpest }
+      - { text: "Their own account: they helped develop \"a new serum, that helps people see the Truth\", which others \"pervert\". They deny any part in the kidnapping.", src: unknown-chat }
+      - { text: "Their manifesto: \"We have no place on any map … We do not seek power. We do not seek followers.\"", src: palimpsest-node }
+      - { text: "Seen as harmless \"eggheads\" by the Vokrt gang, yet they make deliveries to Velluto with a PMC security detail: \"they roll like a fucking corporate.\"", src: vokrt-dialogues }
+      - { text: "Used your breach of Private Club's node: \"You made a breach, we followed. And got what we needed.\"", src: unknown-breach }
+      - { text: "\"Those PMC bastards recently interfered with one of our shipments. Acid batch. They blew up a convoy.\" The cargo went to a shuttle and toward a debris cluster.", src: unknown-vernon }
+      - { text: "They agree to find a team to storm Camp Vernon for Jack, in return for locating their cargo. \"Things are about to escalate.\"", src: unknown-cargo }
+      - { text: "Velluto's analysis: \"unexpected logistical precision\", an informant \"neutralized\", and an internal language \"Designed not to be decoded, but to exclude.\"", src: velluto-files }
+      - { text: "Their Camp Vernon raid found the work already done; they looted the base and say \"we kinda owe you a bit\".", src: unknown-raid }
+      - { text: "Help you into the dead news archive: \"Dead sites are rarely dead. Just... forgotten.\" They also build passhack.exe for jj_private.", src: unknown-atlas }
+      - { text: "\"You asked for information. We delivered.\" They hand over the ATLAS_ARCHIVE folder.", src: unknown-archive }
+      - { text: "On REPNODE-M7, an image in their cipher turns up on a CEDRT server, and you think of asking them for work.", src: palimpsest-cipher-image }
+    related: [the-tantrum, cdea, voktr, velluto, convoy-blast, camp-vernon, dc7-447-x, atlas-information, passhack, d4rk-network]

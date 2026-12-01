@@ -1,0 +1,28 @@
+# Organisations first met in chapter 20.
+type: org
+items:
+
+  - id: cedrt
+    name: "CEDRT"
+    aliases: [CEDRT, CORE Emergency Disaster Response Team]
+    summary: "The CORE Emergency Disaster Response Team, which owns REPNODE-M7. On the station you pose as one of its engineers."
+    chapter: ch20
+    facts:
+      - { text: "Aurana: REPNODE-M7 is \"the monitoring and emergency response station owned by CEDRT (CORE Emergency Disaster Response Team)\".", src: aurana-arrival }
+      - { text: "Your cover is \"a CEDRT engineer, with planetside access\".", src: aurana-arrival }
+      - { text: "Chris Tong has worked \"on several CEDRT space stations across the solar system\".", src: dossier-cs-tong }
+      - { text: "Tong thinks CEDRT credentials are \"the easiest one to get nowadays\".", src: tong-email }
+      - { text: "Its Work Chat carries the station's emergency notice and the CIS request to hunt for stolen data.", src: cis-leak-notice }
+      - { text: "Tong puts you on \"a maintenance crew for all the major nodes\", with jobs \"specifically marked for you\" in the Market.", src: tong-warmup }
+    related: [repnode-m7, core, chris-tong, cis, em-rm7-e2l2]
+
+  - id: terra-mater
+    name: "Terra Mater"
+    aliases: [Terra Mater]
+    summary: "A power your diary lists beside USOL, SOYUZ and the CORE. Aurana says it has been hunting down TX-71 prototype boards and stockpiling them."
+    chapter: ch20
+    facts:
+      - { text: "Each mystery \"had someone important involved: Usol, Soyuz, Terra Mater … even the CORE itself\".", src: diary-act3 }
+      - { text: "\"Terra Mater has been looking for those prototypes and stockpiling them. Why — we don't know.\"", src: aurana-tong-report }
+      - { text: "The Valeriani Foundation's letter to REPNODE-M7 carries a \"Terra Matter\" letterhead.", src: valeriani-request }
+    related: [tx-71, usol, soyuz, core, valeriani-foundation]

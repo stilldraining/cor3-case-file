@@ -1,0 +1,380 @@
+# The front door: the case in a few lines, the leads, open questions, and chapters.
+
+meta:
+  title: "COR3 Case File"
+  subtitle: A companion wiki for Fragmentary Order
+  updated: "2026-11-29"
+  act: Act 3
+  mode: Deployment Mode
+  current:
+    chapter: ch22
+    text: "Navratil wants Garrett Sloane traced, but no server you can reach mentions him. Next: earn credits from Market jobs for a search tool (Seeker-IV 10,580 CR) or stronger hardware, then try RM7-N2L2 and RM7-S4WCP (defence 13). The D4RK Market sells access to an unseen server, RM7-W3NCP."
+    docs: [sloane-search, navratil-chat, d4rk-market]
+
+# Each line is plain text; names in it are auto-linked.
+caseLines:
+  - { chapter: ch22, text: "Hacking a CEDRT server turns up the Valeriani Foundation's plea for a private comlink to Mars. Its caretaker, Ozren Navratil, is after the same thing you are, and sets you to trace Garrett Sloane, the CEDRT administrator who took his money and vanished." }
+  - { chapter: ch21, text: "A hired mercenary, Bolt, brings the TX-71 board home from Kuote, though someone else was after it. CORE's CIS arrives hunting data stolen onto the station's network, and Osiris tells you to lie low. Your boss Chris Tong sends you to a compromised server whose encrypted log should tell what happened." }
+  - { chapter: ch20, text: "You leave the ship for REPNODE-M7, a CEDRT station that blocks traffic to and from Mars. Aurana sets you on your new boss, Chris Tong: a drone designer whose files reveal Mantis, a sister in hiding, parents lost on Mars, and a TX-71 board on the Kuote outpost that Terra Mater is stockpiling." }
+  - { chapter: ch19, text: "The cleaner bot finds your own cabin at last and delivers all three diaries there. One opens the Silver Odyssey files and a damaged cargo robot, Fetcher_242; another restores aud_legacy_12, a CORE surveillance frame over Mars, and the drive is complete at 20 of 20. Down in the cleared cargo hold, a passenger's container gives up a data storage, filed as 5CRYPt0L (3). The last diary adds a recording: the crew told security they'd got rid of the hacker's things, and the captain wants anything left spaced." }
+  - { chapter: ch0, text: "In 2251 you take a vague contract from the Handler, Aurana Strogova, to dig up files on experiments from 2170 onward. Who's really paying is off limits." }
+  - { chapter: ch0, text: "Your diary narrows it to four leads, couplings made of an impossible material, a tainted food crop, Project Artemis's secret railguns, and a deadly march on a Skylift." }
+  - { chapter: ch5, text: "CORE turns up in every lead, through Core Tech, CORE BioTech or CORE Arms. Most of the dated documents fall between 2168 and 2201." }
+  - { chapter: ch0, text: "The Handler says \"they think it's all connected\", and your diary suspects \"it's all in one place\". So far no document names that place." }
+  - { chapter: ch6, text: "Aurana sends a cargo manifest with every origin, destination and captain corrupt." }
+  - { chapter: ch7, text: "All four leads end on Mars. Aurana confirms it, says you passed her test, and offers you a job on REPNODE-M7, the Martian station the couplings ship left from." }
+  - { chapter: ch7, text: "The compound has a name, SBS4. Astrocrop made it with Core Tech's help, and a Brother who took it at a Martian rite is still alive at 95." }
+  - { chapter: ch8, text: "You bought the ticket and left. On the shuttle to Mars you repair an old CORETECH disk reader, and the drive you took with you starts giving up evidence: 6 of 20 fragments so far." }
+  - { chapter: ch8, text: "A stranger, Vladimir Semakin, finds you over an encrypted channel and asks for help with a woman who vanished near a PMC launch site on Luna in 2250." }
+  - { chapter: ch18, text: "The Silver Odyssey's crew leaks the login to its broken cleaner bot while scolding Charlie, who is drinking over a \"Jane\". You put the bot in maintenance mode, delete his four letters from its task list, clean the passenger deck, and dump the dirt on its air support unit. The elevator to the tech deck stays locked for a day; then the crew apologises and it opens, with three diaries to deliver." }
+  - { chapter: ch17, text: "Jean's server holds an agent's reports grooming her against her father, her break-in at his office, and her journal: she escaped, joined a secret group and renamed herself Aurana. She is your Handler. Vladimir calls the whole search Osiris's invitation; Jack admits he used her, and offers you a job too." }
+  - { chapter: ch16, text: "Operation Aquarium was the 2231 New Karfagen disaster, claimed by Technofreedom. Vladimir signed its manifesto. He admits he works for Osiris, says your employer History Unfolded is one of its agencies, and calls Technofreedom a cover for stealing an AI." }
+  - { chapter: ch15, text: "Camp Vernon is empty and its guards massacred. Jack Fung makes contact: he says he helped Jean escape and staged her kidnapping, gives you her private server, jj_private, and calls Vladimir a CORE man." }
+  - { chapter: ch14, text: "Private Club's file on Jack Fung shows them drugging him over a lost \"girl\"; he names QQ Energy and is sent to Camp Vernon. PALIMPSEST will storm it if you find their acid cargo, and a PMC satellite shows it adrift as DC7-447-X." }
+  - { chapter: ch13, text: "Jean's Graver friend Daniel trades a hack of MO Chemical's Harry Wells for a Private Club login. Their archive shows a blacksite, a convoy blown up on purpose and blamed on activists, acid shipped for MO Chemical, and a Graver \"JJ\" dropped from their watchlist two weeks before Jean vanished." }
+  - { chapter: ch12, text: "Jean's mother says the police wrote her off as a runaway. Jean called herself JayJay and ran with the Gravers, explorers who trespass in wrecks; her diary tells how she found them." }
+  - { chapter: ch11, text: "Breaking into the Vokrt and Velluto servers leads to Private Club PMC. The lost shipment was blown up by a professional charge, and Jean Flanders's \"boyfriend\" worked for Private Club and betrayed them." }
+  - { chapter: ch10, text: "The drug's makers, PALIMPSEST, find you. They deny the kidnapping, blame whoever distributes their \"serum\", test you with a cube and a false star, then send you after a gang called the Vokrt." }
+  - { chapter: ch9, text: "The woman was Jean Flanders. Her DNA was on barrels of acid and a drug called The Tantrum; the suspect, a PMC corporal called James \"Jack\" Fung, is missing, and the case is cold. Vladimir wants her found, or him." }
+
+# Leads come from the diary's "New Lead Identified" entry.
+type: lead
+items:
+  - id: lead-couplings
+    cover: assessment-ct1702
+    name: "Trace the couplings"
+    aliases: []
+    summary: "Couplings made of an impossible material reached a secret complex \"by accident\". Find the ship that carried them."
+    chapter: ch3
+    quote: "the fact that it got there by accident means it may be worth it to try and find the name of the ship that was used for transportation"
+    facts:
+      - { text: "The diary describes \"smuggled couplings that were brought to a secret complex on a random planet\".", src: diary }
+      - { text: "VIIBOT's test found a material that shuts down any system it touches.", src: assessment-ct1702 }
+      - { text: "The ship was the SPI-S Solaris. It last left REPNODE-M7 in Martian orbit in Aug 2198 and is missing in space.", src: solaris-record }
+    related: [the-couplings, webb, viibot, cargo-manifest, repnode-m7]
+
+  - id: lead-compound
+    cover: biofarm-revision
+    name: "The tainted compound"
+    aliases: []
+    summary: "A compound added to food and tested on people, spread widely enough to cause \"accidents\" around the solar system."
+    chapter: ch1
+    quote: "some sort of a fucked up compound that someone decided to add to the foods and test on people"
+    facts:
+      - { text: "The diary says it may have been distributed by CDEA, \"or some thugs trying to look like those\", and suggests finding an old \"Brother\".", src: diary }
+      - { text: "In 2183 Astrocrop agreed to grow CORE's specimen plant \"without asking questions\". Corvin says \"We would need to test those foods on someone anyway\".", src: biofarm-revision }
+      - { text: "The compound is SBS4, Astrocrop's growth stimulant made with Core Tech's help in 2182. Its canister says \"Product of MARTIAN GENERAL FARM\".", src: demeter-document }
+      - { text: "The Brother, Seamus Malkob, took SBS4 at a rite on Mars. He survived; others \"started to die, horribly\".", src: malkob-chat }
+    related: [astrocrop, generational-farm, cdea, sbs4, malkob]
+
+  - id: lead-artemis
+    cover: project-artemis
+    name: "Project Artemis and the LRMD"
+    aliases: []
+    summary: "CORE's secret railgun programme and its successor. Someone, a \"salesman\", might talk."
+    chapter: ch4
+    quote: "there was something about an ongoing LRMD stuff. Something about railguns and “project Artemis”"
+    facts:
+      - { text: "The Artemis brief, Cain's reports and the complex logs tell the story of an Artemis complex lost in the late 2170s.", src: project-artemis }
+      - { text: "Blueprint M-VI571 shows a CORE Arms prototype, the DSI-15 \"Daisy\".", src: blueprint-m-vi571 }
+      - { text: "The salesman, Thomas Albertson of CORE Arms, finds no prototypes on record, only \"Gobbler\", a mining outpost with a complex inside a mountain.", src: albertson-chat }
+    related: [project-artemis-term, lrmd, cain, complex-mo2, daisy, albertson, gobbler]
+
+  - id: lead-skylift
+    cover: s17k
+    name: "Find the Skylift"
+    aliases: []
+    summary: "A Skylift where a march turned deadly. Which planet it's on is the open question."
+    chapter: ch2
+    quote: "considering the context - it’s likely located on a planet. The question is - which one."
+    facts:
+      - { text: "The diary points to PCF, \"some Cult\", and the USOL officers in the documents.", src: diary }
+      - { text: "USOL CDC, witnesses and a marcher all describe the same incident from different sides.", src: rec-a3 }
+      - { text: "Nordman says the Martian Skylift incident was a setup, his verdict was dictated by Colonel Kirch, and most of the Skylift is still standing.", src: nordman-chat }
+    related: [skylift, skylift-incident, skypovski, nordman, pcf, the-cult, kirch]
+
+questions:
+  - id: q-place
+    text: "Where is the \"one place\" the diary suspects everything leads to?"
+    about: [lead-couplings, lead-compound, lead-artemis, lead-skylift]
+    src: diary
+    settled: { chapter: ch7, text: "Mars. Aurana: \"Yes we did, it's Mars, and now you know it.\"", src: aurana-report }
+  - id: q-hirer
+    text: "Who is the Hirer, and why do they already seem so well informed?"
+    about: [the-hirer, aurana, history-unfolded, osiris]
+    src: diary
+    settled: { chapter: ch17, text: "Osiris, through History Unfolded. Your Handler, Aurana, is Jean Flanders, whom Osiris recruited.", src: vladimir-aurana }
+  - id: q-ship
+    text: "Which ship carried the couplings to the secret complex?"
+    about: [the-couplings, lead-couplings, cargo-manifest]
+    src: diary
+    settled: { chapter: ch7, text: "The SPI-S Solaris, last seen leaving REPNODE-M7 in Martian orbit in 2198.", src: solaris-record }
+  - id: q-skylift-planet
+    text: "On which planet is the Skylift?"
+    about: [skylift, lead-skylift]
+    src: diary
+    settled: { chapter: ch7, text: "Mars. Nordman calls it \"the Martian one\" and says most of it is still in place.", src: nordman-chat }
+  - id: q-sky-arch
+    text: "Is the \"Sky Arch\" in Operation \"Tripe\" the same as the Skylift?"
+    about: [sky-arch, skylift, operation-tripe]
+    src: operation-tripe
+  - id: q-dates
+    text: "When did the Skylift incident happen? The After Action Report says 2191; the handwritten account is headed 2200."
+    about: [skylift-incident, s17k, rec-a3]
+    src: s17k
+  - id: q-simon
+    text: "Which Simon is in the radio log, Simon Cain, Simon Webb, or someone else?"
+    about: [simon, cain, webb]
+    src: radio-log
+  - id: q-cmu
+    text: "Who controls the CMU? CORE Biotech says \"not OUR personnel\", yet a CMU unit works toward CORE's goals."
+    about: [cmu, core]
+    src: biofarm-revision
+  - id: q-ring
+    text: "What is the 3 km ring under the surface, and is it the \"origin site\" Ring 7 mentioned?"
+    about: [the-ring, magnetism, geological-scan]
+    src: geological-scan
+  - id: q-1702
+    text: "Experiment 1702 and Assessment CT1702 share a number. Coincidence?"
+    about: [experiment-1702, assessment-ct1702]
+    src: assessment-ct1702
+    hint: true
+  - id: q-brother
+    text: "Who is the \"Brother\" the diary wants to find, and is he still alive?"
+    about: [lead-compound]
+    src: diary
+    settled: { chapter: ch7, text: "Seamus Malkob, 95, alive and in hiding, with a bounty on his head.", src: malkob-profile }
+  - id: q-cargo
+    text: "What did the evacuation craft carry, five tons that \"may blow the whole area up\"?"
+    about: [artemis-evacuation, black-box]
+    src: black-box
+  - id: q-squad
+    text: "What took a squad for 26 years and returned some of them \"in limbo\"?"
+    about: [vanished-squad, the-interrogation]
+    src: the-interrogation
+  - id: q-sbs4-who
+    text: "Who tested SBS4 on the Brothers at the Martian rite? Malkob only says \"they\" left happy."
+    about: [sbs4, malkob, the-cult]
+    src: malkob-chat
+  - id: q-gobbler
+    text: "What is inside the Gobbler complex, and why could the Hirer not breach it?"
+    about: [gobbler, the-hirer, lead-artemis]
+    src: aurana-report
+  - id: q-kirch
+    text: "Why did Colonel Kirch of the CDC want the Skylift case closed, and where did he \"retire\" to?"
+    about: [kirch, skylift-incident, nordman]
+    src: nordman-chat
+  - id: q-solaris
+    text: "The Solaris has been missing in space since 2198. What happened to it?"
+    about: [repnode-m7, lead-couplings]
+    src: solaris-record
+  - id: q-no-mercy
+    text: "Who are \"NO.MERCY\", and why does the drive hold their body-cam footage from 2027?"
+    about: [r-cache-7f2b, evid-file]
+    src: r-cache-7f2b
+  - id: q-daughter
+    text: "What happened to Suzanna Flanders's daughter, and what was in the barrels inside the hill?"
+    about: [flanders, launch-site, search-party-report]
+    src: search-party-report
+    settled: { chapter: ch9, text: "Jean Flanders's DNA was on the barrels, which held acid and The Tantrum. She is presumed dissolved; officially MIA.", src: investigation-result }
+  - id: q-semakin
+    text: "Who is Vladimir Semakin, and why did he pick you? Is he the \"VLADIMIR\" the stranger shouted for?"
+    about: [semakin, police-report]
+    src: semakin-chat
+    settled: { chapter: ch9, text: "He is the witness: a 54-year-old garbage disposal manager, the man the stranger shouted at. Why he picked you is still open.", src: advisor-profiles }
+  - id: q-tantrum
+    text: "Who makes The Tantrum, and what is PALIMPSEST's part in it?"
+    about: [the-tantrum, palimpsest, cdea]
+    src: additional-info
+  - id: q-fung
+    text: "Where is James \"Jack\" Fung, and why does Private Club deny he worked for them?"
+    about: [fung, private-club]
+    src: investigation-result
+    settled: { chapter: ch14, text: "Private Club has him. After questioning him at the Gargoyle launch site, they sent him to Camp Vernon. Their own file lists him, despite their denial.", src: pc-ghost-site }
+  - id: q-vokrt-backer
+    text: "Who is arming the Vokrt gang and feeding them tips, if they're \"not the ones calling the shots\"?"
+    about: [voktr, zonitch, report-vokrt]
+    src: report-vokrt
+  - id: q-velluto
+    text: "Who owns Velluto, the club \"you know who that belongs to\"?"
+    about: [velluto, report-vokrt]
+    src: report-vokrt
+  - id: q-survivor
+    text: "Who survived the convoy blast, and who placed a charge that matches no terrorist, cartel or PMC munition?"
+    about: [convoy-blast, explosives-report]
+    src: unknown-breach
+  - id: q-boyfriend
+    text: "Who was Jean Flanders's \"boyfriend\", and how did he betray Private Club PMC?"
+    about: [jean-flanders, private-club, fung]
+    src: unknown-breach
+    settled: { chapter: ch15, text: "Probably Jack Fung himself: planted inside Private Club, he got \"attached\" to Jean and helped her escape their capture order.", src: fung-chat }
+  - id: q-em
+    text: "Who is Em, the woman who brought Jean to the Gravers?"
+    about: [em, gravers, jeans-diary]
+    src: jeans-diary
+  - id: q-ghost
+    text: "Who is held in Private Club's Ghost Facility, and what does its director answer for?"
+    about: [ghost-facility, volker, section-13]
+    src: pc-employeesinfo
+  - id: q-moon-incident
+    text: "What happened at Moon Outpost Delta, and what does \"Identity Reassignment\" do to the people it touches?"
+    about: [moon-incident, outpost-delta, section-13]
+    src: pc-executive
+  - id: q-black-sun
+    text: "Who wanted the Black sun, and where was it meant to be placed \"unnoticed\"?"
+    about: [black-sun, feud, packston]
+    src: pc-sonne-4
+  - id: q-camelot
+    text: "What is \"Camelot\", the one place in a SOYUZ cruiser's records that Private Club's employer wanted?"
+    about: [pc-dark-star, soyuz]
+    src: pc-dark-star
+  - id: q-qq-energy
+    text: "What is QQ Energy, the company Jack names under the drug as his real employer?"
+    about: [qq-energy, fung]
+    src: pc-ghost-site
+  - id: q-escape
+    text: "If Jack helped \"the girl\" escape and covered her trail, where is Jean Flanders now?"
+    about: [jean-flanders, fung, diary-ghost-site]
+    src: diary-ghost-site
+    settled: { chapter: ch17, text: "Alive, and now Aurana, your Handler: \"I am no longer Jean. I am Aurana.\"", src: jean-journal }
+  - id: q-vernon
+    text: "Who massacred Camp Vernon's garrison, with a camo cloak and energy weapons \"rare even for CORE\"?"
+    about: [vernon-massacre, fung, diary-camp-vernon]
+    src: unknown-raid
+  - id: q-semakin-real
+    text: "Who does Vladimir Semakin really work for? Jack says CORE or an affiliate, watching the PMCs and him."
+    about: [semakin, operation-aquarium]
+    src: fung-chat
+    settled: { chapter: ch16, text: "Osiris: \"something close to a mix of special agent and an HR\". He says your own employer, History Unfolded, is another Osiris agency.", src: vladimir-osiris }
+  - id: q-aquarium
+    text: "What was Operation Aquarium, the attack on a CORE facility about a decade ago?"
+    about: [operation-aquarium, core]
+    src: fung-chat
+    settled: { chapter: ch16, text: "The New Karfagen disaster of 17 October 2231: the \"Aquarium\" defence system destroyed a cruise liner. Technofreedom, Vladimir among them, claimed it.", src: new-karfagen-disaster }
+  - id: q-osiris
+    text: "What does Osiris want with you and Jean, and who is the \"She\" who would debrief you on Mars?"
+    about: [osiris, semakin, jean-flanders, aurana]
+    src: vladimir-osiris
+    settled: { chapter: ch17, text: "She is Aurana, once Jean Flanders. Osiris recruited Jean and now wants your loyalty: \"we need your help, but we require loyalty\".", src: vladimir-aurana }
+  - id: q-ai-prototype
+    text: "What was the AI prototype Osiris took from the Aquarium, and where is it now?"
+    about: [operation-aquarium, osiris, g-rack]
+    src: vladimir-osiris
+  - id: q-one-more
+    text: "What was Vladimir's \"one more thing before you go\"?"
+    about: [semakin]
+    src: vladimir-osiris
+    settled: { chapter: ch17, text: "That the search was Osiris's \"introduction and an invitation\", and Jean is Aurana.", src: vladimir-aurana }
+  - id: q-balance
+    text: "Who does Jack work for, the people who \"keep the balance in our universe\", \"not CORE, at least not the one you can think of\"?"
+    about: [fung, core]
+    src: fung-offer
+  - id: q-why-me
+    text: "Why did Osiris choose you, and what \"aftermath\" did your investigations have?"
+    about: [osiris, semakin, aurana]
+    src: personal-log-flight
+  - id: q-int-agent
+    text: "Who wrote the INT-JF reports on Jean, and who sent them to her?"
+    about: [jean-flanders, fung, osiris]
+    src: int-jf-reports
+  - id: q-jane
+    text: "Who is Charlie's \"Jane\", the woman he met briefly on the Silver Odyssey?"
+    about: [charlie, jean-flanders]
+    src: cleaner-bot-session
+  - id: q-surveillance
+    text: "What was the 2113 \"CORE SURVEILLANCE\" thermal camera on Mars watching, and why is a fragment called aud_legacy_12 a picture?"
+    about: [core, mr7-reader]
+    src: aud-legacy-12
+  - id: q-hacker-data
+    text: "What is on the data storage from the cargo hold, now 5CRYPt0L (3), and why was the hacker's data packed with passenger stuff rather than Bobby's bits?"
+    about: [fetcher-242, silver-odyssey]
+    src: cargo-deck-search
+    hint: true
+  - id: q-island
+    text: "What is \"the Island\" the Core discovered before 2092, where NIC was unveiled in 2100?"
+    about: [infinite-memory, core]
+    src: infinite-memory
+  - id: q-hedgehog
+    text: "What happened to the frigate Hedgehog near the Venus trade route in 2184? Its file needs Level 7 clearance."
+    about: [infinite-memory, council]
+    src: infinite-memory
+  - id: q-evid
+    text: "Whose evidence is EVID-CIS-MAIN-C2R1856.2, and why was it on a drive in your own room?"
+    about: [evid-file, ussdp-78x]
+    src: evid-file
+  - id: q-gobbler-ring
+    text: "Is the giant oval beside the Gobbler base the 3 km ring from the 2168 scan?"
+    about: [gobbler, the-ring]
+    src: gobbler-image
+    hint: true
+
+  - id: q-tong-parents
+    text: "Who were Chris Tong's parents, and what \"Martian tragedy\" did they die in?"
+    about: [chris-tong, mars]
+    src: tong-email
+  - id: q-tong-drone
+    text: "Who are \"them\", the people Chris Tong must hand a drone to before he is free?"
+    about: [chris-tong, mantis]
+    src: tong-email
+  - id: q-tx71
+    text: "Why is Terra Mater stockpiling TX-71 prototype boards?"
+    about: [terra-mater, tx-71]
+    src: aurana-tong-report
+  - id: q-pamela
+    text: "Is Pamela Flow on REPNODE-M7, and under what name?"
+    about: [pamela-flow, chris-tong]
+    src: tong-email
+
+  - id: q-leak
+    text: "What data was stolen, who stole it, and is it hidden on REPNODE-M7's network?"
+    about: [cis, repnode-m7]
+    src: cis-leak-notice
+  - id: q-board-rival
+    text: "Who else was after the TX-71 board on Kuote, and whose diary does Aurana mean?"
+    about: [tx-71, kuote]
+    src: aurana-raid-debrief
+  - id: q-e2l2
+    text: "What happened to EM[RM7-E2L2], and why is it in emergency mode?"
+    about: [em-rm7-e2l2]
+    src: em-e2l2-server
+  - id: q-intruder
+    text: "Who broke into EM[RM7-E2L2]'s SAI root, and what did they take from its latest backup?"
+    about: [em-rm7-e2l2, rm7-n2ecp]
+    src: e2l2-connection-log
+  - id: q-valeriani
+    text: "Why does the Valeriani Foundation want a comlink to Mars for its \"Dynasty alone\", and why does the station keep ignoring it?"
+    about: [valeriani-foundation, ozren-navratil]
+    src: valeriani-request
+  - id: q-sloane
+    text: "Where did Garrett Sloane go after taking Navratil's payment, and was he really able to open a link to Mars?"
+    about: [garrett-sloane, ozren-navratil]
+    src: navratil-chat
+  - id: q-d4rk
+    text: "Who runs the hidden D4RK servers, and why was their address hidden in a seized scripture?"
+    about: [d4rk-network]
+    src: sw12-sec-report
+
+chapters:
+  - { id: ch0, no: "00", title: "The contract", note: "Desktop files that came with the job." }
+  - { id: ch1, no: "01", title: "Nutcracker / Astrocrop" }
+  - { id: ch2, no: "02", title: "The Sky Lift" }
+  - { id: ch3, no: "03", title: "The couplings" }
+  - { id: ch4, no: "04", title: "The blueprints" }
+  - { id: ch5, no: "05", title: "Project Artemis" }
+  - { id: ch6, no: "06", title: "The manifest" }
+  - { id: ch7, no: "07", title: "Mars", note: "Act 1 finale." }
+  - { id: ch8, no: "08", title: "The shuttle", note: "Act 2, stages 1 and 2." }
+  - { id: ch9, no: "09", title: "The Tantrum", note: "Act 2, stages 3 and 4." }
+  - { id: ch10, no: "10", title: "PALIMPSEST", note: "Act 2, stage 5." }
+  - { id: ch11, no: "11", title: "Velluto", note: "Act 2, stage 6." }
+  - { id: ch12, no: "12", title: "JayJay", note: "Act 2, stage 7 (first part)." }
+  - { id: ch13, no: "13", title: "Clearance", note: "Act 2, stage 7 (second part)." }
+  - { id: ch14, no: "14", title: "Camp Vernon", note: "Act 2, stage 7 (third part)." }
+  - { id: ch15, no: "15", title: "Callsign", note: "Act 2, stage 7 (last part)." }
+  - { id: ch16, no: "16", title: "Aquarium", note: "Act 2, stage 8." }
+  - { id: ch17, no: "17", title: "Only Aurana", note: "Act 2, stage 8 (last part)." }
+  - { id: ch18, no: "18", title: "Tin can", note: "Act 2, stage 9 (first part)." }
+  - { id: ch19, no: "19", title: "Twenty of twenty", note: "Act 2, stage 9 (last part) and stage 10." }
+  - { id: ch20, no: "20", title: "REPNODE-M7", note: "Act 3, the introduction." }
+  - { id: ch21, no: "21", title: "The leak", note: "Act 3: the first mercenary and the CIS leak hunt. Not in the wiki." }
+  - { id: ch22, no: "22", title: "Martian Silence", note: "Act 3: the Codex's Martian Silence thread. Not in the wiki. Current step." }

@@ -1,0 +1,168 @@
+# Documents from chapter 16, Act 2 stage 8 (played 2026-11-18 01:44–02:05).
+type: document
+items:
+
+  - id: fung-address
+    title: "James Curtis Fung: the address"
+    file: James Curtis Fung
+    path: Messenger › James Curtis Fung
+    kind: text
+    chapter: ch16
+    transcript: act2_messenger_fung_address.txt
+    summary: "About three hours after his first chat, Fung sends the address he promised: jj_private. The server is unstable, so get in soon."
+    points:
+      - text: "\"As promised, here's the address jj_private. It seems the server is unstable so might not be always available. Maybe a remote node problem or something.\""
+      - text: "Answering him adds personal_log.txt to the desktop."
+    mentions: [fung, jj-private]
+
+  - id: personal-log-aquarium
+    title: "personal_log.txt: Operation Aquarium"
+    file: personal_log.txt
+    path: Desktop › personal_log.txt
+    kind: text
+    chapter: ch16
+    transcript: act2_personal_log.txt
+    summary: "Your own plan for Operation Aquarium: it was on the news, so find the discontinued \"news archive\" site and hack it."
+    points:
+      - text: "\"I have definitely heard that on the news somewhere … just try the \"news archive\".\""
+      - text: "The site \"has been discontinued quite some time ago\", and its search engine \"might not be working at all\"."
+      - text: "\"Step 1: Find the site / Step 2: Hack the Site / Step 3: Get the information / ... / Step 5: Rejoice!\""
+    mentions: [operation-aquarium]
+
+  - id: unknown-atlas
+    title: "Unknown: the dead archive"
+    file: Unknown
+    path: Messenger › Unknown
+    kind: text
+    chapter: ch16
+    transcript: act2_messenger_unknown_atlas.txt
+    summary: "You ask PALIMPSEST for help with jj_private and Operation Aquarium. They point you at the old news archive's forgotten mirror node, ATLAS_INFORMATION, and start building you a password cracker."
+    points:
+      - text: "\"That archive used to mirror its data through an intermediate grid node … The node still exists. And it still trusts outdated credentials.\""
+      - text: "\"The node has a key-file validation layer. You will have to bypass it manually.\""
+      - text: "For jj_private: \"A brute-force password solver tuned for private nodes like that.\""
+      - text: "They give the connect command for ATLAS_INFORMATION GRID_INTERMEDIATE_ARCHIVE_SERVER; the password is in their message in the game."
+    mentions: [palimpsest, operation-aquarium, semakin, jj-private, atlas-information]
+
+  - id: atlas-node
+    title: "ATLAS_INFORMATION: the key-file test"
+    file: ATLAS_INFORMATION
+    path: Terminal › connect ATLAS_INFORMATION
+    kind: text
+    chapter: ch16
+    transcript: act2_atlas_node.txt
+    summary: "The archive's mirror node holds 1,000 files and one key. A \"File Integrity Test Terminal\" gives you ten testers and a 60-minute cooldown between scans to find which file it is."
+    points:
+      - text: "\"Archive Size: 1000+ files. Classification: INTERMEDIATE.\" \"Use File=[number] to access specific archive entry.\""
+      - text: "Each tester A–J takes a list or ranges of file numbers; a scan reports ON for every tester whose files include the key. Scans are 60 minutes apart."
+      - text: "The right File= number gives \"File decrypted successfully. Archive data extracted. Sending to contact...\", and PALIMPSEST writes back at once."
+      - text: "The key file is different for each player. It's the puzzle of the king and the 1,000 bottles of wine: give tester k every file whose number has binary digit k set, and the ON/OFF pattern spells the number in a single scan. Narrowing ranges (100s, then 10s) works too, but needs the 60-minute waits."
+        hint: true
+    mentions: [palimpsest, atlas-information]
+
+  - id: unknown-archive
+    title: "Unknown: Technofreedom"
+    file: Unknown
+    path: Messenger › Unknown
+    kind: text
+    chapter: ch16
+    transcript: act2_messenger_unknown_archive.txt
+    summary: "PALIMPSEST got into the mirrored archive while you broke the node. Operation Aquarium is tied to Vladimir: they deliver a broadcast transcript, an interrogation and a manifesto naming him, plus passhack.exe for jj_private."
+    points:
+      - text: "\"Operation Aquarium is connected to the name you mentioned.\" \"Vladimir Semakin.\" \"Exactly.\""
+      - text: "\"A manifesto. Group name: Technofreedom. One of the names listed there... is Vladimir.\""
+      - text: "The documents arrive in a desktop folder, ATLAS_ARCHIVE."
+      - text: "\"Your password tool is ready … It should be able to brute-force Jane's server eventually … Expect several hours.\" It is passhack.exe, on the desktop."
+    mentions: [palimpsest, operation-aquarium, semakin, technofreedom, passhack, jj-private]
+
+  - id: new-karfagen-disaster
+    title: "New Karfagen disaster"
+    file: New Karfagen disaster
+    path: Desktop › ATLAS_ARCHIVE › New Karfagen disaster
+    kind: image
+    chapter: ch16
+    date: { sort: "2231-10-17", label: "17 October 2231" }
+    src: assets/act2/new_karfagen_disaster.png
+    thumb: assets/thumbs/act2_new_karfagen_disaster.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/lknjytlkbjvkljfdb/jfkhgfkejwntlnjklbkerjvd.png
+    transcript: act2_atlas_new_karfagen.txt
+    summary: "SNN's live broadcast of G-Rack and ROSTEK's new defence system, the \"Aquarium\", on the New Karfagen asteroid colony. It locks onto a cruise liner full of tourists and destroys it."
+    points:
+      - text: "SNN reporter Vince Darken: \"the new automated defence system presented by G-Rack in collaboration with ROSTEK\", broadcast \"live throughout the solar system\"."
+      - text: "ROSTEK's Malkolm Malinovsky on whether it is AI: \"you know that AI is mostly prohibited, especially in military systems. And although there are some ways to pass that, we … do not abuse that.\""
+      - text: "Zachary Plow: \"I present to you the \"Aquarium\". An all-seeing perimeter defence system that detects targets in a 40 kilometer radius\"."
+      - text: "A liner hit by a test asteroid starts to move; the operator: \"The system has locked the target and is figuring out firing solutions !\" Then: \"Blinding explosion outside\". \"There were hundreds of people ...\""
+      - text: "Plow: \"This was a sabotage ! … it is because we helped the Core ! THEY did not want that to happen - they threatened us !\""
+      - text: "A strip at the top reads \"DEPARTMENT OF SECURITY / Document: \"Sandman and Sons Business Appraisal\"\"."
+    mentions: [snn, g-rack, new-karfagen, zachary-plow, operation-aquarium, core]
+
+  - id: interrogation-protocol
+    title: "Interrogation protocol"
+    file: Interrogation protocol
+    path: Desktop › ATLAS_ARCHIVE › Interrogation protocol
+    kind: image
+    chapter: ch16
+    date: { sort: "2231-10-19", label: "19 October 2231" }
+    src: assets/act2/interrogation_protocol.jpg
+    thumb: assets/thumbs/act2_interrogation_protocol.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/lknjytlkbjvkljfdb/frbjrhtkjvhkjytnklbrjv.jpg
+    transcript: act2_atlas_interrogation.txt
+    summary: "Two days later, G-Rack's on-site CTO Zachary Plow is beaten under interrogation. His engineers changed the asteroid launch so it would hit the colony; the system, a bad copy of a Holoscene AI, crashed and sent the rocks at the ships instead."
+    points:
+      - text: "\"PERSON OF INTEREST: ZA[redacted]G-RACK ON-SITE CTO\". Location and interrogator are \"-CLASSIFIED-\"."
+      - text: "\"They have altered the asteroids collision course so instead of passing near the colony they were supposed to hit it, causing massive damage and deaths of many influential people. But that did not work actually.\""
+      - text: "\"Your \"system\" … is a copy-cat attempt to clone an early version of a Holoscene AI\"; it \"crashed, inverting the programmed flight patterns\", and \"IFF did not work either\"."
+      - text: "The engineers: \"Simon Walls, Freya Kurkwurm, Sergey Plox, and some guy Alexey\", transferred in \"2 days prior to the show\" with a letter from the main office."
+      - text: "\"There is no \"Alexy\", but we have found a manifest embedded in the configuration file.\""
+      - text: "The officer says G-Rack \"set us up with that shit show\": the interrogators were G-Rack's client, perhaps CORE, whom Plow said they had helped."
+        inferred: true
+    mentions: [zachary-plow, g-rack, operation-aquarium, technofreedom]
+
+  - id: manifest-technofreedom
+    title: "Manifest:  Technofreedom"
+    file: "Manifest:  Technofreedom"
+    path: "Desktop › ATLAS_ARCHIVE › Manifest:  Technofreedom"
+    kind: image
+    chapter: ch16
+    src: assets/act2/manifest_technofreedom.jpg
+    thumb: assets/thumbs/act2_manifest_technofreedom.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/lknjytlkbjvkljfdb/grejkhkejwhbkjrvrejkh.jpg
+    transcript: act2_atlas_manifest.txt
+    summary: "The manifesto found in the Aquarium's configuration: Technofreedom claims the disaster as \"an act of liberation\" against AI. It is signed Timur, Zurha, Vladimir and Harold."
+    points:
+      - text: "\"WE ARE THE TECHNOFREEDOM. WE WORK FOR NO ONE. WE DID THIS TO PREVENT THE RISE OF THE AI\""
+      - text: "\"TODAY, WE PERFORM NOT AN ACT OF SABOTAGE, BUT AN ACT OF LIBERATION. WE LIBERATE ALL THOSE RESPONSIBLE FOR THIS ABOMINATION FROM THEIR LIVES.\""
+      - text: "\"WHO ARE INNOCENT WITHIN THOSE HORDES OF INDOLENT VIEWERS THAT CAME TO WITNESS THEIR OWN DOWNFALL.\""
+      - text: "\"WE ARE: TIMUR, ZURHA, VLADIMIR AND HAROLD. SHALL OUR NAMES BE KNOWN !\""
+    mentions: [technofreedom, semakin, operation-aquarium]
+
+  - id: passhack-run
+    title: "passhack.exe"
+    file: passhack.exe
+    path: Desktop › passhack.exe
+    kind: text
+    chapter: ch16
+    summary: "PALIMPSEST's password cracker. Enter the server address and press Scan; it closes, and reopening it shows a four-hour countdown."
+    points:
+      - text: "One field, \"ENTER SYMBOLS\", a system log and a Scan button: \"Press scan to begin password cracking\"."
+      - text: "Started on jj_private at 01:58; reopened, it read \"3h : 59m : 43s\" and \"The process has started\"."
+    mentions: [passhack, jj-private, palimpsest]
+
+  - id: vladimir-osiris
+    title: "Vladimir Semakin: Osiris"
+    file: Vladimir Semakin
+    path: Messenger › Vladimir Semakin
+    kind: text
+    chapter: ch16
+    transcript: act2_messenger_vladimir_osiris.txt
+    summary: "Confronted with Technofreedom, Vladimir admits he works for the Osiris corporation, recruiting people, and says you have worked for Osiris all along through History Unfolded. He calls the Technofreedom story a cover for stealing an AI prototype."
+    points:
+      - text: "\"I work for an agency that is part of a bigger corporation. My job is to find prominent individuals and offer them a job in our organization.\""
+      - text: "\"you have been working for us for quite some time, you know. Or let's say, for one of our other agencies. History unfolded.\""
+      - text: "\"all that Technofreedom agenda was a cover up to acquire the AI prototype and replace it with something much simpler. Technically, the operation was a complete success … It was not our fault but nevertheless it burdens me even now.\""
+      - text: "\"Have you heard of Osiris corporation? I am one of its members, something close to a mix of special agent and an HR.\""
+      - text: "Full answers \"would have to wait until you talk to your handler next time. When you reach Mars. Either me or She would debrief you properly.\""
+      - text: "On Jack: \"he is a ghost, even to us\"; \"we recognized each other when we met near that launch site\"; \"my bet would be on something CORE-related, maybe even CIS\"."
+      - text: "On Jean: \"she was the one we were interested in very much, like you are.\" \"Find her and you will know.\""
+      - text: "It ends on \"One more thing before you go.\" Nothing followed by 02:07, even after a reload."
+    mentions: [semakin, osiris, history-unfolded, technofreedom, operation-aquarium, fung, jean-flanders, mars, aurana, core, launch-site]

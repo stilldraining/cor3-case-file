@@ -1,0 +1,195 @@
+# Documents from chapter 17, Act 2 stage 8 (last part), played 2026-11-18 06:04–06:25.
+type: document
+items:
+
+  - id: jj-private-server
+    title: "jj_private: the server"
+    file: jj_private
+    path: Terminal › connect jj_private
+    kind: text
+    chapter: ch17
+    transcript: act2_jj_private_connect.txt
+    summary: "passhack.exe finds the password at 06:04. Jean's private server, owned by \"J.J.\", holds 16 files: seven intelligence reports, a security incident report, a forum thread and seven untitled journal entries."
+    points:
+      - text: "\"jj_private SERVER … Owner: J.J. Status: CONNECTED. Files: 16 entries\"."
+      - text: "Reading a file costs one terminal attempt, so the 16 files take 16 of them."
+      - text: "Connect with the password passhack.exe shows when it finishes; then type each file name. All 16 must be read before the chats move on."
+        hint: true
+    mentions: [jj-private, passhack, jean-flanders]
+
+  - id: int-jf-reports
+    title: "INT-JF reports"
+    file: INT-JF-01.txt … INT-JF-67.txt
+    path: Terminal › jj_private › INT-JF-*.txt
+    kind: text
+    chapter: ch17
+    transcript: act2_jj_int_reports.txt
+    summary: "Seven confidential reports by a redacted agent who befriended Jean Flanders, used her anger at her father to point her at his secrets, and logged her plan to break into his office. The last says she is missing."
+    points:
+      - text: "INT-JF-01: \"Primary leverage point identified: strained relationship with father, person of interest.\" She is \"receptive to indirect framing and narrative shaping.\""
+      - text: "INT-JF-12: \"Narrative framing regarding corporate secrecy and father Douglas Flanders introduced gradually\"; she is \"susceptible to defection\"."
+      - text: "INT-JF-26 and 43: she thinks Douglas keeps \"physical data storage off-network\", perhaps in his executive office, and starts mapping it."
+      - text: "INT-JF-54: she may be \"trying to determine how this agent knows certain things about internal company and USOL operations.\""
+      - text: "INT-JF-66: \"Subject plans to execute mission in one week. She has arranged to meet this agent after the event.\" A \"Change of behaviour suggests external force or unknown person has been in communication with subject.\""
+      - text: "INT-JF-67: \"Subject is missing. Whereabouts unknown. Last seen in executive office.\""
+      - text: "Jean's journal says an anonymous sender gave her these reports and she believed Jack wrote them; Jack admits he \"had to push her a bit\"."
+        inferred: true
+    mentions: [jean-flanders, douglas-flanders, usol, fung]
+
+  - id: incident-report-ir447e
+    title: "Security Incident Report IR-447-E"
+    file: incident_report.txt
+    path: Terminal › jj_private › incident_report.txt
+    kind: text
+    chapter: ch17
+    transcript: act2_jj_incident_report.txt
+    summary: "Station security's report on the break-in at Douglas Flanders's office: a woman was caught forcing a data cabinet, detained, and escaped by an unknown route. Nothing was taken."
+    points:
+      - text: "\"At approximately 22:14 station time, an unauthorized access alarm was triggered … Office sector E-37-4 assigned to Senior Executive Douglas Flanders.\""
+      - text: "\"Detained individual was female … minor visible facial injuries sustained during containment. Subject did not provide identification\"."
+      - text: "\"Security personnel report that subject escaped custody using an unknown route.\""
+      - text: "Reporting officer \"Lt. Supervisor L. Varga\". The date and the recommended actions are left blank."
+    mentions: [douglas-flanders, jean-flanders]
+
+  - id: graver-forum-shafts
+    title: "Graver forum: Running USOL corp shafts"
+    file: archived_graver_forum_thread.txt
+    path: Terminal › jj_private › archived_graver_forum_thread.txt
+    kind: text
+    chapter: ch17
+    transcript: act2_jj_graver_forum.txt
+    summary: "An archived Graver thread where \"a11_ta1k\" asks how to move through USOL corporate elevator shafts, reach sealed executive floors, and get away fast after tripping an alarm."
+    points:
+      - text: "a11_ta1k: \"if someone had to hypothetically move fast after tripping an alarm would it make more sense to climb upward or drop towards utility decks.?\" C0ldW4ke: \"Drop. Always drop.\""
+      - text: "Coolvac: \"Nothing is full isolated … theres almost always an old engineering route left in place.\""
+      - text: "RingRat07: \"Corporate shafts are not begginer runs and USOL is not so kind to intruders\"."
+      - text: "a11_ta1k is probably Jean, planning the break-in; INT-JF-54 says her forum posts covered the same shafts and corridors."
+        inferred: true
+    mentions: [gravers, usol, jean-flanders]
+
+  - id: jean-journal
+    title: "Untitled files: Jean becomes Aurana"
+    file: untitled_file_01.txt … untitled_file_07.txt
+    path: Terminal › jj_private › untitled_file_*.txt
+    kind: text
+    chapter: ch17
+    transcript: act2_jj_untitled_files.txt
+    summary: "Jean's journal after the break-in. She turns on Jack, hides with the Gravers, is taken in by a nameless man from \"a fringe group of secrecy\", comes to blame The Core, and ends: \"I am no longer Jean. I am Aurana.\""
+    points:
+      - text: "01: Jack \"was the one who initially started opening my eyes to all this\", but \"the very person i thought was holding my hand through this mess might have been causing it\"; she saw it in \"the frame of him standing in that garage\"."
+      - text: "02: an unknown sender says she \"had done the right thing\" and sends \"these intelligence reports.. they must have been written by him\"."
+      - text: "03: she hides among the Gravers; supplies arrive from the same unseen sender."
+      - text: "04: \"I met the man who has been sending the messages … the group were conduits of hope, a fringe group of secrecy\". He shows her \"those reports Jack wrote, the official statements from that night\"."
+      - text: "05–06: she starts doing reconnaissance for him; \"it is not USOL … but the game masters, The Core.\""
+      - text: "07: \"intelligence recon, intelligence reports, an irony not lost on me\". \"Jean Flanders is dead. She died the night I escaped that office. I am no longer Jean. I am Aurana.\""
+      - text: "The nameless man's group is probably Osiris; Vladimir says recruiting her was their goal."
+        inferred: true
+    mentions: [jean-flanders, aurana, fung, gravers, douglas-flanders, usol, core, osiris]
+
+  - id: vladimir-aurana
+    title: "Vladimir Semakin: only Aurana"
+    file: Vladimir Semakin
+    path: Messenger › Vladimir Semakin
+    kind: text
+    chapter: ch17
+    transcript: act2_messenger_vladimir_aurana.txt
+    summary: "Vladimir's \"one more thing\": Jean is Aurana, your Handler, and the whole search was Osiris's introduction and invitation. He blames her breakdown on Jack, whom he calls Jake, a \"partner\" agent working for someone else."
+    points:
+      - text: "\"consider this as an introduction and an invitation. Now you know whom you are working for and what we are capable of doing.\""
+      - text: "\"Our goal was to recruit her into our ranks … What happened though was an unfortunate \"side effect\" from exposure to the 3rd party, Jake. He interfered, playing his own agenda\"."
+      - text: "\"Jean got her freedom and a cause to live for, her father got rid of a potential leak.\""
+      - text: "\"if you think that your investigations had no aftermath... let's say you are incorrect.\""
+      - text: "\"you would have to speak to your handler, Aurana, regardless.\" Where the name came from \"is a story that only She will tell you\"."
+      - text: "\"We will provide you with the missions, but the choice is always yours.\" \"Aurana will contact and debrief you … there is no more Jean. Only Aurana.\""
+    mentions: [semakin, aurana, jean-flanders, osiris, fung, douglas-flanders, mars, repnode-m7]
+
+  - id: fung-offer
+    title: "James Curtis Fung: the offer"
+    file: James Curtis Fung
+    path: Messenger › James Curtis Fung
+    kind: text
+    chapter: ch17
+    transcript: act2_messenger_fung_offer.txt
+    summary: "Jack admits he was watching Jean's father while posing as a Private Club man, and pushed Jean to hurry. He works for \"people that would like to keep the balance in our universe\", and offers you a job."
+    points:
+      - text: "\"I had to keep an eye on her father while pretending to be part of the PMC … Jean's mission got in contradiction with the main assignment, so I had to push her a bit\"."
+      - text: "\"her father is one of the main guys in USOL … He tightened his security because of that whole affair\"."
+      - text: "\"I am working for people that would like to keep the balance in our universe.\""
+      - text: "\"if I wanted to harm you, it would have been enough to report your activities to the council or any local authority. Instead, I offer you a job\"."
+      - text: "\"I will contact you when you get to the station. Loose ends would not cut themselves, you know...\""
+      - text: "You tell him only that Jean is alive."
+    mentions: [fung, jean-flanders, douglas-flanders, usol, private-club, repnode-m7]
+
+  - id: personal-log-flight
+    title: "personal_log.txt: a hell of a flight"
+    file: personal_log.txt
+    path: Desktop › personal_log.txt
+    kind: text
+    chapter: ch17
+    transcript: act2_personal_log_flight.txt
+    summary: "Your log takes stock: Aurana is Jean, you were working for Osiris, and Jack's people want to \"balance\" the universe. You will confront Aurana on the station, and expect Vladimir and Jack to make rival offers."
+    points:
+      - text: "\"Aurana is Jean, I was working for Osiris, got myself involved with some crazy \"universe balancers\" guys\"."
+      - text: "\"Both Gravers and Palimpest seem to be decent guys. Well, Palimpest is working with CDEA so might be careful about that\"."
+      - text: "On Private Club: \"they do not really know about my involvement and might not be happy about it at all.\""
+      - text: "Jack \"said he is \"not CORE, at least not the one you can think of\". What does that even mean ? There is only one CORE …\""
+      - text: "On Vladimir: \"Something tells me that he is not Vladimir at all.\""
+      - text: "\"There are also a few things that might be worth finishing before I arrive, could be something interesting.\""
+    mentions: [aurana, jean-flanders, osiris, gravers, palimpsest, cdea, private-club, fung, core, semakin, technofreedom, history-unfolded]
+
+  - id: ticket-68756
+    title: "Ticket #68756"
+    file: Ticket #68756
+    path: Desktop › Ticket
+    kind: text
+    chapter: ch17
+    summary: "A ticket panel appears on the desktop once the chats are done: destination Mars, REPNODE-M7 Orbital Station, ship TERAX KF-507-8, with a LEAVE THE SHIP button."
+    points:
+      - text: "\"Ticket #68756 · During the flight · Destination MARS, REPNODE-M7 ORBITAL STATION · Ship: TERAX, KF-507-8 · LEAVE THE SHIP\"."
+      - text: "Leaving the ship starts Act 3, but the mistarg wiki warns that Act 2's last stage (the cleaner bot, fragment 20) can't be finished afterwards. Finish it first."
+        hint: true
+    mentions: [repnode-m7, mars]
+
+  - id: dump-k3-91f
+    title: "DUMP_K3_91F"
+    file: DUMP_K3_91F
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch17
+    src: assets/act2/dump_k3_91f_still.png
+    thumb: assets/thumbs/act2_dump_k3_91f.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/astljkjglkerjvblkn6534hkj.mp4
+    summary: "Fragment 17, Historical Time 2045: a 3-second WORLD TV clip of figures in suits and a lit dump truck crossing a smoking industrial wasteland."
+    points:
+      - text: "Format video, Historical Time 2045. Restored at 06:20 with frame_88291 and out_ch7_bk, after the Vladimir and Jack chats."
+      - text: "A WORLD TV logo in the corner. Smokestacks on the horizon, a cliff on the right, a figure with a backpack tank in the foreground, a dog at the edge of the frame; the clip ends in black."
+    mentions: [mr7-reader]
+
+  - id: frame-88291
+    title: "FRAME_88291"
+    file: FRAME_88291
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch17
+    date: { sort: "2074-04-02", label: "2 April 2074" }
+    src: assets/act2/frame_88291_still.png
+    thumb: assets/thumbs/act2_frame_88291.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/lk4jbvlkewjntrlkbjlkdfjsd.mp4
+    summary: "Fragment 18, Historical Time 2074: helmet-camera footage from \"HMC-Z.TOMASSON\" as armed figures in suits stand over the wearer."
+    points:
+      - text: "Format video, Historical Time 2074, about 5 seconds."
+      - text: "Overlay: \"CAM: HMC-Z.TOMASSON\", \"MISSION:\" blurred out, \"2074.04.02 | 01:59:21 GST\", \"O²: 98%\", \"SUIT INTEGRITY: 100%\", \"HEART RATE: 75 BPM\", \"COMM LINK: STABLE\"."
+      - text: "The camera looks up at three suited figures holding rifles; earlier frames show a gauntlet and a rifle in the dark at 10 °C. It ends in black."
+    mentions: [mr7-reader]
+
+  - id: out-ch7-bk
+    title: "OUT_CH7_BK"
+    file: OUT_CH7_BK
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: audio
+    chapter: ch17
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/l4kjgl4k3ejbnlktbgfkldjvd.mp3
+    summary: "Fragment 19: a 7-second audio recording, Historical Time 2074. Not described here: Claude can't listen to audio."
+    points:
+      - text: "Format audio, Historical Time 2074, the same year as frame_88291."
+    mentions: [mr7-reader]

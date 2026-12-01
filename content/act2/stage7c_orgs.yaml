@@ -1,0 +1,14 @@
+# Organisations first met in chapter 14.
+type: org
+items:
+
+  - id: qq-energy
+    name: "QQ Energy"
+    aliases: [QQ Energy]
+    summary: "The company Jack Fung names, drugged, when Private Club asks who he really works for."
+    chapter: ch14
+    facts:
+      - { text: "\"I will ask again - who do you work for ?\" \"I … I … energy …\" \"QQ Energy … what … no …\"", src: pc-ghost-site }
+      - { text: "Your diary: \"that company - \"QQ Energy\", I need to find more about it probably\".", src: diary-ghost-site }
+      - { text: "Your diary: \"The only last clue I have is \"QQ Energy\". Finding out about that company could lead me to the guy.\"", src: diary-camp-vernon }
+    related: [fung, private-club]

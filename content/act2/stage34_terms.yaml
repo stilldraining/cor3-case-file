@@ -1,0 +1,17 @@
+# Terms and places first met in chapter 9.
+type: term
+items:
+
+  - id: the-tantrum
+    name: "The Tantrum"
+    aliases: [The Tantrum, Tantrum]
+    summary: "An unidentified hallucinogenic drug. Barrels of it were found in a CDEA lab in 2247 and beside Jean Flanders's car in 2250."
+    chapter: ch9
+    facts:
+      - { text: "Exposure caused \"extensive hallucinations, vomiting, panic attacks and \"magic horrors\"\" for almost 8 hours.", src: additional-info }
+      - { text: "Barrels labelled \"The Tantrum\" were seized at the CDEA's Flavius base in 2247; nobody could identify the chemistry.", src: additional-info }
+      - { text: "\"that damned drug … So many people died of it and no one knew where it came from.\"", src: note-palimpest }
+      - { text: "The barrels in the hill on Luna held it, and Jean Flanders's DNA.", src: investigation-result, inferred: true }
+      - { text: "PALIMPSEST calls the original \"a new serum, that helps people see the Truth\" and says it was not mind control, until others started \"distributing\" it.", src: unknown-chat }
+    related: [palimpsest, cdea, flavius, jean-flanders]
+

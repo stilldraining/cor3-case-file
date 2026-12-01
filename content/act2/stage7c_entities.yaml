@@ -1,0 +1,15 @@
+# Places first met in chapter 14.
+type: place
+items:
+
+  - id: camp-vernon
+    name: "Camp Vernon"
+    aliases: [Camp Vernon, camp Vernon]
+    summary: "Where Private Club sent Jack Fung after his interrogation. Your diary calls it a PMC ghost site; PALIMPSEST call it a fortress."
+    chapter: ch14
+    facts:
+      - { text: "\"Pack him and head straight to camp Vernon.\"", src: pc-ghost-site }
+      - { text: "Your diary: \"might be worth it to get the guy out of there. He may be of use to me.\"", src: diary-ghost-site }
+      - { text: "PALIMPSEST: \"So you are asking us to storm a fortress\"; they will look for a team.", src: unknown-vernon }
+      - { text: "PALIMPSEST's team found it open and empty of prisoners, its Private Club garrison \"slaughtered\" by someone else. They looted it and took documents from the mainframe.", src: unknown-raid }
+    related: [fung, private-club, palimpsest, vernon-massacre]

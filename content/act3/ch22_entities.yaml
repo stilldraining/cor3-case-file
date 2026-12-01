@@ -1,0 +1,28 @@
+# People first met in chapter 22.
+type: person
+items:
+
+  - id: ozren-navratil
+    name: "Ozren Navratil"
+    aliases: [Ozren Navratil, Navratil]
+    summary: "Caretaker of the Valeriani Foundation, pressing REPNODE-M7's port authority for a private comlink to the Mars surface."
+    chapter: ch22
+    facts:
+      - { text: "Signs as \"Caretaker of the Valeriani Foundation inc\".", src: valeriani-request }
+      - { text: "His third request for a Mars comlink says the earlier ones \"met with silence\".", src: valeriani-request }
+      - { text: "You note that he wants a link to Mars just as you do, and that his Freel code could be a way to reach him.", src: codex-private-matters }
+      - { text: "Wanted to be taken to Mariner City and brought back safely; you can't do that, since Mars is sealed off.", src: navratil-chat }
+      - { text: "Paid a CEDRT administrator, Garrett Sloane, in advance for a Mars comlink; Sloane vanished two sols later. Navratil doubts it was \"just a swindle\".", src: navratil-chat }
+      - { text: "Calls REPNODE-M7 \"this piece of orbital refuse\". He will let you trace Sloane but pays nothing up front.", src: navratil-chat }
+    related: [valeriani-foundation, mars, repnode-m7, garrett-sloane]
+
+  - id: garrett-sloane
+    name: "Garrett Sloane"
+    aliases: [Garrett Sloane, Sloane]
+    summary: "A CEDRT administrator who took Ozren Navratil's money for a comlink to Mars, then disappeared."
+    chapter: ch22
+    facts:
+      - { text: "About a week before you contact Navratil, Sloane promised him a Mars comlink and took payment in advance.", src: navratil-chat }
+      - { text: "He \"evaporated after two sols\". Navratil is \"inclined to believe it wasn't just a swindle\".", src: navratil-chat }
+      - { text: "Your log expects traces of him on the CEDRT servers: \"logs, access records, something\".", src: codex-sloane-lead }
+    related: [ozren-navratil, cedrt, mars]

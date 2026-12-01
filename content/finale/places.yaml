@@ -1,0 +1,31 @@
+# Places first met in chapter 7.
+type: place
+items:
+
+  - id: repnode-m7
+    name: "REPNODE-M7"
+    aliases: [REPNODE-M7, REPNODE]
+    summary: "A station in Martian orbit, one of the REPENT deployment facilities. The Solaris left it in 2198; you're offered a job there."
+    chapter: ch7
+    facts:
+      - { text: "The Solaris's last known point of origin: \"REPNODE-M7 (ID=…), Martian orbit, Aug 2198\".", src: solaris-record }
+      - { text: "\"That REPNODE is one of the REPENT deployment facilities. They usually belong to CEDRT\". The only active emergency zone is Mars.", src: diary-finale }
+      - { text: "Its registry entry shows a silo lid.", src: silo-lid }
+      - { text: "Aurana found you \"a spot on the REPNODE-M7 station as a member of the maintenance crew\". The ship is TERAX, KF-507-8.", src: aurana-report }
+      - { text: "Owned by CEDRT. Aurana: it \"receives and intercepts all incoming and outgoing communications traffic from the planet and then blocks it. Like a giant orbital firewall\".", src: aurana-arrival }
+      - { text: "Your superior here is Chris Tong, a Ring 2 engineer and Overseer.", src: dossier-cs-tong }
+      - { text: "An emergency notice calls all engineers to their superiors; CORE CIS agents meet station security and Council police over \"a leak\".", src: tong-emergency }
+      - { text: "CIS believes stolen data may be stored \"on one of the devices on the station's network\".", src: cis-leak-notice }
+    related: [mars, the-couplings, lead-couplings, cedrt, chris-tong, rm7-e1l2ct, cis, em-rm7-e2l2]
+
+  - id: gobbler
+    name: "Gobbler"
+    aliases: [Gobbler]
+    summary: "A \"mining outpost\" with a complex inside a mountain. The only trace of railgun prototypes in CORE Arms' records."
+    chapter: ch7
+    facts:
+      - { text: "The only thing Thomas Albertson's stock database shows besides \"no prototypes\".", src: albertson-chat }
+      - { text: "Its file is an aerial view: six round hatches, launch-rail structures, and a huge oval ring beside the base.", src: gobbler-image }
+      - { text: "You call it \"a \"Gobbler\" mining outpost\" with \"some complex inside a mountain\". Aurana's employer found the complex earlier \"but was not able to breach it\".", src: aurana-report }
+      - { text: "The oval in the image may be the 3 km ring from the 2168 geological scan. Nothing says so.", src: gobbler-image, inferred: true, hint: true }
+    related: [lead-artemis, project-artemis-term, the-ring, mars]

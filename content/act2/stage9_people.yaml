@@ -1,0 +1,14 @@
+# People first met in chapter 16.
+type: person
+items:
+
+  - id: zachary-plow
+    name: "Zachary Plow"
+    aliases: [Zachary Plow, Mr Plow, Plow]
+    summary: "G-Rack's on-site CTO at New Karfagen. He presented the \"Aquarium\", watched it destroy a liner, and was interrogated two days later."
+    chapter: ch16
+    facts:
+      - { text: "\"Ladies and gentlemen, I present to you the \"Aquarium\".\"", src: new-karfagen-disaster }
+      - { text: "Approved the tech crew's changes to \"the launch sequence\": \"I do not know what exactly they did.\"", src: interrogation-protocol }
+      - { text: "\"You will be transferred to one of our facilities for ... additional questioning.\"", src: interrogation-protocol }
+    related: [g-rack, operation-aquarium, new-karfagen]

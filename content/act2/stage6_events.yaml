@@ -1,0 +1,20 @@
+# Events first met in chapter 11.
+type: event
+items:
+
+  - id: convoy-blast
+    name: "The convoy blast (9912-47-L)"
+    aliases: [9912-47-L, Incident 9912-47-L]
+    summary: "A transport carrying a PALIMPSEST shipment destroyed by a professional charge on an unregistered route. Its escort died; the cargo vanished; one escort may have survived."
+    chapter: ch11
+    facts:
+      - { text: "Blown apart at 03:18 on an unregistered transit route; multiple human remains, no witnesses.", src: incident-9912 }
+      - { text: "A lab-grade RDX/PETN charge, precisely placed, unlike any terrorist, cartel or PMC munition.", src: explosives-report }
+      - { text: "48 tissue fragments, none fit for a full DNA profile.", src: dna-analysis }
+      - { text: "Anton denies any part: \"Do I look like an idiot who'd go against the cartel?\"", src: antonovich-chat }
+      - { text: "PALIMPSEST: one operative lived and \"tried to burn the bridges\".", src: unknown-breach }
+      - { text: "Velluto's manager told Anton the delivery was \"Handled … Professionals\". It may be this one.", src: backroom-local, inferred: true }
+      - { text: "Private Club's files describe Convoy Theta-9: rerouted, overridden, blown up, blamed on activists, one survivor. It may be this blast.", src: pc-route-auth, inferred: true }
+      - { text: "PALIMPSEST now say Private Club \"blew up a convoy\" carrying their \"Acid batch\", and moved the cargo to a shuttle. Probably this blast.", src: unknown-vernon, inferred: true }
+      - { text: "Velluto's side: order V-7712 from PALIMPSEST, a 5-person PMC escort, \"Status: In transit (interrupted)\". Probably this convoy.", src: velluto-files, inferred: true }
+    related: [palimpsest, voktr, private-club, velluto, theta-9, markus-vale, dc7-447-x]

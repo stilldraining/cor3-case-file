@@ -1,0 +1,28 @@
+# People first met in chapter 10.
+type: person
+items:
+
+  - id: zonitch
+    name: "Anton \"Antouan\" Zonitch"
+    aliases: [Anton Zonitch, Zonitch, Antouan, Antuan, Antonovich]
+    summary: "Leader of the Vokrt gang, \"somewhat well known … in certain circles\". Lately obsessed, more violent, and always at the Velluto club."
+    chapter: ch10
+    facts:
+      - { text: "PALIMPSEST names him as the leader of \"The Voktr\".", src: unknown-chat }
+      - { text: "\"He's creepy as fuck, and everyone is scared of him\"; his men say \"he changed recently, became obsessed with something and even more violent\".", src: report-vokrt }
+      - { text: "Rarely shows up to his own gang any more: \"The guy always leaves us alone recently.\"", src: vokrt-dialogues }
+      - { text: "\"obsessed\" and changed: perhaps a user of The Tantrum. Nothing says so.", src: report-vokrt, inferred: true }
+      - { text: "Writes as \"Antonovich\". His private file shows him trying to buy a woman, Emilia, out of Velluto, and being told to stay out of Velluto's business while \"the delivery\" is \"Handled.\"", src: backroom-local }
+      - { text: "Denies stealing PALIMPSEST's shipment: \"Do I look like an idiot who'd go against the cartel?\" Handed over the police file to keep Emilia secret.", src: antonovich-chat }
+      - { text: "To Velluto: \"I want her removed from the system … I will compensate. Fully.\" Velluto: \"Control. Predictability. Silence.\" \"You already have. Without realizing it.\"", src: velluto-staff }
+      - { text: "His gang: \"he was different last time quiet … he doesnt even yell now\". He came in person after they beat a Velluto admin, and punished them: \"we are criminals not idiots\".", src: backroom-files }
+    related: [voktr, velluto, emilia, convoy-blast]
+
+  - id: serhio
+    name: "Serhio"
+    aliases: [Serhio]
+    summary: "PALIMPSEST's informant on the ground, who reports on the Vokrt gang to his \"Boss\"."
+    chapter: ch10
+    facts:
+      - { text: "Signs the intel mail \"From: Serhio\" and asks the boss for help.", src: report-vokrt }
+    related: [palimpsest, voktr]

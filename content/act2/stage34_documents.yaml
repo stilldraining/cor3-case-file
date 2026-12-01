@@ -1,0 +1,190 @@
+# Documents from chapter 9, Act 2 stages 3 and 4 (played 2026-11-17).
+type: document
+items:
+
+  - id: salvation-node
+    title: "Salvation: the prayer"
+    file: fd42:91ac:a:19:7b2:11e:8f01
+    path: Radio › salvation, then Terminal › connect
+    kind: text
+    chapter: ch9
+    transcript: act2_salvation_node.txt
+    summary: "A radio channel called \"salvation\" leads to a hidden node. Answer its question and it plays a prayer to the Spirit asking for protection from \"evil that comes from the skies\"."
+    points:
+      - text: "Near 89 MHz the radio picks up \"Channel: salvation\", an SSTV-style broadcast."
+      - text: "The node asks you to complete: \"Our path has been ..., full of ... and misery. This land offered us nothing, yet we have ... it.\""
+      - text: "The broadcast hides the node's address and password; the answer is \"righteous hardships conquered\"."
+        hint: true
+      - text: "\"Oh Spirit … protect us from evil that comes from the skies ! … let all the -distortion- burn and rot.\""
+      - text: "Rewards: +300 CR, the reader's operation manual, and evidence fragments 7 and 8 (one is an audio clip, FE_55_GDR)."
+      - text: "It addresses the same \"Spirit\" as the Skylift marchers and Seamus Malkob."
+        inferred: true
+    mentions: [the-cult, matheus, malkob, evid-file]
+
+  - id: advisor-profiles
+    title: "Five CORIE profiles"
+    file: CORIE DATABASE
+    path: Messenger › CORIE DATABASE › PERSON …
+    kind: text
+    chapter: ch9
+    transcript: act2_advisor_profiles.txt
+    summary: "The people around Jean Flanders's disappearance, looked up one by one: the witness, the mother, the daughter, the suspect and the investigator."
+    points:
+      - text: "Vladimir Semakin, 54, \"Garbage Disposal Manager\", no permanent registration. The police report's witness was a 54-year-old garbage disposal manager."
+      - text: "Suzanna Flanders, 64: General Manager at EXAR-SOLIS."
+      - text: "Jean Flanders, 28, born Apr. 7 2222, registered at Chateau Vanille, Webb Dome, Luna. Account still \"Active\"."
+      - text: "James Curtis Fung, 34: Corporal, PMC Contractor, PRIVATE CLUB PMC."
+      - text: "Cassius Maelstrom, 45: Captain, Council Security Central Hub, under CMU."
+      - text: "The last three names come from Morse messages on other radio channels."
+        hint: true
+    mentions: [semakin, flanders, jean-flanders, fung, maelstrom, exar-solis, private-club, cmu]
+
+  - id: investigation-result
+    title: "Investigation Result (classified)"
+    file: Investigation Result (Classified)
+    path: Browser › f-10bt-ust.corie (with Vladimir's code) › Desktop
+    kind: image
+    chapter: ch9
+    src: assets/act2/investigation_result_classified.png
+    thumb: assets/thumbs/act2_investigation_result.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/fdhkjgerhvekjwhcewkjhkjre/sdghgkjsjdnvkjdhbjkevhwekjberbrehlbjklkjglfbd.png
+    transcript: act2_investigation_result.txt
+    summary: "Captain Maelstrom's closing report. Jean's DNA was on the barrels, acid probably dissolved her body, and the suspect, James \"Jack\" Fung, may be a serial killer. Case COLD."
+    points:
+      - text: "\"there were traces of their daughter's DNA on those barrels. It is highly likely that the acid was used for body dissolvement.\""
+      - text: "\"she was not the only victim and that \"Jack\" individual, who we suppose IS James Fung, might be a serial killer.\""
+      - text: "Private Club says no one of that name worked for them, and the culprit's photo matches none of their staff."
+      - text: "Fung is \"a veteran of many conflicts, suffering from PTSD\"; teammates call him \"unstable in stressful situations\". His military record is classified."
+      - text: "Both Jean Flanders and James Fung are set MIA. \"Case status set - COLD.\""
+    mentions: [maelstrom, jean-flanders, fung, private-club, launch-site]
+
+  - id: additional-info
+    title: "Additional information: The Tantrum"
+    file: Additional information
+    path: Browser › f-10bt-ust.corie › Desktop
+    kind: text
+    chapter: ch9
+    date: { sort: "2247-01-04", label: "January 4 2247 (news item)" }
+    transcript: act2_additional_information.txt
+    summary: "What was in the barrels: a hallucinogen that put an officer under for 8 hours. The same drug, \"The Tantrum\", turned up in a CDEA cartel lab in 2247. A group called PALIMPEST is linked to it."
+    points:
+      - text: "PALIMPEST Group: \"nothing more than a bunch of nerds that like to test out substances and have philosophical discussions\" (a forum post)."
+      - text: "An officer exposed to the barrels suffered \"extensive hallucinations, vomiting, panic attacks and \"magic horrors\"\" for almost 8 hours; permanent neurological damage is possible."
+      - text: "4 Jan 2247: Council Security raids the \"Flavius\" asteroid base, a CDEA drug lab, and finds barrels labelled \"The Tantrum\" that no one can identify."
+      - text: "The article spells the CDEA out as the \"colony drug enforcement agency\", yet calls it \"one of the most famous drug cartels\"."
+    mentions: [cdea, palimpsest, the-tantrum, flavius, council]
+
+  - id: note-palimpest
+    title: "Note: PALIMPEST Group / The Tantrum"
+    file: "Note: PALIMPEST Group / The Tantrum"
+    path: Desktop
+    kind: text
+    chapter: ch9
+    transcript: act2_note_palimpest.txt
+    summary: "Your own log: you recognise the drug. \"The Tantrum ! … So many people died of it and no one knew where it came from.\""
+    points:
+      - text: "\"Kids playing criminals ? Or some criminals posing as weird kids.\""
+      - text: "\"Maybe it's my chance to find out. I need to keep digging.\""
+      - text: "Reading it raised reputation to 7, and an Unknown contact wrote: \"It seems you have been looking for us.\""
+    mentions: [palimpsest, the-tantrum]
+
+  - id: infinite-memory
+    title: "Infinite Memory archive"
+    file: infinite_memory.corie
+    path: Browser › https://infinite_memory.corie/main
+    kind: text
+    chapter: ch9
+    date: { sort: "2092", label: "2092 – 2205" }
+    transcript: act2_infinite_memory.txt
+    summary: "CORE's analytical archive: eight entries from 2092 to 2205 on the Island, NIC batteries, the founding of USOL and SOYUZ, the first Mars colony ship, and a Council cover-up chaired by Ring 7."
+    points:
+      - text: "2092, \"FARSIGHT\": the Core Colonial Structure meets after \"the discovery of the Island\". \"Only you know all the truth, and it should stay that way forever.\""
+      - text: "2100: Magnus Vervortessen, \"CORE Tech, Ring 5 Overseer\", presents NIC batteries on the Island, a by-product of CORE's classified NullT energy transfer. Early ones exploded; one colony ship was lost after a total blackout."
+      - text: "2105: corporations led by Exar-Solis merge into USOL, \"maximum profit\", with its HQ on Luna. Exar-Solis holds exclusive Helium-3 production on the lunar refineries."
+      - text: "2124: Starprom's CEO declares the Free Space Alliance, SOYUZ, the former BRICS nations, headquartered on Ganymede and Europa."
+      - text: "2150, Project Adonis: the first Mars colony ship, \"Mars Uno\", crash-lands. Survivors hold out until the next wave and form \"a hardened and united community\" that won't talk \"about the cost of it\"."
+      - text: "2184: a file on the Council frigate \"Hedgehog\" near the Venus trade route needs \"Level 7 security clearance\"."
+      - text: "2205, \"FIRECRACKER\": a Perpetual Council session presided by \"Ring 7, Mister J. S. Comtor, CADL\" over a massacre on the \"Horizon\" platform. Comtor ends it: \"all CORE assets are with us.\""
+      - text: "With 7 reputation, reading the second 2105 entry unlocks evidence fragment 9."
+        hint: true
+    mentions: [core, rings, usol, soyuz, exar-solis, council, cadl, mars, luna, terra]
+
+  - id: semakin-code
+    title: "Vladimir Semakin: find her"
+    file: Vladimir Semakin
+    path: Messenger › Vladimir Semakin
+    kind: text
+    chapter: ch9
+    transcript: act2_messenger_semakin_code.txt
+    summary: "Once you've looked everyone up, Vladimir sends the code for the full file, then asks you to find \"the girl, or that monster\"."
+    points:
+      - text: "\"Good. You have done your research. Now I can share the access code with you.\""
+      - text: "\"I need someone who can find the girl, or that monster. I know her parents, they are the good guys, and they need closure.\""
+      - text: "\"I am just an old guy and I do not have much. But if you do that, I will find a way to repay you.\""
+    mentions: [semakin, jean-flanders, fung, flanders]
+
+  - id: capture-lost-003
+    title: "CAPTURE__LOST_003"
+    file: CAPTURE__LOST_003
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: image
+    chapter: ch9
+    date: { sort: "2185", label: "2185" }
+    src: assets/act2/capture__lost_003.png
+    thumb: assets/thumbs/act2_capture__lost_003.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/dgkldshvdlkshvkjdhbfdkjchdsjkvhdfjkb.png
+    summary: "A drive fragment: a ring-shaped object hanging in orbit above a planet at sunrise, half dissolved into glitch blocks."
+    points:
+      - text: "Historical Time 2185, the date the reader's timeline gives it."
+      - text: "A thin ring edged in red, green and blue, above a planet's limb lit by a rising sun."
+      - text: "Restored by this chapter at the latest. Which step unlocked it wasn't recorded."
+    mentions: [mr7-reader]
+
+  - id: fe-55-gdr
+    title: "FE_55_GDR"
+    file: FE_55_GDR
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: audio
+    chapter: ch9
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/5hlkj43klt43loj45oibj5iocjewiocjeoribv.mp3
+    summary: "A 5-second audio recording, Historical Time 2027, restored after the Salvation node. Not described here: Claude can't listen to audio."
+    points:
+      - text: "Format audio, Historical Time 2027."
+      - text: "2027 is also the year on r_cache_7f2b's body-cam overlay (\"2027.05.20\"). It may come from the same event."
+        inferred: true
+    mentions: [mr7-reader, r-cache-7f2b]
+
+  - id: v-02c9-err
+    title: "V_02C9_ERR"
+    file: V_02C9_ERR
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch9
+    src: assets/act2/v_02c9_err_still.png
+    thumb: assets/thumbs/act2_v_02c9_err.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/rtlnjlkvjlk34j56nj6576pj5bl5khv4l5khc4e4.mp4
+    summary: "Historical Time 2051: a promotional clip of a robotic arms factory, branded COR3 ARMS, assembling rifles."
+    points:
+      - text: "Format video, Historical Time 2051."
+      - text: "Yellow robot arms assemble rows of rifles. The weapon in front is stamped \"KARDINAL mod.2 9X52NG\"; the corner logo reads \"COR3 ARMS\"."
+      - text: "A later shot shows a COR3 sign over the line and the caption \"COR3 MILITARY\"."
+      - text: "Probably restored with fe_55_gdr after the Salvation node (the count went from 6 to 8)."
+        inferred: true
+    mentions: [core, mr7-reader]
+
+  - id: mr7-manual
+    title: "MR-7 Media Reader 78x – Operation and Data Recovery"
+    file: MR-7 Media Reader 78x – Operation and Data Recovery
+    path: Desktop › MR-7 Media Reader 78x – Operation and Data Recovery
+    kind: text
+    chapter: ch9
+    transcript: act2_mr7_manual.txt
+    summary: "COR3 Tech's manual pages for the reader: mounting a secure drive, reading its SMART health, error 192A03, the RMPD \"Fix\" recovery, and the firmware update procedure. Arrived as the Salvation node's reward."
+    points:
+      - text: "The sample drive reports \"Manufacturer – CORETECH INC.\", OS \"coretech_infodisk_batch4corp\" and security footprint \"CORE-CADL-BASIC\"."
+      - text: "Error 192A03 means \"Data stream authentication failed – unrecoverable mismatch\": degraded media, a wrong key, or \"deliberate tampering\"."
+      - text: "The FIX button starts RMPD mode, which runs parallel recovery threads; one may \"bypass encryption … if the security footprint allows a backdoor per corporate policy\"."
+      - text: "The recovered sample drive holds an IWT folder and images CORE_loc01 to CORE_loc10."
+      - text: "Firmware updates take \"update reader <executable> <manual> <authorization_key>\"; the 12-character key is cut from fixed positions in the firmware manual's data block."
+        hint: true
+    mentions: [mr7-reader, core]

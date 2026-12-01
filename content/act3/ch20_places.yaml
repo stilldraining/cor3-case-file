@@ -1,0 +1,26 @@
+# Places first met in chapter 20.
+type: place
+items:
+
+  - id: rm7-e1l2ct
+    name: "RM7-E1L2CT"
+    aliases: [RM7-E1L2CT, E1L2CT, RM7-E1L2CT.local]
+    summary: "A CEDRT private server on REPNODE-M7, reached through the station's public servers. It hosts Chris Tong's drone archive and his private files."
+    chapter: ch20
+    facts:
+      - { text: "Found on the Network Map behind one of the two CEDRT public servers next to your Home Server.", src: network-map }
+      - { text: "Connecting to it opens cito16-storage.corie, Tong's drone archive.", src: cito16-storage }
+      - { text: "Its storage path is in the KRVA_BB file's metadata: \"https://RM7-E1L2CT.local/storage\".", src: krva-bb-blueprint }
+      - { text: "Hacked with Porter-lite, it gives up an email, a TX-71 note and a drone blueprint, all about Tong.", src: e1l2ct-hack }
+    related: [chris-tong, repnode-m7, cedrt]
+
+  - id: kuote
+    name: "Kuote outpost"
+    aliases: [Kuote, Koute, Kuote outpost, Koute outpost]
+    summary: "An asteroid outpost, \"not near Mars\", where a TX-71 prototype board is kept under light guard."
+    chapter: ch20
+    facts:
+      - { text: "\"The board is secured away on the 'Koute' asteroid outpost. It is currently very lightly protected\".", src: tx71-board-note }
+      - { text: "Aurana: \"That is not near Mars … you cannot go there yourself\". You have its coordinates and access codes.", src: aurana-tong-report }
+      - { text: "Bolt's raid there succeeded, but someone else was after the board too.", src: aurana-raid-debrief }
+    related: [tx-71, terra-mater, bolt]

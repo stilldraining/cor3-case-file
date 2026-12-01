@@ -1,0 +1,12 @@
+# Places first met in chapter 9.
+type: place
+items:
+
+  - id: flavius
+    name: "Flavius base"
+    aliases: [Flavius]
+    summary: "An asteroid base where Council Security raided a CDEA drug lab on 4 January 2247."
+    chapter: ch9
+    facts:
+      - { text: "The task force was fired on as it docked; inside was a drug lab with barrels of \"The Tantrum\".", src: additional-info }
+    related: [cdea, the-tantrum]

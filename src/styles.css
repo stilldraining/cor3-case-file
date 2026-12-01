@@ -1,0 +1,153 @@
+/* Compiled at build time by the Tailwind CLI (see build.mjs). Nothing is generated in the browser. */
+@import "tailwindcss";
+@import "tw-animate-css";
+@source "./app.js";
+@source "./template.html";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ── Theme ─────────────────────────────────────────────────────────────────
+   shadcn/ui tokens, re-themed (the shadcn way: CSS variables only, every component recipe unchanged).
+   A classified dossier read on a CORIE terminal: blue-green slate neutrals, CORIE cyan as the one accent,
+   amber for what this case file infers, violet for theories, signal red for corrupt or redacted text.
+   Type: Chakra Petch for display (titles, labels), IBM Plex Sans for reading, IBM Plex Mono for files and dates. */
+:root {
+  color-scheme: dark;
+  --radius: 0.5rem;
+  --slate-0: oklch(0.155 0.014 225);
+  --slate-1: oklch(0.19 0.016 225);
+  --slate-2: oklch(0.235 0.018 222);
+  --ink: oklch(0.95 0.008 200);
+  --ink-2: oklch(0.72 0.02 210);
+  --corie: oklch(0.85 0.085 198);
+  --amber: oklch(0.83 0.12 78);
+  --violet: oklch(0.78 0.11 300);
+  --signal: oklch(0.7 0.17 25);
+
+  --background: var(--slate-0);
+  --foreground: var(--ink);
+  --card: var(--slate-1);
+  --card-foreground: var(--ink);
+  --popover: oklch(0.205 0.017 224);
+  --popover-foreground: var(--ink);
+  --primary: var(--corie);
+  --primary-foreground: oklch(0.2 0.03 220);
+  --secondary: var(--slate-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--slate-2);
+  --muted-foreground: var(--ink-2);
+  --accent: oklch(0.27 0.022 215);
+  --accent-foreground: var(--ink);
+  --destructive: var(--signal);
+  --border: oklch(0.85 0.04 205 / 0.12);
+  --input: oklch(0.85 0.04 205 / 0.17);
+  --ring: oklch(0.85 0.085 198 / 0.55);
+  --chart-1: var(--corie);
+  --chart-2: var(--violet);
+  --chart-3: var(--amber);
+  --chart-4: var(--signal);
+  --chart-5: oklch(0.72 0.12 160);
+
+  --font-display: "Chakra Petch", "Bahnschrift", "Arial Narrow", sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-code: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-code);
+  --font-display: var(--font-display);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  /* Keep the scrollbar's space even while an overlay locks scrolling, so the page doesn't jump sideways. */
+  html { background: var(--background); scrollbar-gutter: stable; }
+  body { @apply bg-background text-foreground; font-size: 15px; }
+  h1, h2, h3 { text-wrap: balance; }
+  svg.lucide { display: inline-block; flex-shrink: 0; }
+  ::selection { background: oklch(0.85 0.085 198 / 0.3); }
+}
+
+@layer components {
+  /* The dossier voice: eyebrows, section labels and display titles. */
+  .cf-label { font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.14em; font-size: 11px; font-weight: 600; line-height: 1.3; color: var(--muted-foreground); }
+  .cf-title { font-family: var(--font-display); font-weight: 600; letter-spacing: 0.005em; line-height: 1.08; }
+
+  /* Header bands: a faint survey grid that fades out. */
+  .cf-band { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(180deg, oklch(0.18 0.02 220) 0%, var(--slate-0) 100%); }
+  .cf-band::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background-image: linear-gradient(oklch(0.85 0.04 205 / 0.06) 1px, transparent 1px), linear-gradient(90deg, oklch(0.85 0.04 205 / 0.06) 1px, transparent 1px);
+    background-size: 44px 44px; mask-image: radial-gradient(ellipse 80% 90% at 85% 0%, black 10%, transparent 70%); }
+  .cf-band::after { content: ""; position: absolute; z-index: -1; pointer-events: none; right: -10%; top: -60%; width: 60%; height: 160%;
+    background: radial-gradient(closest-side, oklch(0.85 0.085 198 / 0.10), transparent); }
+
+  /* Hero: the burning Earth, faded into the page. */
+  .cf-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% 40%; z-index: -2; opacity: .6; }
+  .cf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(90deg, var(--slate-0) 6%, oklch(0.155 0.014 225 / 0.85) 42%, oklch(0.155 0.014 225 / 0.2) 100%), linear-gradient(0deg, var(--slate-0) 0%, transparent 50%); mask-image: none; background-size: auto; }
+  .cf-hero::after { display: none; }
+
+  /* Scanned originals sit on a dark matte with the terminal's scanlines over them. */
+  .cf-scan { position: relative; background: oklch(0.12 0.012 225); }
+  .cf-scan::after { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+    background: repeating-linear-gradient(0deg, oklch(0 0 0 / 0.1) 0 1px, transparent 1px 3px); }
+
+  /* Image tiles: the document behind the card, under a gradient. */
+  .cf-tile { position: relative; isolation: isolate; overflow: hidden; }
+  .cf-tile > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; z-index: -2; opacity: .3; filter: grayscale(.4); transition: opacity .3s, transform .5s; }
+  .cf-tile::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, var(--slate-1) 22%, oklch(0.19 0.016 225 / 0.65) 70%, oklch(0.19 0.016 225 / 0.35)); }
+  .cf-tile:hover > img { opacity: .48; transform: scale(1.03); }
+
+  /* Progress track on the overview. */
+  .cf-track-line { position: absolute; left: 0; right: 0; top: 15px; height: 2px; background: var(--border); }
+  .cf-track-fill { position: absolute; left: 0; top: 15px; height: 2px; background: linear-gradient(90deg, oklch(0.85 0.085 198 / 0.25), var(--corie)); }
+
+  /* Link map. */
+  .cf-graph .cf-edge { transition: opacity .15s, stroke-width .15s; }
+  .cf-graph .cf-node { transition: opacity .15s; }
+  .cf-graph.is-focus .cf-edge:not(.is-hl), .cf-graph.is-focus .cf-node:not(.is-hl) { opacity: .15; }
+  .cf-graph .cf-edge.is-hl { stroke-width: 2.5; }
+  .cf-graph a:focus-visible circle.cf-ring { stroke: var(--corie); stroke-width: 2.5; }
+
+  .cf-redact { display: inline-block; height: .95em; width: 3.5em; transform: translateY(.14em); border-radius: 1px; background: var(--ink); opacity: .85; }
+}
+
+/* Carousel track: native scroll-snap stands in for Embla. */
+.cf-track { scroll-snap-type: x mandatory; scrollbar-width: none; }
+.cf-track::-webkit-scrollbar { display: none; }
+.cf-track > * { scroll-snap-align: start; }
+.cf-noscroll { scrollbar-width: none; }
+.cf-noscroll::-webkit-scrollbar { display: none; }
+
+@keyframes cf-rise { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+.cf-rise { animation: cf-rise .5s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

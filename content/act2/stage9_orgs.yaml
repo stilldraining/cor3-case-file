@@ -1,0 +1,45 @@
+# Organisations first met in chapter 16.
+type: org
+items:
+
+  - id: osiris
+    name: "Osiris"
+    aliases: [Osiris, OSIRIS, Osiris corporation]
+    summary: "A corporation that \"does not show itself to the open public\". Vladimir Semakin works for it, and says History Unfolded, your employer, is one of its agencies."
+    chapter: ch16
+    facts:
+      - { text: "Vladimir: \"Have you heard of Osiris corporation? I am one of its members, something close to a mix of special agent and an HR.\"", src: vladimir-osiris }
+      - { text: "\"We do not show ourselves to the open public. Our goals and our means are not the common ones. We think that we know how all \"this\" works and want to make it better for everyone.\"", src: vladimir-osiris }
+      - { text: "You have been \"working for us for quite some time … for one of our other agencies. History unfolded.\"", src: vladimir-osiris }
+      - { text: "An OSIRIS nameplate sits at the Perpetual Council table in the 2230 video fragment img_cache_f91.", src: img-cache-f91 }
+      - { text: "The Handler who hired you for History Unfolded, Aurana, may be the \"She\" who would debrief you on Mars.", src: vladimir-osiris, inferred: true }
+      - { text: "Set out to recruit Jean Flanders, and did: she is now Aurana, your Handler. Vladimir: \"Now you know whom you are working for and what we are capable of doing.\"", src: vladimir-aurana }
+      - { text: "Jean's \"fringe group of secrecy\", whose nameless man fed her and showed her the reports on Jack, is probably Osiris.", src: jean-journal, inferred: true }
+      - { text: "Your log: \"Osyris, whomever they are, are not the good guys.\"", src: personal-log-flight }
+      - { text: "Your diary on landing: \"my employers, my TRUE employers, Osiris corp\".", src: diary-act3 }
+      - { text: "Aurana keeps you officially at History Unfolded but gives you \"access to more of our Osiris corporate resources and tools\".", src: aurana-arrival }
+      - { text: "During the CIS leak hunt, Osiris tells its personnel and affiliated assets on REPNODE-M7 to lie low. Such warnings are \"deliver[ed] … in person\".", src: aurana-raid-debrief }
+    related: [semakin, history-unfolded, technofreedom, aurana, jean-flanders, fung]
+
+  - id: technofreedom
+    name: "Technofreedom"
+    aliases: [Technofreedom, TECHNOFREEDOM, the Technofreedom]
+    summary: "An anti-AI group that claimed the New Karfagen disaster. Vladimir signed its manifesto, and now calls the whole group a cover story."
+    chapter: ch16
+    facts:
+      - { text: "\"WE ARE THE TECHNOFREEDOM. WE WORK FOR NO ONE. WE DID THIS TO PREVENT THE RISE OF THE AI\"", src: manifest-technofreedom }
+      - { text: "\"WE ARE: TIMUR, ZURHA, VLADIMIR AND HAROLD.\"", src: manifest-technofreedom }
+      - { text: "The manifesto was \"embedded in the configuration file\" of the Aquarium system.", src: interrogation-protocol }
+      - { text: "Vladimir: \"all that Technofreedom agenda was a cover up to acquire the AI prototype and replace it with something much simpler.\"", src: vladimir-osiris }
+    related: [semakin, operation-aquarium, osiris, g-rack]
+
+  - id: g-rack
+    name: "G-Rack"
+    aliases: [G-Rack, G-RACK]
+    summary: "The company that showed off the \"Aquarium\" defence system at New Karfagen with ROSTEK in 2231. Its on-site CTO was Zachary Plow."
+    chapter: ch16
+    facts:
+      - { text: "\"the new automated defence system presented by G-Rack in collaboration with ROSTEK\"; ROSTEK's representative was Malkolm Malinovsky.", src: new-karfagen-disaster }
+      - { text: "Plow on air: \"it is because we helped the Core ! THEY did not want that to happen - they threatened us !\"", src: new-karfagen-disaster }
+      - { text: "The interrogator: the system was \"a copy-cat attempt to clone an early version of a Holoscene AI\" and \"I honestly have no clue … where you got the initial code\".", src: interrogation-protocol }
+    related: [zachary-plow, operation-aquarium, new-karfagen, core]

@@ -1,0 +1,61 @@
+type: term
+items:
+
+  - id: project-artemis-term
+    name: "Project Artemis"
+    aliases: [Project Artemis, project Artemis, Artemis]
+    summary: "CORE's secret orbital weapons programme from the 2150s, disguised as asteroid defence, and now revived."
+    chapter: ch5
+    facts:
+      - { text: "Founded in the 2150s to control the new colonies, under cover of \"asteroid defence\".", src: project-artemis }
+      - { text: "Moved to railguns via CORE Arms, mothballed in the early 2210s, and revived after information resurfaced from a complex lost in the 2180s.", src: project-artemis }
+      - { text: "Cain believed his research would see \"Project Artemis … fully restored\".", src: reports-2 }
+    related: [lrmd, core, cain, daisy, lead-artemis]
+
+  - id: lrmd
+    name: "LRMD"
+    aliases: [LRMD]
+    summary: "The successor to Project Artemis, arming Council ships against pirates."
+    chapter: ch0
+    facts:
+      - { text: "\"The LRMD is a direct descendant from the Artemis project\".", src: project-artemis }
+      - { text: "Your diary links it to \"railguns and 'project Artemis'\".", src: diary }
+    related: [project-artemis-term, council]
+
+  - id: emcom
+    name: "EMCOM"
+    aliases: [EMCOM]
+    summary: "An emergency radio frequency."
+    chapter: ch2
+    facts:
+      - { text: "\"Channel: EMCOM Emergency Frequency\".", src: radio-log }
+      - { text: "\"EMCOM Transmission 3718\" was intercepted during Operation \"Tripe\".", src: operation-tripe }
+
+  - id: terminus-protocol
+    name: "Terminus protocol"
+    aliases: [Terminus protocole, Terminus protocol]
+    summary: "A last-resort shutdown at a research complex. Data is sealed and personnel \"pacified\"."
+    chapter: ch5
+    facts:
+      - { text: "\"Terminus protocole initiated. Personnel pacified to prevent data leaks. All data uploaded to a secure vault. Local copies locked.\"", src: complex-status }
+    related: [complex-mo2]
+
+  - id: mms
+    name: "MMS"
+    aliases: [MMS]
+    summary: "The unit on the GE-18 seismic recording. MMS 10 is \"critical\". Not defined in the files."
+    chapter: ch2
+    facts:
+      - { text: "Readings run from MMS 1 to MMS 10, with 9 \"DAMAGE DETECTED\" and 10 \"CRITICAL LEVEL REACHED\".", src: r12-e }
+
+  - id: generational-farm
+    name: "Generational farm"
+    aliases: [generational farm, GENERATIONAL FARM]
+    summary: "Astrocrop's farm, growing a plant from a CORE specimen."
+    chapter: ch0
+    facts:
+      - { text: "The meeting protocol is headed \"Generational farm\", with the farm's name redacted.", src: biofarm-revision }
+      - { text: "V3 News covered the opening of a Generational Farm in 2248, with Astrocrop's \"Martian Generational Farm CTO Francis Drake\".", src: v3-news }
+      - { text: "SBS4 canisters read \"Product of MARTIAN GENERAL FARM\".", src: demeter-photo }
+      - { text: "You told Aurana the SBS4 production area is \"the Generational farm\".", src: aurana-report }
+    related: [astrocrop, lead-compound]

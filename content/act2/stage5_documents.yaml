@@ -1,0 +1,144 @@
+# Documents from chapter 10, Act 2 stage 5 (played 2026-11-17).
+type: document
+items:
+
+  - id: unknown-chat
+    title: "Unknown: PALIMPSEST"
+    file: Unknown
+    path: Messenger › Unknown
+    kind: text
+    chapter: ch10
+    transcript: act2_messenger_unknown.txt
+    summary: "PALIMPSEST contacts you, denies the kidnapping, admits the barrels were theirs, tests you, then hires you to find a lost shipment."
+    points:
+      - text: "\"Kidnapping - no. That is something we do not do. We try to avoid dealing with humans… too much drama.\""
+      - text: "The barrels: \"we were helping develop a new serum, that helps people see the Truth, REALLY open their minds … But other people tend to always try to pervert true scientific discoveries\"."
+      - text: "\"The original one was not\" mind control, \"But then, if you just think about who is distributing it and where it was found - you can come to certain conclusions.\""
+      - text: "Their job for you: a shipment lost after its escort was \"deconstructed to small pieces\"; \"some crates\". They point to a gang, \"The Voktr\", and its leader Anton \"Antouan\" Zonitch."
+      - text: "Vladimir signs off in the same session: \"No… I will contact you myself, later. I will know…\""
+    mentions: [palimpsest, the-tantrum, voktr, zonitch, semakin]
+
+  - id: cube-image
+    title: "FIDhhgnr"
+    file: FIDhhgnr
+    path: Messenger › Unknown
+    kind: image
+    chapter: ch10
+    src: assets/act2/fidhhgnr_cube.png
+    thumb: assets/act2/fidhhgnr_cube.png
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/wegjlkshvkjdfbhjkfdvhcskjchds/FIDhhgnrjbgASUIETHSGmgSJFDBGsiertwe.png
+    summary: "PALIMPSEST's first test: nine coloured squares of mirrored, rotated letters and numbers, sent with the code word \"Inception\"."
+    points:
+      - text: "A 3×3 grid of glitched tiles in pink, blue, green, red, orange and cyan, each holding flipped or rotated text."
+      - text: "Rearranged and shifted, the letters read \"We are PALIMPSEST, find us\"; the terminal then connects to PALIMPSEST with the code word."
+        hint: true
+    mentions: [palimpsest]
+
+  - id: palimpsest-node
+    title: "PALIMPSEST: the false star"
+    file: PALIMPSEST
+    path: Terminal › connect PALIMPSEST
+    kind: text
+    chapter: ch10
+    transcript: act2_palimpsest_node.txt
+    summary: "PALIMPSEST's node asks you to find the one star on their chart that isn't a star. Answer, and it gives you their manifesto."
+    points:
+      - text: "\"Yet not every light that flickers above belongs to the heavens. Among them is one that merely pretends to be a star - it occupies a place, but has no name\"."
+      - text: "\"We exist where meaning is hidden beneath meaning. Where answers are written over older answers\", as in a palimpsest."
+      - text: "\"We do not seek power. We do not seek followers.\" … \"PALIMPSEST will be waiting to meet you.\""
+      - text: "Reward: the achievement \"Blind Star\", and your PALIMPEST note gains a second entry."
+      - text: "The false star sits between the two figures of Gemini; the answer is its right ascension and declination."
+        hint: true
+    mentions: [palimpsest, star-chart]
+
+  - id: star-chart
+    title: "WPA(8gyr: the star chart"
+    file: WPA(8gyr
+    path: Terminal › PALIMPSEST
+    kind: image
+    chapter: ch10
+    src: assets/act2/wpa8gyr_star_chart.png
+    thumb: assets/act2/wpa8gyr_star_chart.png
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/wegjlkshvkjdfbhjkfdvhcskjchds/WPA8gyrsHRtvSOUVsdlkstSEPOTUBNDFHZGF.png
+    summary: "A plain black field of white stars, no labels. One of them isn't real."
+    points:
+      - text: "No grid, no names; brighter stars drawn as larger dots, a tight cluster at the upper right."
+    mentions: [palimpsest-node]
+
+  - id: note-palimpest-2
+    title: "Note: PALIMPEST, log №2"
+    file: "Note: PALIMPEST Group / The Tantrum"
+    path: Desktop
+    kind: text
+    chapter: ch10
+    transcript: act2_note_palimpest_2.txt
+    summary: "Your second log entry: \"Cartels, PMC's, freaky dudes, politicians\". You start to suspect the PMC guards were behind the distribution."
+    points:
+      - text: "\"it looks like those PMC guys were more involved then i'v thought. Might have to move my investigation towards there.\""
+      - text: "\"Somehow I have got emotionally invested in this. I am getting old …\""
+    mentions: [palimpsest, private-club]
+
+  - id: report-vokrt
+    title: "Report \"Vokrt\""
+    file: Report "Vokrt"
+    path: Messenger › Unknown › Report "Vokrt"
+    kind: text
+    chapter: ch10
+    transcript: act2_report_vokrt.txt
+    summary: "An intel mail to PALIMPSEST from \"Serhio\": the Vokrt gang is suddenly armed, its leader keeps visiting the Velluto brothel, and it runs a private server called backroom.local."
+    points:
+      - text: "\"someone is giving them guns ! And not only that, it looks like that \"someone\" is selling those guns to other involved parties as well.\""
+      - text: "A plasma cutter modified to shoot 30 metres, which explodes after the shot."
+      - text: "Antouan \"changed recently, became obsessed with something and even more violent AND he keeps visiting that \"Velluto\" place\". \"You know who that belongs to, right ?\""
+      - text: "Their internal site is \"backroom.local\", encrypted. \"those Voktr guys are not the ones calling the shots.\""
+    mentions: [voktr, zonitch, velluto, palimpsest]
+
+  - id: vokrt-dialogues
+    title: "Transcription: Dialogues"
+    file: "Transcription: Dialogues"
+    path: Messenger › Unknown › Report "Vokrt"
+    kind: text
+    chapter: ch10
+    transcript: act2_vokrt_dialogues.txt
+    summary: "Five bugged conversations inside the Vokrt hideout: guns, girls, a robbery, a boss who is never there, and talk of the \"eggheads\" delivering to Velluto under PMC guard."
+    points:
+      - text: "The boss \"He's hanging in that \"Velluto\" club again … I've heard he's not only messing with girls there.\""
+      - text: "\"He said that the info was precise\": someone tipped the gang off."
+      - text: "The \"freaks\", \"eggheads\" (PALIMPSEST) are \"making deliveries to the brothel now … THAT one … Velluto\", with a PMC security detail: \"they roll like a fucking corporate.\""
+      - text: "Audio 3 has a gang member repeat a six-part number to Carl, the one who keeps crashing the server."
+        hint: true
+      - text: "Audio 5: a robbery of someone who \"didn't even get what was happening\" and \"started mumbling and pressing buttons\"."
+    mentions: [voktr, zonitch, velluto, palimpsest]
+
+  - id: sfx-004-a
+    title: "SFX__004___A"
+    file: SFX__004___A
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: image
+    chapter: ch10
+    date: { sort: "2102", label: "2102.10.21" }
+    src: assets/act2/sfx__004___a.png
+    thumb: assets/thumbs/act2_sfx__004___a.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/hljrelewjblkrjclkjglbkfjdflkvjlkfgjnlbkdscjlkhdlv.png
+    summary: "A drive fragment: a Luna colony security camera frame from 2102, pixelated almost beyond reading."
+    points:
+      - text: "Overlay: \"CAM 012 / GATE 17 / 2102.10.21\", \"LUNA COLONY SECURITY\", timecode \"02:21:57:23\"."
+      - text: "Grey shapes and a red bar; nothing in it can be made out."
+      - text: "Restored during stage 5; the community wiki lists it as fragment 10 or 11."
+    mentions: [mr7-reader, luna]
+
+  - id: pxl-aa7719
+    title: "PXL_AA7719"
+    file: PXL_AA7719
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch10
+    src: assets/act2/pxl_aa7719_still.png
+    thumb: assets/thumbs/act2_pxl_aa7719.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/bfjkdhdkjfhvkjdfchkjfhgbkjgfdhckjsdhvgkfjbdfvkhdjk.mp4
+    summary: "Fragment 11, Historical Time 2105: Earth seen from orbit beside a station, with fires burning on the night side and wreckage drifting past."
+    points:
+      - text: "Format video, Historical Time 2105. Restored with sfx__004___a during PALIMPSEST's stage."
+      - text: "A storm system and city lights cover the planet; orange fires dot the dark side. Broken structures and debris float in orbit."
+      - text: "The clip glitches heavily and cuts to black."
+    mentions: [terra, mr7-reader]

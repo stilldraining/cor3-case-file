@@ -1,0 +1,24 @@
+# Places and objects first met in chapter 16.
+type: place
+items:
+
+  - id: new-karfagen
+    name: "New Karfagen"
+    aliases: [New Karfagen]
+    summary: "An asteroid colony where the \"Aquarium\" defence demonstration destroyed a cruise liner on 17 October 2231."
+    chapter: ch16
+    facts:
+      - { text: "\"This is Vince Darken, SNN, reporting from a New Karfagen asteroid colony.\"", src: new-karfagen-disaster }
+      - { text: "The changed launch was meant to hit the colony, \"causing massive damage and deaths of many influential people\".", src: interrogation-protocol }
+    related: [operation-aquarium, g-rack]
+
+  - id: atlas-information
+    name: "ATLAS_INFORMATION"
+    aliases: [ATLAS_INFORMATION, ATLAS_ARCHIVE]
+    summary: "The forgotten grid node that mirrored the old news archive. It \"still trusts outdated credentials\"."
+    chapter: ch16
+    facts:
+      - { text: "\"That archive used to mirror its data through an intermediate grid node.\"", src: unknown-atlas }
+      - { text: "\"Archive Size: 1000+ files\", guarded by a key-file test.", src: atlas-node }
+      - { text: "PALIMPSEST packaged what they found into a desktop folder, ATLAS_ARCHIVE.", src: unknown-archive }
+    related: [palimpsest, operation-aquarium]

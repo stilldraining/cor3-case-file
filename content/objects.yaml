@@ -1,0 +1,33 @@
+type: object
+items:
+
+  - id: the-couplings
+    name: "The couplings"
+    aliases: [couplings]
+    summary: "Parts for unmanned bipedal units made of a material no one can explain. They break any system they touch."
+    chapter: ch3
+    facts:
+      - { text: "Supplied by CORE Tech for \"unmanned bipedal units\" and tested by VIIBOT.", src: assessment-ct1702 }
+      - { text: "Bot health systems can't read them, so they report \"critical damage\" and shut the system down. They also affect electrical grids.", src: assessment-ct1702 }
+      - { text: "Your diary says they were smuggled to a secret complex \"by accident\", and suggests tracing the ship that carried them.", src: diary, hint: true }
+      - { text: "You told Aurana the ship that delivered them \"has definitely passed through a dock at REPNODE-M7 station\".", src: aurana-report }
+    related: [webb, viibot, lead-couplings]
+
+  - id: daisy
+    name: "DSI-15 \"Daisy\""
+    aliases: [DSI-15, Daisy]
+    summary: "A CORE Arms prototype, 2 m long, with a velocity of 1500 m/s."
+    chapter: ch4
+    facts:
+      - { text: "Length 2000 mm, diameter 410 mm, velocity 1500 m/s. Dated 23 August 2195.", src: blueprint-m-vi571 }
+      - { text: "Its size and velocity suggest a railgun projectile, which would fit Project Artemis. Not stated.", src: blueprint-m-vi571, inferred: true }
+    related: [project-artemis-term, core]
+
+  - id: silver-192
+    name: "Train Silver 192"
+    aliases: [Silver 192]
+    summary: "A train carrying farm equipment, seeds and 37 disassembled CMU drones."
+    chapter: ch0
+    facts:
+      - { text: "\"Cargo manifest, Train, Silver 192\".", src: the-vault }
+    related: [cmu]

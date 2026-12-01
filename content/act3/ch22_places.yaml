@@ -1,0 +1,24 @@
+# Places first met in chapter 22.
+type: place
+items:
+
+  - id: rm7-n2l2
+    name: "RM7-N2L2"
+    aliases: [RM7-N2L2, N2L2]
+    summary: "A public CEDRT server in REPNODE-M7 North, reached through RM7-N2ECP. Its defence is one step above your hacking tool."
+    chapter: ch22
+    facts:
+      - { text: "Appears on the Network Map once RM7-N2ECP is hacked. CEDRT public, owner COR3, cluster \"REPNODE-M7 North\", defence 13.", src: n2ecp-breach }
+    related: [rm7-n2ecp, cedrt]
+
+  - id: d4rk-network
+    name: "D4RK network"
+    aliases: [D4RK, D4RK RM7CE, D4RK RM7MI, D4RK 2IV2, D4RK RM7EG, B43274N]
+    summary: "A hidden cluster of unowned servers on REPNODE-M7's network, labelled D4RK. Its first address was hidden in a seized religious text."
+    chapter: ch22
+    facts:
+      - { text: "Found by searching the Network Map for the IP encoded in a closed security report on RM7-E1SCP.", src: sw12-sec-report }
+      - { text: "Three servers at first: D4RK RM7CE and D4RK RM7MI (defence 15) and the restricted D4RK 2IV2 (defence 22). None has a faction, cluster or owner.", src: d4rk-servers }
+      - { text: "Later D4RK RM7EG (defence 15) appears, and behind it B43274N, a private \"D4RK/B1N\" server with defence 8.", src: d4rk-servers }
+      - { text: "D4RK RM7MI has its own Market and reputation, selling access to RM7-W3NCP, high-end hardware and a search tool.", src: d4rk-market }
+    related: [repnode-m7]

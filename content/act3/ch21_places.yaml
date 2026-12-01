@@ -1,0 +1,27 @@
+# Places first met in chapter 21.
+type: place
+items:
+
+  - id: em-rm7-e2l2
+    name: "EM[RM7-E2L2]"
+    aliases: ["EM[RM7-E2L2]", RM7-E2L2]
+    summary: "A restricted CEDRT server in emergency mode on REPNODE-M7's deck 2-29, one of the neglected mainframes Chris Tong sent you to check."
+    chapter: ch21
+    facts:
+      - { text: "Hidden until you search the Network Map for the IP Tong gave you. It links through RM7-E1L3.", src: em-e2l2-server }
+      - { text: "Server type EMERMODE, owner CEDRT, location \"REPNODE-M7 deck 2-29\".", src: em-e2l2-server }
+      - { text: "Holds connection_logs_recovered.eb52x. The game calls it compromised and says the log explains \"what happened to the server\".", src: em-e2l2-server }
+      - { text: "Its recovered log shows one address breaking in: it read the latest backup and the drive list, failed to wipe the drives or delete the logs, and reached the SAI root.", src: e2l2-connection-log }
+    related: [chris-tong, cedrt, repnode-m7, rm7-n2ecp]
+
+  - id: rm7-n2ecp
+    name: "RM7-N2ECP"
+    aliases: [RM7-N2ECP, N2ECP]
+    summary: "A private CEDRT server linked from RM7-E1L3. The route to the server named in EM[RM7-E2L2]'s log runs through it."
+    chapter: ch21
+    facts:
+      - { text: "The game's hint after the log is decrypted: \"The route to it goes through RM7-N2ECP\".", src: e2l2-connection-log }
+      - { text: "CEDRT private, defence 12. Porter-lite can't breach it; the game says to install better hardware.", src: n2ecp-server }
+      - { text: "With the UNO CPU fitted, Porter-lite reaches hack power 12 and breaks in. Cluster \"REPNODE-M7 North\", owner CEDRT.", src: n2ecp-breach }
+      - { text: "Holds a request letter from the Valeriani Foundation to the station's port authority, among routine files.", src: valeriani-request }
+    related: [em-rm7-e2l2, cedrt, rm7-n2l2, valeriani-foundation]

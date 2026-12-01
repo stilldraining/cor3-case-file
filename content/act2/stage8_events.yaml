@@ -1,0 +1,31 @@
+# Events first met in chapter 15.
+type: event
+items:
+
+  - id: vernon-massacre
+    name: "The Camp Vernon massacre"
+    aliases: [Camp Vernon massacre]
+    summary: "Before PALIMPSEST's team arrived, someone killed most of Private Club's garrison at Camp Vernon and emptied its cells. Jack was gone."
+    chapter: ch15
+    facts:
+      - { text: "\"most of those PMC fuckers were dead. Someone slaughtered them. I would say it was a massacre … They were outclassed and outgunned.\"", src: unknown-raid }
+      - { text: "\"All rooms were open, holding cells as well. There was no one in the whole area.\"", src: unknown-raid }
+      - { text: "The mainframe was left untouched, \"maybe by accident, but I think it was a deliberate action\".", src: unknown-raid }
+      - { text: "Your diary on the documents found there: \"Camo cloak ? Energy weapons ? It's rare even for CORE.\"", src: diary-camp-vernon }
+      - { text: "Jack says he must keep his cover by \"eliminating some people. Probably many people\". The massacre was probably his work, or done for him.", src: fung-chat, inferred: true }
+    related: [camp-vernon, private-club, fung, palimpsest]
+
+  - id: operation-aquarium
+    name: "Operation Aquarium"
+    aliases: [Operation Aquarium]
+    summary: "The 2231 New Karfagen disaster: a live demo of the \"Aquarium\" defence system destroyed a cruise liner. Technofreedom claimed it, Vladimir among them; he now says it was cover for stealing an AI prototype."
+    chapter: ch15
+    facts:
+      - { text: "\"It was one of the \"independent\" groups' operations against the CORE facility. It was all over the news about a decade ago.\"", src: fung-chat }
+      - { text: "\"If the information is still there and not classified - try your luck.\"", src: fung-chat }
+      - { text: "The \"Aquarium\" was G-Rack and ROSTEK's defence system, demonstrated live at New Karfagen on 17 October 2231. It shot down a cruise liner full of tourists: \"There were hundreds of people ...\"", src: new-karfagen-disaster }
+      - { text: "Engineers changed the asteroid launch to hit the colony; the system, \"a copy-cat attempt to clone an early version of a Holoscene AI\", crashed and sent the rocks at the ships instead.", src: interrogation-protocol }
+      - { text: "Claimed by Technofreedom's manifesto, signed by Timur, Zurha, Vladimir and Harold.", src: manifest-technofreedom }
+      - { text: "Vladimir: the operation was \"a cover up to acquire the AI prototype\". \"Technically, the operation was a complete success.\"", src: vladimir-osiris }
+      - { text: "Fung put it \"about a decade ago\", but the broadcast is dated 2231, twenty years before 2251.", src: new-karfagen-disaster, inferred: true }
+    related: [semakin, core, fung, g-rack, new-karfagen, zachary-plow, technofreedom, osiris]

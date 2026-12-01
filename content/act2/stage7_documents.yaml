@@ -1,0 +1,79 @@
+# Documents from chapter 12, Act 2 stage 7, first part (played 2026-11-17).
+type: document
+items:
+
+  - id: private-club-site
+    title: "Private Club PMC: Join"
+    file: private-club.pmc.corie
+    path: Browser › https://private-club.pmc.corie
+    kind: text
+    chapter: ch12
+    transcript: act2_private_club_site.txt
+    summary: "The PMC's public face: puppy rescues, VIP concerts, 2,500 a mission, \"Live long and prevail\", and an archive that needs a login."
+    points:
+      - text: "Reachable only after stabilising the route with PALIMPSEST's token."
+      - text: "\"We are well known for our protection services for VIP customers as well as any legitimate groups that can afford our high quality services.\""
+      - text: "FAQ: joining needs \"a full background check through the CORIE system\", but \"In rare cases of a person wishing to start a new life our group can provide such service.\""
+    mentions: [private-club]
+
+  - id: pc-application
+    title: "Private Club: application received"
+    file: Private Club
+    path: Private Club › Join, then Messenger › Private Club
+    kind: text
+    chapter: ch12
+    transcript: act2_private_club_application.txt
+    summary: "You apply to join Private Club. After a \"submission error\" and a banner from Recruitment Command, they confirm the application."
+    points:
+      - text: "Motivations on offer: MONEY, PATRIOTISM, SEARCHING FOR LEGAL FRAGS, FIND LIFE PURPOSE."
+      - text: "\"You will be contacted if your profile meets current engagement criteria.\""
+    mentions: [private-club]
+
+  - id: diary-private-club
+    title: "Personal log: Jack and Jean"
+    file: diary.txt
+    path: Desktop › diary.txt
+    kind: text
+    chapter: ch12
+    transcript: act2_diary_private_club.txt
+    summary: "Your diary turns to Private Club: Jean vanished on their territory and her boyfriend, Jack, worked for them. You decide to go to her mother."
+    points:
+      - text: "\"Jane disappeared on their territory, and her boyfriend, Jack, worked for them\"."
+      - text: "\"the Douglas Flanders daughter\": Jean's father is Douglas Flanders, someone the authorities should have moved heaven and earth for."
+      - text: "\"who the hell was this girl? The more I look into her the less clear the image of her is in my mind.\""
+    mentions: [jean-flanders, fung, private-club, douglas-flanders, flanders]
+
+  - id: suzanna-chat
+    title: "Suzanna Flanders: JayJay"
+    file: Suzanna Flanders
+    path: Messenger › Suzanna Flanders
+    kind: text
+    chapter: ch12
+    transcript: act2_messenger_suzanna.txt
+    summary: "Jean's mother, hostile at first, tells you the police wrote Jean off as a runaway. Jean called herself JayJay and ran with the Gravers. She sends Jean's diary."
+    points:
+      - text: "\"They barely went into her room when they came, and Douglas was handling the case.\""
+      - text: "\"They were convinced she ran away again … She wouldn't do this to me, she always let me know she was alive when she did this.\""
+      - text: "\"She wrote under the name JayJay … she stitched it into some experimental suit. She said it was for Graving\"."
+      - text: "The Gravers: \"basically anarchists, most of them criminals in some capacity, always places they shouldn't be\". Their forum is grvforum.corie."
+    mentions: [flanders, jean-flanders, gravers, douglas-flanders]
+
+  - id: jeans-diary
+    title: "Jean's diary"
+    file: jeans_diary_entries.txt
+    path: Desktop › Janes_Notes
+    kind: text
+    chapter: ch12
+    transcript: act2_jeans_diary.txt
+    summary: "Eleven entries by Jean herself: suffocating under a USOL dome, stowing away, meeting a woman called Em, joining the Gravers, and a fall that nearly killed her."
+    points:
+      - text: "\"that's just what life is like under this dome.. I feel like a fish bumping its head against the glass\"."
+      - text: "\"something in me has just cracked at the sight of that.. USOL parasites.\""
+      - text: "She stows away from \"an unsupervised launch pad\", lands at a station, is chased by guards, and is pulled to safety by a woman who says to call her Em. \"I told her she could call me jay-jay\"."
+      - text: "Em takes her to a wrecked ship \"stuck in the middle of exploding\": \"they called themselves the gravers\". \"USOL and other factions did these people dirty\"."
+      - text: "\"I got access to a private forum … it's an invite only group\"; \"sometimes it feels like they're operating a crime syndicate\"."
+      - text: "Her password for the private forum is written in entry 9."
+        hint: true
+      - text: "A Graver online keeps taunting her because she has to keep leaving: \"I can't tell them why I keep leaving..\""
+      - text: "She falls from a cliff while graving and wakes at home: \"mother says I should be dead\"."
+    mentions: [jean-flanders, gravers, em, usol, flanders]

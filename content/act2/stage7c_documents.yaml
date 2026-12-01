@@ -1,0 +1,175 @@
+# Documents from chapter 14, Act 2 stage 7, third part (played 2026-11-17).
+type: document
+items:
+
+  - id: ghostsites-node
+    title: "Ghost-sites node and moon_orbital_recon"
+    file: Terminal
+    path: Terminal › PrivateClubID31408566ghostsites, moon_orbital_recon
+    kind: text
+    chapter: ch14
+    transcript: act2_ghostsites_node.txt
+    summary: "The last Private Club node, bound across a terminal reset, and PALIMPSEST's satellite: OSN-LUNA17, whose scan archive opens only after a forensics test."
+    points:
+      - text: "The ghost-sites node was connected with the last attempt before the reset and registered after it; the connection held."
+        hint: true
+      - text: "\"Establishing uplink to OSN-LUNA17... Orbital satellite node authenticated. Scan archive accessible.\""
+      - text: "Opening the archive starts \"Digital Forensics\", CASE_7A \"Night Breach\": four questions about a break-in."
+    mentions: [private-club, osn-luna17, palimpsest]
+
+  - id: pc-ghost-site
+    title: "Private Club: Ghost site"
+    file: Ghost site
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch14
+    transcript: act2_pc_ghost_site.txt
+    summary: "Jack Fung's personnel file: a war hero on paper, a riot-squad thug in fact. Private Club drugged and questioned him about \"the girl\", then shipped him to Camp Vernon."
+    points:
+      - text: "\"Official: USOL corporate marines, corporal … Records show a “decorated war hero”.\" \"Unofficial: USOL “deep blue” squad member, participated in several anti-riot campaigns.\""
+      - text: "\"The person suffers from PTSD … Sometimes starts to tell the stories that he has not been participating in or “remembering” things that he could not have seen\"."
+      - text: "Interrogated by Peter Dunk, PC Internal Affairs, at \"Luna, “Gargoyle” launch site\": \"All you had to do is bring that girl here, to us. Instead, you got drunk, or took something, and lost her.\""
+      - text: "Injected with \"a substance which you were supposed to help deliver some time ago. That convoy that got hit … it would not surprise me that you took part in it\"."
+      - text: "Under the drug: \"QQ Energy … what … no …\"; and on the girl, only \"Do … not … know\"."
+      - text: "\"Pack him and head straight to camp Vernon. This site does not belong to us any more. Destroy all evidence and evac.\""
+      - text: "A patrol log: two guards talk about gene-modified crocodiles; Omega team kills them, then goes silent. \"Robo Crocs, who would have known.\""
+      - text: "Upcoming operations include \"Terminal Sweep\" (\"termination of several ghost sites and all affiliates\"), a false-flag raid on Jupiter station ST60 dressed as USOL, and \"The Queen\", security for a new \"pirate queen\" of the Venus trade route."
+    mentions: [fung, private-club, camp-vernon, qq-energy, launch-site, usol, luna, jean-flanders, soyuz]
+
+  - id: diary-ghost-site
+    title: "Personal log: Jack"
+    file: diary.txt
+    path: Desktop › diary.txt
+    kind: text
+    chapter: ch14
+    transcript: act2_diary_ghost_site.txt
+    summary: "Your diary on Jack: he helped kidnap the girl, then helped her escape and covered her trail. You want Camp Vernon, QQ Energy, and PALIMPSEST's help."
+    points:
+      - text: "\"First he helps kidnap the girl, then helps her escape and then covers her trail somehow. And he is even able to resist that substance\"."
+      - text: "\"It would be a solid thing to get information about Camp Vernon … might be worth it to get the guy out of there.\""
+      - text: "\"I feel that Vladimir is also not telling me everything either.\""
+    mentions: [fung, qq-energy, camp-vernon, semakin, palimpsest, jean-flanders]
+
+  - id: unknown-vernon
+    title: "Unknown: Camp Vernon"
+    file: Unknown
+    path: Messenger › Unknown
+    kind: text
+    chapter: ch14
+    transcript: act2_messenger_unknown_vernon.txt
+    summary: "PALIMPSEST will try to get Jack out of Camp Vernon, for a price: find the acid shipment Private Club blew up and sent into a debris cluster."
+    points:
+      - text: "\"So you are asking us to storm a fortress to get your guy out.\""
+      - text: "\"Those PMC bastards recently interfered with one of our shipments. Acid batch. They blew up a convoy.\""
+      - text: "\"The cargo was loaded onto a shuttle. It was redirected toward a debris cluster. After that — signal lost.\""
+      - text: "\"There is a lunar orbital reconnaissance satellite. PMC mirror node. It logs traffic in the debris sector.\""
+    mentions: [palimpsest, private-club, camp-vernon, fung, osn-luna17, convoy-blast]
+
+  - id: osn-luna17-log
+    title: "OSN-LUNA17 scan archive"
+    file: OSN-LUNA17_SCAN_ARCHIVE.log
+    path: Desktop › OSN-LUNA17_SCAN_ARCHIVE.log
+    kind: text
+    chapter: ch14
+    transcript: act2_osn_luna17_scan_archive.txt
+    summary: "A Private Club satellite's scan of DEBRIS_CLUSTER_07: two dead fragments, and one shuttle-sized object, DC7-447-X, flagged by hand just before the signal was cut."
+    points:
+      - text: "\"ORBITAL SURVEILLANCE NODE OSN-LUNA-17 … Classification: INTERNAL / PMC\"."
+      - text: "DC7-447-X: \"shuttle-scale structure\", a persistent hotspot, EM pockets, three radio peaks; \"STATUS: flagged – anomalous\"."
+      - text: "\"Manual override requested. Log transfer attempt. Signal interruption detected.\" Then \"Signal lost. Telemetry rerouted.\""
+      - text: "\"Note: Fragment of telemetry missing. Possible manual extraction prior to loss.\""
+    mentions: [osn-luna17, dc7-447-x, private-club]
+
+  - id: diary-osn
+    title: "Personal log: DC7-447-X"
+    file: diary.txt
+    path: Desktop › diary.txt
+    kind: text
+    chapter: ch14
+    transcript: act2_diary_osn_luna17.txt
+    summary: "Your diary picks out the one object in the scan that isn't random debris."
+    points:
+      - text: "\"One object stands out. DC7-447-X. Shuttle-scale. Thermal core variance. EM pockets. Triple echo profile.\""
+      - text: "\"Someone flagged it manually. And then the logs were cut.\""
+    mentions: [dc7-447-x]
+
+  - id: unknown-cargo
+    title: "Unknown: \"Things are about to escalate\""
+    file: Unknown
+    path: Messenger › Unknown
+    kind: text
+    chapter: ch14
+    transcript: act2_messenger_unknown_cargo.txt
+    summary: "DC7-447-X matches PALIMPSEST's cargo. Private Club marked it, tried to get it back, and failed. PALIMPSEST's team is ready."
+    points:
+      - text: "\"That matches our cargo signature profile.\""
+      - text: "\"PMC knew. They marked it. They tried to retrieve it. And they failed.\""
+      - text: "\"What is important is that the Team is ready to deploy … Things are about to escalate.\""
+    mentions: [palimpsest, dc7-447-x, private-club]
+
+  - id: hwells-files
+    title: "hwells.home: Wells's files"
+    file: hwells.home
+    path: Terminal › connect hwells.home
+    kind: text
+    chapter: ch14
+    transcript: act2_hwells_files.txt
+    summary: "The rest of Harry Wells's server: falsified chemical intake, an acid yard that strangers keep breaking into, staff kept quiet with threats, and notes that point to trafficking children."
+    points:
+      - text: "Trade ledger: weight \"corrections\" and \"Calibration Variance\" signed by H.Wells; acid batch A7-1154–A7-1193 in \"Storage Yard Sector 7\", \"Seal variance detected. Review postponed.\""
+      - text: "Yard log: \"4 units – compound residue inconsistent with intake declaration … 2 units – not located during physical audit … Pry marks on 3 drums\"."
+      - text: "A manager: \"Transients are cutting fences near the waste zone. They're not going for the scrap metal … It's like they can smell it\". Wells: \"If another barrel is tampered with and someone gets sick it will be the last time.\""
+      - text: "To a clerk who knows too much: \"Emily was looking forward to the move … dreams can end up in the bottom of a barrel if not cared for properly. Sort it.\""
+      - text: "His own notes list drugs, hidden cameras, and \"unders\" moved under forged \"guardian waiver\" papers for a visitor, which reads as trafficking minors."
+      - text: "The code of conduct asks directors to \"Protect company interests above individual liability.\""
+    mentions: [harry-wells, mo-chemical, usol, luna, daniel-bailey]
+
+  - id: velluto-files
+    title: "Velluto server: the PALIMPSEST delivery"
+    file: velluto
+    path: Terminal › connect velluto
+    kind: text
+    chapter: ch14
+    transcript: act2_velluto_files.txt
+    summary: "Velluto's own records on PALIMPSEST's lost delivery V-7712, the PMC escort it hired, what it thinks of PALIMPSEST, and how it handles pressure, including Anton's."
+    points:
+      - text: "Order V-7712: \"Supplier: PALIMPSEST … Category: Chemical / Restricted … Status: In transit (interrupted)\", escorted by a 5-person PMC unit, \"Escort only\"."
+      - text: "The contract: \"[REDACTED PMC GROUP]\"; \"In the event of contractor incapacitation … no recovery action is required … This agreement prioritizes discretion over outcome.\""
+      - text: "The incident report: \"External security contractor failed to maintain contact … Curiosity is not involvement.\""
+      - text: "On PALIMPSEST: \"unexpected logistical precision\"; \"An internal informant was identified and neutralized … The silence itself was the message\"; their language is \"Designed not to be decoded, but to exclude.\""
+      - text: "Case EP-1134: \"Antonovich\" asked for a companion's \"removal … from active rotation\"; \"The request was granted under controlled conditions.\""
+      - text: "A street group forced an administrator to hand over credentials, threatening his relatives."
+    mentions: [velluto, palimpsest, convoy-blast, zonitch, emilia, voktr]
+
+  - id: velluto-staff
+    title: "Velluto server: Emilia's file"
+    file: velluto
+    path: Terminal › connect velluto
+    kind: text
+    chapter: ch14
+    transcript: act2_velluto_staff.txt
+    summary: "The rest of Velluto's server traces Emilia's removal step by step, from a restricted listing to \"external custody\", and writes off the V-7712 loss."
+    points:
+      - text: "The registry lists ten companions; \"C-034   Emilia     Active        Restricted\"."
+      - text: "Status entry 7712-EM moves her to \"Active (Restricted)\": \"Private arrangement pending … Remove from general listings … Forward all inquiries to management\"."
+      - text: "Antonovich: \"I want her removed from the system.\" Management: \"This is not a financial matter … Control. Predictability. Silence.\" \"I can provide all of that.\" \"You already have. Without realizing it.\""
+      - text: "The relocation notes: Emilia \"Removed\", \"transferred to external custody\", \"No further contact permitted … Do not reference this file in future documentation.\""
+      - text: "The quarterly loss report on V-7712: \"The loss is within acceptable parameters … Risk was calculated\"."
+      - text: "The README: \"If you are reading this, you were granted access for a reason. Do not test the limits of that reason.\""
+    mentions: [velluto, emilia, zonitch, convoy-blast]
+
+  - id: backroom-files
+    title: "backroom.local: the gang's files"
+    file: backroom.local
+    path: Terminal › connect backroom.local
+    kind: text
+    chapter: ch14
+    transcript: act2_backroom_files.txt
+    summary: "The Vokrt gang's own notes: a shop robbery, guns and cash, a boss who has stopped showing up, and the beating of a Velluto admin that Anton punished."
+    points:
+      - text: "README: \"DO NOT CHANGE THE FUCKING PASSWORD Without Anton\"; \"Antuan said it’s the last time. He will start breaking bones\"."
+      - text: "Store-run notes: \"guy behind counter froze … hit him … took cash anyway\"."
+      - text: "The chat dump: \"where is anton … he was different last time quiet … he doesnt even yell now\"."
+      - text: "The gang's account: some of them beat a Velluto admin for access; \"anton came himself\", Velluto was paid off, and the culprits were punished: \"we are criminals not idiots\"."
+      - text: "Deliveries list ammo \"ask anton\" and rows of \"unknown\"; the gun list ends \"DO NOT TOUCH shotgun not old anton will kill you\"."
+    mentions: [voktr, zonitch, velluto]

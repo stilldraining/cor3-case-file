@@ -1,0 +1,67 @@
+# People first met in chapter 9.
+type: person
+items:
+
+  - id: jean-flanders
+    name: "Jean Flanders"
+    aliases: [Jean Flanders, Miss Flanders]
+    summary: "Suzanna Flanders's 28-year-old daughter, who vanished near a PMC launch site on Luna in 2250. Her DNA was found on barrels of acid."
+    chapter: ch9
+    facts:
+      - { text: "Born Apr. 7 2222, registered at Chateau Vanille, Webb Dome, Luna. Unemployed, civilian. Her account still shows \"Active\".", src: advisor-profiles }
+      - { text: "\"traces of their daughter's DNA on those barrels. It is highly likely that the acid was used for body dissolvement.\" Officially MIA.", src: investigation-result }
+      - { text: "PALIMPSEST: \"she is connected to the Private Club PMC. Her \"boyfriend\" … was working for them\" and betrayed his employer.", src: unknown-breach }
+      - { text: "Wrote as \"JayJay\" and ran with the Gravers; the police were \"convinced she ran away again\".", src: suzanna-chat }
+      - { text: "Her own diary: suffocating under a USOL dome, stowing away, meeting Em, joining the Gravers, nearly dying in a fall.", src: jeans-diary }
+      - { text: "Your diary: \"her boyfriend, Jack, worked for them\" (Private Club).", src: diary-private-club }
+      - { text: "Daniel Bailey, a Graver friend: \"She's not missing, she just disappears for months on end sometimes\".", src: daniel-chat }
+      - { text: "Private Club watched the Gravers and flagged a subject \"JJ\", then removed \"JJ\" from the watchlist \"2 weeks prior to disappearance report\". Probably Jean.", src: pc-personnel, inferred: true }
+      - { text: "Private Club's interrogator to Jack: \"All you had to do is bring that girl here, to us. Instead, you got drunk, or took something, and lost her.\" Probably Jean.", src: pc-ghost-site, inferred: true }
+      - { text: "Your diary reads it as Jack helping the girl escape and covering her trail.", src: diary-ghost-site, inferred: true }
+      - { text: "Jack says she is not dead: he helped her escape and faked the kidnapping. He lost track of her near the base, and \"she had many enemies, one of them is very powerful and influential\".", src: fung-chat }
+      - { text: "Her private server, jj_private, is where she would have left \"bread crumbs for her mother\".", src: fung-chat }
+      - { text: "Vladimir: \"she was the one we were interested in very much, like you are.\" \"Her story might surprise you as well.\"", src: vladimir-osiris }
+      - { text: "An agent's reports (INT-JF) logged her as a recruit to be steered: \"Primary leverage point identified: strained relationship with father\".", src: int-jf-reports }
+      - { text: "She broke into her father's office at 22:14 station time, was caught and hurt, and \"escaped custody using an unknown route\".", src: incident-report-ir447e }
+      - { text: "Probably the forum user a11_ta1k who asked Gravers how to run USOL's elevator shafts and flee after an alarm.", src: graver-forum-shafts, inferred: true }
+      - { text: "She came to believe Jack had manipulated her and wrote the reports, hid with the Gravers, then joined a nameless man's group and renamed herself: \"I am no longer Jean. I am Aurana.\"", src: jean-journal }
+      - { text: "Vladimir: \"Our goal was to recruit her into our ranks … she fitted just fine.\" She is alive.", src: vladimir-aurana }
+    related: [flanders, launch-site, fung, luna, private-club, gravers, em, douglas-flanders, daniel-bailey, jj-private, osiris, aurana, douglas-flanders, gravers]
+
+  - id: fung
+    name: "James \"Jack\" Fung"
+    aliases: [James Curtis Fung, James Fung, Jack Fung, James "Jack" Fung]
+    summary: "A Private Club PMC corporal with PTSD, suspected of killing Jean Flanders and possibly others. Missing."
+    chapter: ch9
+    facts:
+      - { text: "34, Corporal, PMC Contractor, PRIVATE CLUB PMC.", src: advisor-profiles }
+      - { text: "The investigators \"suppose\" he is the \"Jack\" behind the killing and that he \"might be a serial killer\". His location is unknown.", src: investigation-result }
+      - { text: "\"a veteran of many conflicts, suffering from PTSD … unstable in stressful situations.\" His military record is classified.", src: investigation-result }
+      - { text: "Private Club says no one by that name worked for them.", src: investigation-result }
+      - { text: "Probably the \"Ex military, corporate forces, PMC operator\" named as suspect in the search party report.", src: search-party-report, inferred: true }
+      - { text: "Your diary names Jean's boyfriend as \"Jack\", who worked for Private Club. Probably Fung.", src: diary-private-club, inferred: true }
+      - { text: "Private Club's own roster of 101 operatives doesn't list him.", src: pc-employeesinfo }
+      - { text: "Private Club's own file: officially a USOL marine corporal and \"decorated war hero\"; unofficially a USOL \"deep blue\" anti-riot squad member, with PTSD and false memories.", src: pc-ghost-site }
+      - { text: "Questioned under a drug at the \"Gargoyle\" launch site on Luna for losing \"that girl\"; named \"QQ Energy\" as his real employer, then was sent to Camp Vernon.", src: pc-ghost-site }
+      - { text: "Your diary: \"First he helps kidnap the girl, then helps her escape and then covers her trail somehow.\"", src: diary-ghost-site }
+      - { text: "Contacts you himself: \"Jack\" is \"not my real name. Let's call it a \"convenient callsign\"\"; he was \"tasked to infiltrate this PMC company\" and does not work for \"the CORE, at least not the one you can think of\".", src: fung-chat }
+      - { text: "Says he helped Jean escape when Private Club got a \"capture\" order, staging \"a failed kidnapping attempt with a very unfortunate end\", then lost her at \"that garage near the base\".", src: fung-chat }
+      - { text: "Gone from Camp Vernon before PALIMPSEST arrived; the garrison was massacred and the cells stood open.", src: unknown-raid }
+      - { text: "Gives you Jean's server, jj_private, warns you off Vladimir, and says he will eliminate \"probably many people\" to keep his cover.", src: fung-chat }
+      - { text: "Vladimir: \"he is a ghost, even to us … my bet would be on something CORE-related, maybe even CIS\".", src: vladimir-osiris }
+      - { text: "Admits it: \"I had to keep an eye on her father while pretending to be part of the PMC … I had to push her a bit to finish it all faster, without blowing my cover.\"", src: fung-offer }
+      - { text: "\"I am working for people that would like to keep the balance in our universe.\" He offers you \"a job, a very profitable one\" and will contact you on the station.", src: fung-offer }
+      - { text: "Vladimir calls him \"Jake\", a \"3rd party\" who \"was supposed to be one of our \"partner\" groups inside agents\" but worked for someone else.", src: vladimir-aurana }
+      - { text: "Jean thought he wrote the INT-JF reports on her and was \"causing\" her collapse.", src: jean-journal }
+      - { text: "Your log: he said he is \"not CORE, at least not the one you can think of\".", src: personal-log-flight }
+    related: [private-club, jean-flanders, launch-site, camp-vernon, qq-energy, jj-private, vernon-massacre, operation-aquarium, douglas-flanders, osiris]
+
+  - id: maelstrom
+    name: "Captain Cassius Maelstrom"
+    aliases: [Cassius Maelstrom, Maelstrom, Captain Maelstrom]
+    summary: "The Lunar sector captain at the Council Security Central Hub who closed Jean Flanders's case as cold."
+    chapter: ch9
+    facts:
+      - { text: "45, Captain, Council Security Central Hub, listed under CMU.", src: advisor-profiles }
+      - { text: "Signed the classified investigation result: \"Case status set - COLD.\"", src: investigation-result }
+    related: [cmu, council, jean-flanders]

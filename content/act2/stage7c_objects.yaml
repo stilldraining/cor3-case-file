@@ -1,0 +1,23 @@
+# Objects first met in chapter 14.
+type: object
+items:
+
+  - id: osn-luna17
+    name: "OSN-LUNA17"
+    aliases: [OSN-LUNA17, OSN-LUNA-17, moon_orbital_recon]
+    summary: "A lunar orbital reconnaissance satellite, a Private Club \"mirror node\" that logs traffic in the debris sector."
+    chapter: ch14
+    facts:
+      - { text: "\"There is a lunar orbital reconnaissance satellite. PMC mirror node. It logs traffic in the debris sector. It is not public.\"", src: unknown-vernon }
+      - { text: "\"ORBITAL SURVEILLANCE NODE … Sector: DEBRIS_CLUSTER_07 … Classification: INTERNAL / PMC\".", src: osn-luna17-log }
+    related: [private-club, dc7-447-x, palimpsest]
+
+  - id: dc7-447-x
+    name: "DC7-447-X"
+    aliases: [DC7-447-X]
+    summary: "A shuttle-sized object in Debris Cluster 7 that matches PALIMPSEST's lost acid cargo. Private Club flagged it and failed to retrieve it."
+    chapter: ch14
+    facts:
+      - { text: "\"shuttle-scale structure … STATUS: flagged – anomalous\", then \"Signal lost. Telemetry rerouted.\"", src: osn-luna17-log }
+      - { text: "\"That matches our cargo signature profile. PMC knew. They marked it. They tried to retrieve it. And they failed.\"", src: unknown-cargo }
+    related: [palimpsest, osn-luna17, private-club, convoy-blast]

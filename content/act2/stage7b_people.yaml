@@ -1,0 +1,82 @@
+# People first met in chapter 13.
+type: person
+items:
+
+  - id: daniel-bailey
+    name: "Daniel Bailey"
+    aliases: [Daniel Bailey, Mr Bailey]
+    summary: "A Graver and Jean's friend, a 31-year-old freelancer from Webb Dome. He wants Harry Wells stopped and pays you in Private Club access."
+    chapter: ch13
+    facts:
+      - { text: "31, born Aug. 03 2220, Sector 7, Webb Dome, Luna. Self employed freelancer.", src: daniel-profile }
+      - { text: "\"She's not missing, she just disappears for months on end sometimes, it's normal.\"", src: daniel-chat }
+      - { text: "Asks you to plant the Gravers' white-list on hwells.home: \"we can do the rest\".", src: daniel-chat }
+      - { text: "\"You did something good here today, you'll always be one of us now.\" Gives a PMC signal relay password and a Private Club login.", src: daniel-done }
+    related: [gravers, jean-flanders, harry-wells, mo-chemical]
+
+  - id: harry-wells
+    name: "Harry Wells"
+    aliases: [Harry Wells, H. Wells]
+    summary: "MO Chemical's man, and Private Club's paid \"Executive Consultant\". Daniel says he cooks drugs for drifters and leaves acid barrels for them to find."
+    chapter: ch13
+    facts:
+      - { text: "\"a grade-A PDF and steers the ship\" at MO Chemical; \"accused of blackmail and systemic cover-ups\".", src: daniel-chat }
+      - { text: "\"cooks drugs to sell to these poor drifters and leaves the waste acid barrels around\"; \"USOL turns a blind eye to him\".", src: daniel-chat }
+      - { text: "His server, hwells.home, keeps a trade_list.log and a barrels_supply folder.", src: hwells-home }
+      - { text: "Private Club pays him as \"Executive Consultant\" for \"Shipment reclassification facilitation\" and \"Dispute resolution with fringe operatives\".", src: pc-legal }
+      - { text: "Two Private Club liaisons are assigned to \"H. Wells – MO Chemical\".", src: pc-employeesinfo }
+      - { text: "His server shows acid drums in his Sector 7 yard going missing and breached, staff paid off or threatened (\"dreams can end up in the bottom of a barrel\"), and notes that point to trafficking minors.", src: hwells-files }
+    related: [mo-chemical, private-club, daniel-bailey, gravers]
+
+  - id: volker
+    name: "Adrian Volker"
+    aliases: [Adrian Volker, A. Volker, A.Volker]
+    summary: "\"Overseer\": Private Club's blacksite director, reporting to the Executive Board. He signed Convoy Theta-9's fatal reroute."
+    chapter: ch13
+    facts:
+      - { text: "PC-0091, Blacksite Operations, \"Facility Director\", \"Ghost Facility – Executive Oversight\", \"Access to all detainee records\".", src: pc-employeesinfo }
+      - { text: "Approved Theta-9's route change at 02:24, and entered \"Administrative Hold-Link-01\" at 03:02.", src: pc-route-auth }
+      - { text: "Named as the executive for MO Chemical's account.", src: pc-partners }
+    related: [ghost-facility, theta-9, mo-chemical, private-club]
+
+  - id: markus-vale
+    name: "Markus Vale"
+    aliases: [Markus Vale, M.Vale, M. Vale]
+    summary: "The one man who walked away from Convoy Theta-9, \"Presented with a reward for completing the task.\""
+    chapter: ch13
+    facts:
+      - { text: "PC-0101, Logistics Escort Unit: \"Sole survivor of Convoy Theta-9 detonation event. Presented with a reward for completing the task.\"", src: pc-employeesinfo }
+      - { text: "Entered corridor C-17 at 02:38 on \"Temporary Escort Clearance\".", src: pc-route-auth }
+      - { text: "Got temporary Level 4 clearance six hours after the blast; his evaluation: \"Stable | Reinstate\".", src: pc-personnel }
+      - { text: "May be the survivor PALIMPSEST says \"tried to burn the bridges\" after the 9912 blast.", src: unknown-breach, inferred: true }
+    related: [theta-9, convoy-blast, private-club]
+
+  - id: feud
+    name: "Doctor Sigizmund Feud"
+    aliases: [Doctor Feud, Sigizmund Feud, Doctor Sigizmund Feud]
+    summary: "The scientist ordered to make the Black sun controllable. His log says it erased his friends and that he must bring them back."
+    chapter: ch13
+    facts:
+      - { text: "Told to make the effects \"repeatable and sustainable\"; rewarded with \"the “fresh meat” you so much carve\".", src: pc-sonne-4 }
+      - { text: "\"This is not an experiment, this is my child. I am the only one left\". He half-remembers \"Red sand, red rocks. Bunker, deep.\"", src: pc-sonne-5 }
+    related: [black-sun]
+
+  - id: zonge
+    name: "Professor Gerhard Zonge"
+    aliases: [Gerhard Zonge, professor Zonge, Professor Zonge]
+    summary: "A professor at the 5th Lunar College who switched on the Black sun at his own party in 2236."
+    chapter: ch13
+    facts:
+      - { text: "Planned to test the device \"during the weekly “gamma party” event\".", src: pc-sonne-1 }
+      - { text: "Found \"smashing his head at the wall, completely naked with a blank stare\".", src: pc-sonne-3 }
+    related: [black-sun, packston, gamma-party]
+
+  - id: packston
+    name: "Samuel Packston"
+    aliases: [Samuel Packston]
+    summary: "Zonge's friend, \"unknown\", who sourced the Black sun and asked to be sent the recording."
+    chapter: ch13
+    facts:
+      - { text: "\"do NOT tell anyone who sourced you with this device. And read the manual\".", src: pc-sonne-1 }
+      - { text: "Was away \"on vacation again … Some secret mission\" on the day; the recording was set to auto-send \"just like you asked\".", src: pc-sonne-1 }
+    related: [zonge, black-sun]

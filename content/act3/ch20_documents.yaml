@@ -1,0 +1,236 @@
+# Documents from chapter 20: leaving the ship and Act 3's introduction, played 2026-11-28 19:48 – 21:14.
+type: document
+items:
+
+  - id: deployment-mode
+    title: "Leaving the ship"
+    file: LEAVE THE SHIP
+    path: Desktop › Ticket #68756
+    kind: text
+    chapter: ch20
+    summary: "With Act 2 finished, the ticket's LEAVE THE SHIP button moves you onto the station. The game warns that anything unfinished stays behind, then reopens the desktop in Deployment Mode with a new rank."
+    points:
+      - text: "The dialog, \"Transition to deployment mod\": \"You are about to leave the ship and step onto the station. Anything left unfinished will be left behind. You won't be able to return and complete it later.\""
+      - text: "Before it, the wiki's Act 2 checklist was complete: all 20 fragments, Stage 9, the three diaries, and 5CRYPt0L (3) refusing to run with \"ACCESS DENIED\"."
+        hint: true
+      - text: "After a fresh login the profile reads PATHFINDER instead of \"No ranks yet\", and Reputation is now called Renown."
+      - text: "New on the desktop: the folders manifests and Downloads, and NEW badges on diary.txt, contract.pdf and fromafriend.png."
+      - text: "The game's Information note: Hardcore Mode (Entries 1 and 2) is optional and guarantees Pathfinder; skipping straight to Deployment Mode (Entry 3) starts you at Foundation. What you build here \"can be transferred into Fragmentary Order\"."
+      - text: "Ranks in that note: Forerunner (closed); The Pillar (the 'Wings of Mars' quest, Renown 20, 1,500,000 credits earned, and the 'Echoes of Planetside' event); Torchbearer (Renown 15, reaching the 'Broken Server' and 'Black Ledger' quests, 350,000 credits earned); Pathfinder (Renown 13, or story progression); Foundation."
+    mentions: [repnode-m7, mars]
+
+  - id: diary-act3
+    title: "diary.txt: Mars"
+    file: diary.txt
+    path: Desktop › diary.txt
+    kind: text
+    chapter: ch20
+    transcript: act3_diary.txt
+    summary: "Your diary, rewritten on arrival: everything from the History Unfolded job to Jean becoming Aurana, told in your own voice. It ends with you about to land on REPNODE-M7 \"as a CEDRT engineer in disguise\"."
+    points:
+      - text: "\"Private Investigator - this seemed like a super cool idea, especially for a guy like me\" with \"ex-mercenary experience and some experience within the police force\"."
+      - text: "Each lead had someone important behind it: \"Usol, Soyuz, Terra Mater … even the CORE itself\"."
+      - text: "Everything was tied to Mars: REPNODE-M7, the Generational Farm, the Gobbler outpost and the Skylift. The radio transmissions \"were seemingly originating from here as well\"."
+      - text: "\"my employers, my TRUE employers, Osiris corp\". Vladimir was \"A recruiter actually who's task was to provide a 3rd party opinion on myself.\""
+      - text: "Of Jack: \"I owe one to a person that nobody would like to be owed to.\""
+      - text: "A second entry, added after Aurana's first message: \"I need to refresh my memory on the past events … the circle is getting smaller.\""
+    mentions: [aurana, osiris, history-unfolded, semakin, fung, jean-flanders, repnode-m7, mars, gobbler, skylift, generational-farm, terra-mater, cedrt]
+
+  - id: aurana-arrival
+    title: "Aurana: welcome to the station"
+    file: Aurana Strogova
+    path: Messenger › Aurana Strogova
+    kind: text
+    chapter: ch20
+    transcript: act3_messenger_aurana_1.txt
+    summary: "Aurana's first messages after you land. She talks about Jean's past, Vladimir and Jack, keeps you officially at History Unfolded, explains what REPNODE-M7 does, and gives you your first task: get to know your new boss, Chris Tong."
+    points:
+      - text: "On her new life: \"I feel free. My whole life was basically a golden cage … My work for Osiris means a lot to me.\""
+      - text: "On Vladimir: \"a zealot of some sorts, truly devoted to the cause\". On Jack: \"His presence always felt cold … he always was somewhere else\"."
+      - text: "You stay \"officially employed as a History Unfolded private investigator\", with \"access to more of our Osiris corporate resources and tools\". Your cover on the station is a CEDRT engineer with planetside access."
+      - text: "REPNODE-M7 \"receives and intercepts all incoming and outgoing communications traffic from the planet and then blocks it. Like a giant orbital firewall\". There may be relay stations on asteroids or planetside \"interdiction nodes\"."
+      - text: "She introduces CODEX, which keeps copies of every file and conversation automatically: \"Consider it our gift to make your life easier.\""
+      - text: "First task: \"maintaining your cover … get in touch with your superior — a guy by the name of Chris Tong. He's your 'ring leader'\". Read his files, find him in the DATABASE, check the link in his screenshot."
+    mentions: [aurana, osiris, history-unfolded, semakin, fung, repnode-m7, cedrt, chris-tong, mars]
+
+  - id: dossier-cs-tong
+    title: "Dossier C.S. Tong"
+    file: Dossier C.S. Tong.png
+    path: Desktop › Chris_Tong_Intel
+    kind: image
+    chapter: ch20
+    src: assets/act3/dossier_cs_tong.png
+    thumb: assets/thumbs/act3_dossier_cs_tong.png
+    cdn: https://cdn.cor3.gg/corie/loops/acts/3/jkr4h3gk2jhckjbrtnkjvcshdkjdsd/gfnkljerklvbjrtlkcldskfjblkfgjn.png
+    transcript: act3_chris_tong_intel.txt
+    summary: "Osiris's profile of your new superior: Christopher Selm Tong, an AN-RING 2 Engineer and Overseer on REPNODE-M7. Strict, private, a drone builder, and on Mars by his own request."
+    points:
+      - text: "\"His relatives all served the CORE, most of them in the CCS corps on Venus and Luna.\""
+      - text: "He asked to be transferred to REPNODE-M7 \"due to some 'personal affinity with Martian tragedy'\". CIS (Core Intelligence Service) found no hidden agenda."
+      - text: "\"Chris is a tech-savvy person that has multiple hobbies, including drone construction, which takes most of his personal time.\" No family recorded; plays poker with colleagues; seen using a VR headset."
+      - text: "\"Summary: Strict, Professional, Seems to be well educated (need additional information), Single.\" \"Intel suggestion: Approach on the basis of professional courtesy or common hobby.\""
+    mentions: [chris-tong, repnode-m7, cedrt, core]
+
+  - id: forum-krva-bb
+    title: "Forum screenshot: New design - KRVA BB"
+    file: Forum_Screenshot.png
+    path: Desktop › Chris_Tong_Intel
+    kind: image
+    chapter: ch20
+    src: assets/act3/forum_screenshot.png
+    thumb: assets/thumbs/act3_forum_krva_bb.png
+    cdn: https://cdn.cor3.gg/corie/loops/acts/3/jkr4h3gk2jhckjbrtnkjvcshdkjdsd/klnjmtyylkbevrjwlkvnjklrbevjklv.png
+    transcript: act3_chris_tong_intel.txt
+    summary: "A screenshot of the techf0r.corie forum, where a user called CiTo16 shows off a new photo drone, the KRVA BB, and posts a link to its designs that nobody can open."
+    points:
+      - text: "CiTo16: \"I would like to proudly present my new photo drone model - KRVA BB. It's designed for low altitude flights and reconnaissance but I would prefer it if it would be used for photo-hunting\"."
+      - text: "The link, cito16-storage.corie, \"does not work\". CiTo16: \"I have some problems with the server. Will fix it soon and re-post.\""
+      - text: "Another user remembers an earlier design: \"I have never seen a spy roach on wheels !\""
+      - text: "Pasted beside the link: \"TRY COPYING THIS LINK TO A BROWSER, WE HAD NO TIME TO CHECK IT\"."
+      - text: "CiTo16 is Chris Tong: the name matches his initials and the drone appears in his files."
+        inferred: true
+    mentions: [chris-tong, krva-bb]
+
+  - id: chris-tong-profile
+    title: "CORIE profile: Christopher Tong"
+    file: CORIE DATABASE
+    path: Messenger › CORIE DATABASE
+    kind: text
+    chapter: ch20
+    summary: "His DATABASE entry: a 35-year-old CEDRT Overseer, temporarily registered on REPNODE-M7."
+    points:
+      - text: "Born Jan. 2 2216, age 35. Registration \"TEMP, REPNODE-M7\". Company CEDRT, Occupancy \"Ring Leader\", Rank Overseer."
+      - text: "Note: \"CEDRT Ring 2 Engineer. Tech-savvy hobbyist with interest in drone construction.\""
+    mentions: [chris-tong, cedrt, repnode-m7]
+
+  - id: network-map
+    title: "The Network Map"
+    file: Network map
+    path: Taskbar › Network map
+    kind: text
+    chapter: ch20
+    summary: "Aurana's new tool: a map of nearby servers that you link into chains. Connecting through the station's public servers reaches RM7-E1L2CT, the private server behind Chris Tong's broken link."
+    points:
+      - text: "Aurana: \"it allows you to build chains of connections between servers … once connected, you gain access to all the sites hosted on that server\"."
+      - text: "From your Home Server two CEDRT public servers branch off. One leads to a locked server; the other leads to RM7-E1L2CT, a CEDRT private server in the REPNODE-M7 East cluster."
+      - text: "Connecting is free. Only one branch stays linked at a time."
+        hint: true
+      - text: "Once connected, the browser's site list gains \"CiTo16 Drone Files\"; going to the address directly still gives an error."
+        hint: true
+      - text: "The Home Server also opens the Market, which sells software and hardware, posts jobs that pay credits and reputation, and will later hire mercenaries."
+    mentions: [rm7-e1l2ct, chris-tong, aurana, repnode-m7]
+
+  - id: cito16-storage
+    title: "CiTo16 Drone Files"
+    file: cito16-storage.corie
+    path: Browser › https://cito16-storage.corie
+    kind: text
+    chapter: ch20
+    summary: "Chris Tong's personal drone archive, reachable only through RM7-E1L2CT. It offers four files, one of them the encrypted KRVA_BB design."
+    points:
+      - text: "\"Personal archive of full drone builds. I got tired of losing files in forum threads, so I'm keeping everything here.\""
+      - text: "Files: KRVA_BB.eb52x, Tagger.XVV, R4N_GO.XVV, R4RD.XVV."
+      - text: "KRVA_BB.eb52x downloads to the desktop but won't open: \"ACCESS DENIED · THIS FILE IS ENCRYPTED. DECRYPT IT FIRST\"."
+      - text: "Aurana: \"Look for the program on the market … You're looking for a Decryptor that can open this file.\""
+    mentions: [chris-tong, rm7-e1l2ct, krva-bb]
+
+  - id: krva-bb-blueprint
+    title: "KRVA_BB.png"
+    file: KRVA_BB.png
+    path: Desktop › KRVA_BB.png
+    kind: image
+    chapter: ch20
+    src: assets/act3/krva_bb.jpg
+    thumb: assets/thumbs/act3_krva_bb.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/3/jkr4h3gk2jhckjbrtnkjvcshdkjdsd/kgljmlhkgwejhfdjkbhjkshfgjkn.jpg
+    transcript: act3_chris_tong_intel.txt
+    summary: "The decrypted KRVA_BB file: a blueprint of drone \"KRVA_BB\" Mark 3, issued for approval. Its metadata points to a storage path on RM7-E1L2CT."
+    points:
+      - text: "Bought in the Market, the decryptor Cypher+ v1.4 opens .eb52x and .ab52p files. Installing it means switching the system off in Loadout first."
+        hint: true
+      - text: "A four-rotor drone shown folded and unfolded, dimensions in millimetres, scale 1:200, version Mark 3, status \"ISSUED FOR APPROVAL\"."
+      - text: "INFO: owner Cito16, path \"https://RM7-E1L2CT.local/storage\"."
+      - text: "Following that path shows only \"INTERNAL SERVER ERROR\", but it pays 14,000 credits."
+    mentions: [krva-bb, chris-tong, rm7-e1l2ct]
+
+  - id: e1l2ct-hack
+    title: "RM7-E1L2CT: inside the server"
+    file: SAI Terminal
+    path: Network map › RM7-E1L2CT › Login
+    kind: text
+    chapter: ch20
+    summary: "The storage needs admin access, so you buy a hacking tool and break into RM7-E1L2CT. Among its files are three about Tong."
+    points:
+      - text: "Aurana: \"it requires admin-level access, which in our case means… hacking!\" She recommends Porter-lite r4, bought \"legally\" on the Market: \"After all, you're an official CEDRT member now.\""
+      - text: "Porter-lite is \"A legal software, developed at USOL's request\" for \"forgotten admin credentials or corrupted user profiles\"."
+      - text: "Market items list a CRL value. It is a clearance level, not a price: buying does not lower it, and items above your level show in red."
+        hint: true
+      - text: "The SAI Terminal compares the tool's hack power with the server's defence rate. When the tool is stronger, the hack runs on its own and adds an access marked \"By Hack\"."
+        hint: true
+      - text: "Inside: tabs for Summary, Transit Access (a white list of IP addresses), Files and Logs. The files are mostly caches, logs and backups."
+      - text: "The three about Tong: an email from Chris Tong, a component-board note, and a drone blueprint."
+    mentions: [rm7-e1l2ct, chris-tong, usol, aurana, cedrt]
+
+  - id: tong-email
+    title: "Email: From: Chris_Tong.txt"
+    file: "Email: From: Chris_Tong.txt"
+    path: RM7-E1L2CT › Files
+    kind: text
+    chapter: ch20
+    transcript: act3_e1l2ct_tong_files.txt
+    summary: "Chris Tong writes to his sister, Pamela Flow: once he hands \"them\" the drone he will be free, and he means to find where his parents died on Mars."
+    points:
+      - text: "\"As soon as I give them the drone I will get my freedom.\""
+      - text: "\"I need to get to Mars, I need to find the place of my parent's final rest. I hope you would come with me as you need that closure as much as I do.\""
+      - text: "\"No one can know about us, so if you decide to come use that name, not the real one. I will try to acquire you the credentials for a CEDRT employee\"."
+      - text: "\"Remember, I love you Sis, even if we never meet again.\""
+      - text: "This explains the dossier's \"personal affinity with Martian tragedy\"."
+        inferred: true
+    mentions: [chris-tong, pamela-flow, mars, cedrt]
+
+  - id: tx71-board-note
+    title: "Component_board_tx-71tong.txt"
+    file: Component_board_tx-71tong.txt
+    path: RM7-E1L2CT › Files
+    kind: text
+    chapter: ch20
+    transcript: act3_e1l2ct_tong_files.txt
+    summary: "A note on a prototype drone-controller board, the TX-71. Its owners keep an early prototype, lightly guarded, on the \"Koute\" asteroid outpost."
+    points:
+      - text: "The first line is scrambled with symbols."
+      - text: "\"This component board is primarily used as a base for an advanced drone controller … enhancing the general performance by 10+ percent on average.\""
+      - text: "\"it can not be bought on the open market as it is still considered a prototype\"."
+      - text: "\"The board is secured away on the 'Koute' asteroid outpost. It is currently very lightly protected … the active recommendation is the relocation of the asset as soon as the research funding is reinstated.\""
+    mentions: [tx-71, kuote, chris-tong]
+
+  - id: r4d4-blueprint
+    title: "Mantis_drone_R4RD(TONG).png"
+    file: Mantis_drone_R4RD(TONG).png
+    path: RM7-E1L2CT › Files
+    kind: image
+    chapter: ch20
+    src: assets/act3/mantis_drone_r4rd.jpg
+    thumb: assets/thumbs/act3_r4d4.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/3/jkr4h3gk2jhckjbrtnkjvcshdkjdsd/hjlkrgjkdshkjfnkjhkjbhrkjnhkj.jpg
+    transcript: act3_e1l2ct_tong_files.txt
+    summary: "A blueprint filed under Tong's name as the Mantis drone. The drawing itself is labelled drone \"R4D4\" Mark 2, a large-scale prototype issued for approval."
+    points:
+      - text: "\"LARGE SCALE PROTOTYPE - Top Plan View (FOLDED)\" and \"ELEVATION VIEW (UNFOLDED)\", with landing legs and a sensor pod. Scale 1:600, version Mark 2."
+      - text: "The filename says Mantis and R4RD; the drawing says R4D4. Tong's archive also lists an R4RD.XVV."
+    mentions: [mantis, chris-tong]
+
+  - id: aurana-tong-report
+    title: "Aurana: Mantis and the TX-71"
+    file: Aurana Strogova
+    path: Messenger › Aurana Strogova
+    kind: text
+    chapter: ch20
+    transcript: act3_messenger_aurana_1.txt
+    summary: "You report on Tong. Aurana recognises Mantis, tells you to befriend him, closes the introduction, and says Terra Mater has been stockpiling TX-71 boards. Getting one means hiring a mercenary."
+    points:
+      - text: "You: \"he is a professional drone engineer. He created Mantis.\" Aurana: \"that is one of the most efficient combat aerial drones on the market.\""
+      - text: "\"You should try to befriend him and help with whatever he needs. He could become a major asset for us — or a liability. If he has been digging into the events on Mars, he might know something valuable.\""
+      - text: "\"Consider this an introduction — successfully completed, as always.\" New tasks will follow; meanwhile, earn credits and learn the system."
+      - text: "\"Terra Mater has been looking for those prototypes and stockpiling them. Why — we don't know.\""
+      - text: "The outpost \"is not near Mars … you cannot go there yourself … It might be time to use mercs. But first — you need to upload those codes into a physical chip.\""
+    mentions: [aurana, chris-tong, mantis, tx-71, terra-mater, kuote, pamela-flow, mars]

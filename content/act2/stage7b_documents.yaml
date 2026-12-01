@@ -1,0 +1,413 @@
+# Documents from chapter 13, Act 2 stage 7, second part (played 2026-11-17).
+type: document
+items:
+
+  - id: daniel-profile
+    title: "CORIE profile: Daniel Bailey"
+    file: CORIE DATABASE
+    path: Messenger › CORIE DATABASE › PERSON Daniel Bailey
+    kind: text
+    chapter: ch13
+    transcript: act2_advisor_daniel.txt
+    summary: "The Graver called Daniel, looked up: 31, a freelancer registered in Webb Dome on Luna, Jean's own dome."
+    points:
+      - text: "Born Aug. 03 2220. Registration: Sector 7, Webb Dome, Luna. Self employed, Freelancer, Civilian."
+      - text: "Jean Flanders was registered in the same dome, at Chateau Vanille."
+        inferred: true
+    mentions: [daniel-bailey, luna, jean-flanders]
+
+  - id: daniel-chat
+    title: "Daniel Bailey: Harry Wells"
+    file: Daniel Bailey
+    path: Messenger › Daniel Bailey
+    kind: text
+    chapter: ch13
+    transcript: act2_messenger_daniel.txt
+    summary: "Jean's Graver friend says she isn't missing, just gone quiet. He trades help for a job: plant the Gravers' white-list on Harry Wells's server."
+    points:
+      - text: "\"She's not missing, she just disappears for months on end sometimes, it's normal.\""
+      - text: "\"We have a huge issue with those bastards at the MO Chemical … their product lines extend beyond their official catalogues\"."
+      - text: "Harry Wells \"cooks drugs to sell to these poor drifters and leaves the waste acid barrels around so the junkies try and get high off it and their flesh just peels off\"."
+      - text: "\"USOL turns a blind eye to him, there's no way they don't know.\""
+      - text: "His ask: hack hwells.home and \"put our \"white-list\" in there, we can do the rest\". In return: \"We have the equipment to intercept the PMC signals but nothing to decrypt it.\""
+    mentions: [daniel-bailey, harry-wells, mo-chemical, usol, jean-flanders, gravers]
+
+  - id: hwells-home
+    title: "hwells.home"
+    file: hwells.home
+    path: Terminal › connect hwells.home
+    kind: text
+    chapter: ch13
+    transcript: act2_hwells_home.txt
+    summary: "Harry Wells's home server: trade logs, \"barrels_supply\", a code of conduct, and a firewall you have to beat before the access list will take the Gravers' nodes."
+    points:
+      - text: "Its data folder holds access_list.txt, trade_list.log, projects, barrels_supply, notes and codes_of_conduct.txt."
+      - text: "firewall.config starts a maze, \"Signal Snatch: Maze Breach\"; reaching the exit gives \"Access granted\"."
+      - text: "The add command is only accepted after access_list.txt has been read."
+        hint: true
+      - text: "\"Data injected successfully. Gravver nodes added.\""
+    mentions: [harry-wells, daniel-bailey, gravers]
+
+  - id: daniel-done
+    title: "Daniel Bailey: \"one of us\""
+    file: Daniel Bailey
+    path: Messenger › Daniel Bailey
+    kind: text
+    chapter: ch13
+    transcript: act2_messenger_daniel_done.txt
+    summary: "With the white-list in, Daniel says the Gravers can finally stop Wells. He pays up with a PMC signal relay and a Private Club login."
+    points:
+      - text: "\"J said her mom would come looking for her if she needed it\"."
+      - text: "\"We can actually put a stop to Wells now, the sick fucker. We have been working on this for months.\""
+      - text: "He gives a password for PMC_signals and a Private-Club.PMC.corie login, ops.review_4415."
+    mentions: [daniel-bailey, harry-wells, private-club, jean-flanders, flanders]
+
+  - id: pc-nodes
+    title: "Private Club nodes: clearance 2 and 3"
+    file: Terminal
+    path: Terminal › PrivateClubID… nodes
+    kind: text
+    chapter: ch13
+    transcript: act2_private_club_nodes.txt
+    summary: "Logged in on Private Club's site, you bind four of their servers to the web session and talk the system into clearance level 3."
+    points:
+      - text: "PMC_signals: \"Signal relay established. PMC network access confirmed.\""
+      - text: "Each node prints a Base64 fragment when bound; together they spell the grant role commands."
+        hint: true
+      - text: "\"Role updated: clearance_level=2\" restores two more drive fragments, uio_sync_771 and blk_0a91c_f (14 of 20)."
+      - text: "\"Role updated: clearance_level=3\" opens the Project Schwarze Sonne files."
+    mentions: [private-club, mr7-reader]
+
+  - id: blk-0a91c-f
+    title: "BLK_0A91C_F"
+    file: BLK_0A91C_F
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: image
+    chapter: ch13
+    src: assets/act2/blk_0a91c_f.png
+    thumb: assets/thumbs/act2_blk_0a91c_f.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/fdjlbhewkjh54kj23kjhckjh21jhk54.png
+    summary: "Fragment 14, restored at clearance level 2: a CORIE advert over an industrial city on a hill at sunset. Its dates are corrupted."
+    points:
+      - text: "\"LEARN HOW TO WORK, LEARN HOW TO EARN. YOUR WORKING HAVEN.\" under the CORIE logo."
+      - text: "A dense industrial city or plant on a rise, the sun setting behind it, in a dusty amber haze."
+      - text: "Info panel: Historical Time and Time of creation both \"<date corrupted>\"; Format image."
+      - text: "Fragment 13, uio_sync_771, came back at the same moment: a video of the 2066 Icarius mission feed."
+    mentions: [corie, mr7-reader]
+
+  - id: silver-odyssey-msg
+    title: "Silver Odyssey Ship Channel"
+    file: Silver Odyssey Ship Channel
+    path: Messenger › Silver Odyssey Ship Channel
+    kind: text
+    chapter: ch13
+    transcript: act2_messenger_silver_odyssey.txt
+    summary: "A passenger welcome from the Silver Odyssey, a VoidCarrier Group ship, with a link to its information portal."
+    points:
+      - text: "\"part of the “VoidCarrier Group” space fleet, delivering passengers and cargo for more than 30 years\"."
+      - text: "\"we offer you access to ship information portal at silo.local.corie\"."
+      - text: "It arrived the moment clearance level 2 went through, and wishes you a pleasant \"voyage\"."
+    mentions: [silver-odyssey]
+
+  - id: pc-employeesinfo
+    title: "Private Club: employeesinfo"
+    file: employeesinfo
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_employeesinfo.txt
+    summary: "Private Club's roster, 101 operatives: blacksite wardens, a Section 13 that keeps losing people at Moon Outpost Delta, acid shipments for MO Chemical, and a watch on the Gravers."
+    points:
+      - text: "No James Fung appears on it."
+      - text: "PC-0098 Iris Callahan, Recon, \"Lunar Fringe – Civilian Cluster “Gravers”\": \"Subject “JJ” flagged and later removed from watchlist.\""
+      - text: "PC-0059 and PC-0096 liaise with \"H. Wells – MO Chemical\", the second over \"direct encrypted channel to MO Chemical executive office\"."
+      - text: "Acid everywhere: \"Acid barrel manifest modified prior to departure\" (PC-0049), \"irregular acid shipment invoices. Case reassigned.\" (PC-0042), shipments \"rerouted through private dock registry linked to MO Chemical\" (PC-0094)."
+      - text: "A blacksite, the \"Ghost Facility\", run by PC-0091 Adrian Volker, \"Facility Director\", with \"Direct reporting line to Executive Board\"."
+      - text: "Section 13 operators at \"Moon Outpost Delta\" are terminated, deceased with \"Body not recovered\", or held at the Ghost Facility; files speak of \"Identity Reassigned\"."
+      - text: "PC-0101 Markus Vale: \"Sole survivor of Convoy Theta-9 detonation event. Presented with a reward for completing the task.\""
+      - text: "Others watch \"forum interactions\", \"“graver” activity\" and \"Lunar Fringe\" groups, and keep a \"legacy access node for frequency interception\"."
+    mentions: [private-club, fung, jean-flanders, gravers, harry-wells, mo-chemical, ghost-facility, volker, section-13, outpost-delta, markus-vale, theta-9]
+
+  - id: pc-executive
+    title: "Private Club: EXECUTIVE"
+    file: EXECUTIVE
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_executive.txt
+    summary: "Board minutes and memos: Theta-9's losses accepted \"in advance of departure\" and pinned on activists, MO Chemical a \"strategic asset\", and the Gravers too sensitive to touch."
+    points:
+      - text: "On Theta-9: \"Operational risk accepted in advance of departure.\" \"Attribution strategy: external activist cell.\" \"Vote passed unanimously.\""
+      - text: "\"Civilian cluster “Gravers” labeled as low-priority threat but high PR sensitivity.\" \"“Selective incident escalation” discussed. Decision postponed.\""
+      - text: "\"External partner MO Chemical confirmed as “strategic asset”\"; a memo calls it a \"high yield, low transparency asset\"."
+      - text: "Moon Outpost Delta: \"Two Section 13 operators declared non-operational. Identity reassignment request filed\"."
+      - text: "Locked Level 5 directives include \"Controlled Operational Sacrifice\" and \"Identity Continuity Disruption\"."
+      - text: "Contingency plan Sandveil, for an external investigation into chemical shipments: \"Documentation fragmentation. Controlled server breach simulation.\""
+    mentions: [private-club, theta-9, gravers, mo-chemical, section-13, outpost-delta, ghost-facility, volker]
+
+  - id: pc-route-auth
+    title: "Private Club: ROUTE_AUTHORIZATIONS"
+    file: ROUTE_AUTHORIZATIONS
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_route_authorizations.txt
+    summary: "The logs show Convoy Theta-9 rerouted, slowed and overridden from an executive terminal in the minutes before it blew up, with approvals timed before the trigger."
+    points:
+      - text: "Theta-9 moved from Corridor Delta-Outer to the \"Fringe Transit Corridor (Sector C-17 bypass)\" at 02:24, approved by \"Executive Oversight (A. Volker)\"."
+      - text: "Speed cut 12% at 02:31; \"Manual Override Flag Detected … Executive Terminal\" at 02:37."
+      - text: "\"Negative Time_Delta indicates approval prior to reported trigger event.\""
+      - text: "Cargo reclassified at 02:29 from \"Industrial Chemical → Hazardous Research Material\"."
+      - text: "\"Corridor C-17 remained “open” for 3 minutes after detonation event.\" Escort M.Vale entered at 02:38."
+      - text: "\"Dock-Private-4 | Sealed | External Partner | MO Chemical\"."
+    mentions: [theta-9, volker, markus-vale, mo-chemical, private-club]
+
+  - id: pc-budget
+    title: "Private Club: BUDGET_REALLOCATION"
+    file: BUDGET_REALLOCATION
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_budget_reallocation.txt
+    summary: "The money side: a fund approved 18 minutes before Theta-9's reroute, a cleanup bill that includes \"Biological Remains Processing\", and 2.9 million paid to MO Chemical."
+    points:
+      - text: "\"DF-771-A approved 18 minutes before Convoy Theta-9 route alteration.\""
+      - text: "\"Projected financial gain outweighs operational loss by 14.7%.\""
+      - text: "MO Chemical, \"Regulatory Shielding\", 2,900,000, linked to \"Shipment Batch A-77\"."
+      - text: "Theta-9 cleanup: \"Biological Remains Processing: 190,000\"; \"“Surviving Asset Compensation” excluded from report.\""
+    mentions: [theta-9, mo-chemical, private-club, outpost-delta]
+
+  - id: pc-legal
+    title: "Private Club: LEGAL_COMPLIANCE"
+    file: LEGAL_COMPLIANCE
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_legal_compliance.txt
+    summary: "Liability shuffles, NDAs with \"Voluntary Identity Modification\" clauses, and Private Club's contracts with MO Chemical and with Harry Wells himself."
+    points:
+      - text: "IC-Wells-Harry: \"Harry Wells (Executive Consultant)\" for \"Shipment reclassification facilitation\" and \"Dispute resolution with fringe operatives\"."
+      - text: "With MO Chemical: Private Club provides \"security and transit optimization\"; \"In event of public inquiry, operational framing defaults to independent security action.\""
+      - text: "\"Sanitization does not imply termination.\" \"Sanitization may include controlled sacrifice if strategic integrity is threatened.\""
+      - text: "A family's claim for a missing operative on the Moon: \"Settlement Amount: 0 … No recoverable remains; classified incident.\""
+    mentions: [harry-wells, mo-chemical, private-club, theta-9, outpost-delta, ghost-facility]
+
+  - id: pc-personnel
+    title: "Private Club: PERSONNEL_OVERSIGHT"
+    file: PERSONNEL_OVERSIGHT
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_personnel_oversight.txt
+    summary: "Who got promoted, silenced or rewritten: Theta-9's survivor gets a debrief, two Section 13 operators get new identities, and \"JJ\" comes off the watchlist."
+    points:
+      - text: "Markus Vale's clearance raised for a debrief, \"approved 6 hours after Theta-9 detonation\"."
+      - text: "Theta-9's crew: \"Cause: External Sabotage. Attribution: Fringe Activist Cell. Note: One survivor excluded from classification.\""
+      - text: "\"Civilian Cluster Flag – JJ. Status: Removed from Watchlist. Reason: No Longer Active Threat. Timestamp: 2 weeks prior to disappearance report.\""
+      - text: "Tomas Heimer: \"Continuity does not require biological persistence.\" Daniel Novak: \"Body Recovery: Not Confirmed … Identity assets transferred.\""
+      - text: "An operator who asked about the route changes was \"Reclassified Non-Operational\"."
+    mentions: [markus-vale, theta-9, jean-flanders, section-13, outpost-delta, private-club]
+
+  - id: pc-partners
+    title: "Private Club: EXTERNAL_PARTNERS"
+    file: EXTERNAL_PARTNERS
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_external_partners.txt
+    summary: "MO Chemical is client CL-441: \"Requires Narrative Shielding\", linked to three convoy reclassifications, and its acid business grows after a corridor change."
+    points:
+      - text: "\"Legal Entity: MO Chemical … Special Notes: “Requires Narrative Shielding” … Associated Executive: A. Volker\"."
+      - text: "\"CL-441 linked to 3 convoy reclassification events.\""
+      - text: "\"Projected revenue from acid derivative compounds increases 28% following corridor adjustment.\""
+      - text: "Q4 money for \"Infrastructure Expansion – Blacksite\"."
+    mentions: [mo-chemical, volker, private-club, ghost-facility]
+
+  - id: pc-bullseye
+    title: "Operation Bullseye"
+    file: "Operation : Bullseye. Enceladus orbital scouting mission."
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_operation_bullseye.txt
+    summary: "A hijacked SOYUZ satellite scans Enceladus, finds a large artificial installation and an abandoned ship, and is shot down from the ground."
+    points:
+      - text: "Target: \"MON-SAT 15713, monitoring satellite\", which \"belongs to SOYUZ i think\"."
+      - text: "\"massive amounts of radiation from the target site … It is directed though\"."
+      - text: "\"Looks like there is a large installation, definitely artificial … There looks to be a ship of some sorts nearby … but it looks abandoned.\""
+      - text: "\"the satellite was shot down by the defence system … Ground one\"."
+    mentions: [soyuz, private-club]
+
+  - id: pc-shattered-hope
+    title: "Operation: Shattered Hope"
+    file: "Operation: Shattered Hope"
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_operation_shattered_hope.txt
+    summary: "A raid on an abandoned Core biotech site on Terra was a trap: a holo field, robots pouring gas, 12 operators in comas, and no trace of the site the next day."
+    points:
+      - text: "\"Terra, ex-Mozambique restricted area. Target: Installation B-47, Terra Mater\", \"an old and abandoned biotech site, built by the Core itself\"."
+      - text: "Scouts saw \"no movement at all, not even birds or animals\"."
+      - text: "\"robotic constructs on tracks … emitting sound waves and pouring gases\"."
+      - text: "\"12 operators still in a coma … The salvaging team … was not able to find ANY traces of a firefight OR the location itself.\" \"This was a set up.\""
+    mentions: [core, terra, private-club]
+
+  - id: pc-delta-8
+    title: "Security mission: Delta 8"
+    file: "Security mission : Delta 8"
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_security_mission_delta_8.txt
+    summary: "A convoy on Luna, baited after a client lost \"SEVERAL shipments\": ambushers, half of them remote-controlled droids, are wiped out."
+    points:
+      - text: "\"Luna, Vavilov krater … Our client has lost SEVERAL shipments recently\"; the convoy carries \"something special\" instead of cargo."
+      - text: "Local news blames a \"toxic leak on the highway\"; \"It's always like that when we deal with USO-affiliated companies.\""
+      - text: "\"the 2nd is droids, just like our drivers … they were controlled remotely.\""
+    mentions: [luna, usol, private-club]
+
+  - id: pc-dark-star
+    title: "Operation: Dark Star"
+    file: "Operation : Dark Star"
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_operation_dark_star.txt
+    summary: "Three shuttles ram the SOYUZ patrol cruiser Samarra to steal its records of one place, \"Camelot\". The data is wiped before they can read it."
+    points:
+      - text: "\"Our employer is only interested in one specific location, called “Camelot”.  Whatever that is.\""
+      - text: "The mainframe should list \"all their patrols, hidden bases, refueling posts\"."
+      - text: "\"most of it has been erased but a safety measure.\" \"The mission was considered a failure\"."
+    mentions: [soyuz, private-club]
+
+  - id: pc-cold-coffee
+    title: "Intercept: \"Cold Coffee\""
+    file: "Intercept : \"Cold Coffee\""
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_intercept_cold_coffee.txt
+    summary: "An intercepted call: a woman sends a friend to a VIP party she says is a sacrifice, then reports to a \"Grand Vizir\" that the ritual needs five more."
+    points:
+      - text: "\"They gather for only one thing - a sacrifice.\""
+      - text: "\"The “Coffee” is on its way.\" \"The ritual requires 5 more … We will be waiting.\""
+    mentions: [private-club]
+
+  - id: pc-grand-ball
+    title: "News report: Assassination at the Grand Ball"
+    file: "News report: Assassination at the Grand Ball."
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_news_report_assassination_at_the_grand_ball.txt
+    summary: "A gossip-news item: a guest with a laser pistol shoots a couple at a ball on the VC-127 asteroid base, past PMC security."
+    points:
+      - text: "\"the “Sunset” hotel complex on the new VC-127 asteroid base … supposedly belongs to Stroika Development\"."
+      - text: "\"How did a man manage to get a laser pistol to the Ball\"."
+    mentions: [private-club]
+
+  - id: pc-sonne-1
+    title: "Project Schwarze Sonne 1"
+    file: "Project Schwarze Sonne 1"
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_project_schwarze_sonne_1.txt
+    summary: "Emails: a Lunar professor receives a \"Black sun\" device from a friend and plans to try it on his guests at a \"gamma party\"."
+    points:
+      - text: "\"Mail correspondence between professor Zonge, from the 5th Lunar College and Samuel Packston - unknown.\""
+      - text: "The delivery men who tried it were \"trembling, shaking and shifting while talking\"."
+      - text: "Packston: \"do NOT tell anyone who sourced you with this device. And read the manual\"."
+      - text: "Parts of the manual are locked; the holo-recording will \"auto-send in 10 minutes after device initiation, just like you asked\"."
+    mentions: [zonge, packston, black-sun, luna]
+
+  - id: pc-sonne-2
+    title: "Project Schwarze Sonne 2"
+    file: "Project Schwarze Sonne 2"
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_project_schwarze_sonne_2.txt
+    summary: "The recording from June 5, 2236: the device switches on, then ten minutes of screaming."
+    points:
+      - text: "\"Audio recording, June 05, 2236, gamma party\"."
+      - text: "\"Neural modifier deactivating. Effect achieved. Targeted individuals - 15, affected individuals - 15. Mission accomplished.\""
+      - text: "\"*device is getting picked up*\"."
+    mentions: [zonge, black-sun, gamma-party]
+
+  - id: pc-sonne-3
+    title: "Project Schwarze Sonne 3"
+    file: "Project Schwarze Sonne 3"
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_project_schwarze_sonne_3.txt
+    summary: "A Lieutenant M. reports on the 15 guests: the young fell asleep, the middle-aged convulsed, the old went mad. All of them were smiling."
+    points:
+      - text: "\"About 5 of the guests, most likely the youngest, were incapacitated and generally fell asleep\"; \"In case of even partial memory restoration - test subjects termination.\""
+      - text: "\"We found him smashing his head at the wall, completely naked with a blank stare.\""
+      - text: "\"Their brain died from ecstasy. I wish to have such an end myself.\""
+    mentions: [zonge, black-sun, gamma-party]
+
+  - id: pc-sonne-4
+    title: "Project Schwarze Sonne 4"
+    file: "Project Schwarze Sonne 4"
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_project_schwarze_sonne_4.txt
+    summary: "To Doctor Feud: the device ran in \"cleanse\" mode because someone tampered with it in transit. They want control, not corpses, and a target location."
+    points:
+      - text: "\"The device has been operating in a “cleanse” mode, which basically fried all test subject brains.\""
+      - text: "\"We would still need to properly position the device at the target location, unnoticed and make sure everyone is affected … we do not want them dead. We need control.\""
+      - text: "Feud's reward is \"the “fresh meat” you so much carve\"."
+    mentions: [feud, black-sun]
+
+  - id: pc-sonne-5
+    title: "Project Schwarze Sonne 5"
+    file: "Project Schwarze Sonne 5"
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_project_schwarze_sonne_5.txt
+    summary: "Doctor Feud's own log: the device erased his friends, \"stuck in that verdammt limbo\", and he half-remembers a bunker in red sand."
+    points:
+      - text: "\"It erases one’s self. People become empty, dead inside.\""
+      - text: "\"Red sand, red rocks. Bunker, deep. People in uniforms. Comrades … why can’t I recall their faces ?\""
+      - text: "\"I have to repair it. I have to make it work. I have to bring everyone back.\""
+    mentions: [feud, black-sun]
+
+  - id: pc-sonne-supplemental
+    title: "Project Schwarze Sonne, supplemental"
+    file: "Project Schwarze Sonne, supplemental."
+    path: private-club.pmc.corie › Archive
+    kind: text
+    chapter: ch13
+    transcript: act2_pc_project_schwarze_sonne_supplemental.txt
+    summary: "The original pitch, given on Ganymede: a microwave emitter that turns people into \"submissive half-slaves\", with a power cell from a Martian research facility."
+    points:
+      - text: "\"Location : Ganymede … a microwave emitter that can affect a human's brain, turning him into a submissive half-slave.\""
+      - text: "Range \"10 to 20 meters (depending on a power source)\"; earlier tests \"fried the test subjects brains\"."
+      - text: "The new power cell is \"provided by -redacted- from their Martian research facility\"."
+      - text: "\"For Terra, for the greater good !\""
+    mentions: [black-sun, mars, terra]
+
+  - id: uio-sync-771
+    title: "UIO_SYNC_771"
+    file: UIO_SYNC_771
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: video
+    chapter: ch13
+    src: assets/act2/uio_sync_771_still.png
+    thumb: assets/thumbs/act2_uio_sync_771.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/gnjk56h34kj3hckjrnkyjl4vh3l3.mp4
+    summary: "Fragment 13, Historical Time 2066: a live UASA feed from the Icarius mission, three days out, as the signal breaks up."
+    points:
+      - text: "Format video, Historical Time 2066. Restored by clearance level 2 on Private Club's nodes, with blk_0a91c_f."
+      - text: "Overlay: \"LIVE · ICARIUS MISSION · T+03:01:27:10\", the UASA logo, \"SPEED 5798 KM/H\", \"ALTITUDE 360000 KM\", \"ICARIUS CREW\"."
+      - text: "A camera on the shuttle's back looks toward the tail; three insets show the Moon's surface and a bright flare."
+      - text: "\"UASA · ICARIUS LIVE · CONNECTED\" flashes up, then the picture tears into colour interference."
+      - text: "360,000 km is about the distance to the Moon: the crew is probably near arrival when the feed fails."
+        inferred: true
+    mentions: [luna, mr7-reader]

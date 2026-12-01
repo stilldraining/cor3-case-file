@@ -1,0 +1,28 @@
+type: object
+items:
+
+  - id: mr7-reader
+    name: "MR-7 Media Reader 78x"
+    aliases: [MR-7 Media Reader 78x, MR-7, Media Reader 78x]
+    summary: "The CORETECH disk reader you repair on the shuttle to Mars. It reads the drive you brought, one evidence fragment at a time."
+    chapter: ch8
+    facts:
+      - { text: "Manufacturer CORETECH INC., reader instance v2.8.19. Its first read of the drive ends in \"READER MALFUNCTION\".", src: mr7-first-read }
+      - { text: "Sold on coretech.corie, with four firmware versions listed.", src: coretech-site }
+      - { text: "Repaired, it opens EVID-CIS-MAIN-C2R1856.2: 20 fragments, 6 unlocked so far.", src: evid-file }
+      - { text: "Fragments 7 and 8 come back after the Salvation node; fragment 9 after reading the Infinite Memory archive. 9 of 20.", src: salvation-node }
+      - { text: "Clearance level 2 on Private Club's nodes restores uio_sync_771 and blk_0a91c_f: 14 of 20.", src: pc-nodes }
+      - { text: "Fragments 17 to 19 (dump_k3_91f, frame_88291, out_ch7_bk) restored after the Vladimir and Jack chats: 19 of 20. The last, aud_legacy_12, is still corrupted.", src: frame-88291 }
+      - { text: "The last, aud_legacy_12, comes back from VCH_archive, delivered with the red diary from the tech deck: 20 of 20.", src: robot-cleaner-diary-3 }
+    related: [ussdp-78x, core]
+
+  - id: ussdp-78x
+    name: "USSDP-78X drive"
+    aliases: [USSDP-78X, uSSD]
+    summary: "The worn uSSD you took off the shelf before leaving. The reader calls it \"SECRET DATA #1\"; it holds one evidence file."
+    chapter: ch8
+    facts:
+      - { text: "You \"examine\" the uSSD on the shelf before departing; you wake planning to repair \"the drive or the disk reader\".", src: boarding-room }
+      - { text: "Serial SN-A2089-99D-3K201, 256 GB, 67% media wear, partition table damaged.", src: mr7-first-read }
+      - { text: "Holds EVID-CIS-MAIN-C2R1856.2.", src: evid-file }
+    related: [mr7-reader]

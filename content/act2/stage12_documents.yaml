@@ -1,0 +1,170 @@
+# Documents from chapter 19, Act 2 stage 9 (last part) and stage 10 (first part), played 2026-11-27 11:49 – 2026-11-28 18:45.
+type: document
+items:
+
+  - id: robot-cleaner-cabin
+    title: "Robot Cleaner: your own cabin"
+    file: Robot Cleaner
+    path: Terminal › cb_direct_control
+    kind: text
+    chapter: ch19
+    summary: "Three more runs on 27 Nov, knocking a few cabin doors each time while carrying a diary. Most stay silent, too many get the bot pulled with error 719, and on the twenty-fourth knock the door is yours: the diary is delivered."
+    points:
+      - text: "Behind the tech deck's eight doors, three rooms hold a container each: a diary, shown in a different colour for each of the three. Only one can be carried at a time: trying a second logs \"Already carrying diary 2\"."
+      - text: "A carried diary is not kept when the robot window closes. The next run finds it back in its room."
+      - text: "Each wrong knock logs only \"knock door\". Four in one run once passed; another time the fourth brought the \"[MANUAL CONTROL OVERRIDE]\" 719 screen less than a minute later. Five in a run did the same after about half a minute."
+      - text: "After a 719 kick, cb_direct_control answers \"[UNAVAILABLE UNTIL NEXT CLEANUP PROCEDURE.] [NEXT CLEANUP SCHEDULED AFTER 01H:59M:05S]\"."
+      - text: "On your own door, K with a diary delivers it: the robot window closes at once, \"document delivered\" shows, and a folder \"Silver Odyssey files\" appears on the desktop with a cargo hold report inside. No \"Cabin Alert\" toast appeared."
+      - text: "Keep to three knocks per run, and only while carrying a diary, so a right door delivers it straight away. Which door is yours and which rooms hold the diaries differ per player; each run, fetch a diary first, then knock doors you haven't tried."
+        hint: true
+    mentions: [cleaner-bot, silver-odyssey]
+
+  - id: cargo-hold-report
+    title: "cargo_hold_repair_report_2"
+    file: cargo_hold_repair_report_2
+    path: Desktop › Silver Odyssey files
+    kind: text
+    chapter: ch19
+    summary: "The crew's repair report on Fetcher_242, the ship's cargo-hold logistics robot. After clearing a heap of fallen containers they found it damaged, and Charlie couldn't fix it."
+    points:
+      - text: "Unit: a Fetcher 2 AMR logistics robot, Fetcher_242, used in the cargo hold."
+      - text: "Damage: minor wear on the manipulators; the drive pods' geometry is bent, which drains the battery faster and risks overload; and a dent of about 3 cm near the battery pack, probably damaging the battery. The body can't be opened on board."
+      - text: "The robot fails with error P0A80. The ship's technician, Charlie, couldn't repair it. Best case, the battery cells or the battery are replaced; worst case, a new robot."
+      - text: "The folder icon shows a lock, but it opened without a password."
+      - text: "Two hints follow: the report \"has revealed information about the Fetcher_242 robot. You can now try to connect to it\", and a second gives the connect command with its password."
+        hint: true
+    mentions: [fetcher-242, charlie, silver-odyssey]
+
+  - id: fetcher-session
+    title: "Fetcher_242: debug mode"
+    file: Fetcher_242
+    path: Terminal › connect Fetcher_242
+    kind: text
+    chapter: ch19
+    summary: "Connected from your terminal, the cargo robot lists its commands and admits a hidden debug mode. Unlocking it takes the same kind of four-field hack as the cleaner bot did, and opens manual control."
+    points:
+      - text: "\"[OK] access granted, to see commands type \"f2_help\"\"."
+      - text: "f2_help: \"f2_sys_summary - unit summary · f2_fetch_request - use to retrieve cargo · f2_store_request - use to store cargo · f2_cargo_list - list of registered cargo · f2_robotics_status - components info\"."
+      - text: "f2_sys_summary: \"Model - Fetcher 2 AMR [5B92] · Manufacturer - Rostov Dynamic · Software - I35-2443 · Test mode - disabled, use command \\Test_mode 1 to enable debug feature\"."
+      - text: "Test_mode 1: \"Attempt to activate debug features\", then a \"Terminal Hack\" window, \"Correct operation parameter setup required\": Version, Method, Channel and Cipher, three values each, 6 tries in 200 seconds. Then a hint: \"Debug mode is enabled. Use 'f2_manual_test' to launch manual control of the logistics robot.\""
+      - text: "Every terminal command costs one attempt here, including f2_help. The counter refills over time: 14 left at night, 20 again the next morning."
+      - text: "Solve the hack as with the cleaner bot. Submit the defaults first: \"Mismatched 4\" means every default is wrong, leaving two candidates per field. Then change one field per try and watch whether the count falls. The answer is new for each player."
+        hint: true
+      - text: "Per the 3ncy archive, f2_fetch_request and f2_store_request just return \"[ERROR] ERROR P0A80\", and f2_cargo_list counts 58 containers in five groups. Not run here, to save attempts."
+        hint: true
+    mentions: [fetcher-242, silver-odyssey]
+
+  - id: fetcher-cargo-hold
+    title: "Fetcher_242: the cargo hold"
+    file: f2_manual_test
+    path: Terminal › f2_manual_test
+    kind: text
+    chapter: ch19
+    summary: "Manual control of the cargo robot: a hold packed with 58 containers, most of them walled in by the others, on a battery that starts at 21%. The first session frees 11 and identifies 38."
+    points:
+      - text: "The window looks like the cleaner's: \"Time for operation\" (40 minutes), battery, \"Carried container: none\", an Event Log, and D to disconnect."
+      - text: "Next to a container: \"I Identify container · G Load container\". Identifying logs \"[container N] Group: …\". The groups seen are AGE group, Delivery, \"Emer resoureces\" (the game's spelling), Passenger stuff and Bobby's bits."
+      - text: "Carrying one: \"Cargo Hold · G Unload container\", which offers the free cells next to the robot (\"Place container\"). With several containers or cells to choose from, a chooser takes the next arrow key."
+      - text: "Battery cost: loading 1%, each step while carrying 1%. Driving empty and identifying are free. 21% went to 4% for 11 moves."
+      - text: "The 40-minute timer reached 00:00:00 and nothing happened; the robot still moved."
+      - text: "D opens \"Disconnect · Are you sure you want to disconnect?\" with Cancel and \"Log out\". \"Log out\" ends only the robot session."
+      - text: "Two of the three Bobby's bits containers were found in the first session."
+      - text: "Goal per the mistarg wiki: rearrange the hold so every container touches an aisle, then send the cleaner bot down to the cargo deck to search them for \"Hacker Data\" and deliver it to your cabin. Lockouts: an empty battery or a manual disconnect, 4 hours; ending on the home tile, 10 hours."
+        hint: true
+      - text: "Load a container and place it on another free cell next to the same tile: that costs 1% with no carried steps. Free a whole aisle at a time, and identify containers as soon as they are reachable, since that costs nothing."
+        hint: true
+      - text: "Each later session starts again at 21%, with the hold as the last one left it. Placing a container costs nothing."
+      - text: "After three sessions, 55 of the 58 containers were identified, with three in the back corner still walled in."
+      - text: "A fourth session moved two more containers aside and named those last three: one AGE group and two Delivery. All 58 are now identified, and naming them brought nothing new."
+    mentions: [fetcher-242, cleaner-bot, silver-odyssey]
+
+  - id: robot-cleaner-diary-3
+    title: "Robot Cleaner: the third diary"
+    file: Robot Cleaner
+    path: Terminal › cb_direct_control
+    kind: text
+    chapter: ch19
+    summary: "28 Nov, one run with no knocks wasted: up to the tech deck, the red diary out of its room, down to your cabin. Its delivery adds VCH_archive to the Silver Odyssey files."
+    points:
+      - text: "The elevator panel now lists a third floor: \"1 Passenger Deck · 2 Tech Deck · 3 Cargo Deck\", none locked."
+      - text: "Parked on the red container: \"Diary found · T Pick up diary\". Knocking on your own door delivered it, and the window closed."
+      - text: "Notifications: \"Silver Odyssey files folder · Add file VCH_archive\" and a brief \"Hint Available\" toast. The Hints tab still read \"No Hints\"."
+      - text: "Opening VCH_archive flashes \"DATA MATCHED TO EVID CIS MAIN C2R1856.2\", then \"The data has been restored · aud_legacy_12\"."
+      - text: "Per the mistarg wiki the red diary is the one that restores the 20th fragment; the diaries can be delivered in any order."
+        hint: true
+    mentions: [cleaner-bot, mr7-reader, silver-odyssey]
+
+  - id: aud-legacy-12
+    title: "AUD_LEGACY_12"
+    file: AUD_LEGACY_12
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: image
+    chapter: ch19
+    src: assets/act2/aud_legacy_12.png
+    thumb: assets/thumbs/act2_aud_legacy_12.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/jrehfkjdshdksbhgjkfhkjwhkrgjn5434kjhverkbtjh.png
+    summary: "Fragment 20, the last, restored from VCH_archive: despite its name, a still from a thermal targeting camera over Mars, pixelated past reading, captioned \"CORE SURVEILLANCE\"."
+    points:
+      - text: "Overlay labels \"TADS\", \"FLIR\" and \"WHITE HOT\", a compass tape (33 · N · 3 · E · 12), an altitude-style scale from 250 to 340, and the number 1620."
+      - text: "Caption under the frame: \"CORE SURVEILLANCE\". Corner readout: \"-59° c · LOC: MARS\"."
+      - text: "Inside the frame the image is broken into large grey blocks, with one bright hot spot to the left of the crosshair."
+      - text: "Info panel: Historical Time 2113; Time of creation \"<date corrupted>\"; Size \"<->\"; Format image."
+      - text: "The reader now shows \"FRAGMENTS UNLOCKED: 20 · DISCOVERED: 20\"."
+    mentions: [core, mr7-reader]
+
+  - id: cargo-deck-search
+    title: "Robot Cleaner: the Cargo Deck"
+    file: Robot Cleaner
+    path: Terminal › cb_direct_control
+    kind: text
+    chapter: ch19
+    summary: "28 Nov, two hours after the last diary: the cleaner rides down to the cargo hold the Fetcher cleared and looks inside containers one by one. A passenger's container holds a data storage, and taking it home pays 800 credits and adds a locked program, 5CRYPt0L (3)."
+    points:
+      - text: "Elevator option 3 puts the robot at the edge of the hold, on the same grid as the cargo robot's map, next to a robot station and two locked strips."
+      - text: "Next to a container the panel reads \"Container · C Check contents\". With a container on each side, \"Choose container · ← Left container · → Right container\" takes an arrow key."
+      - text: "Checks and driving cost no battery, and each check answers in about a second. Most log \"Nothing interesting\", including all three Bobby's bits containers."
+      - text: "The thirteenth container checked, one of the Passenger stuff group, logged \"Data storage found. Collect successful.\" The log never used the words \"Hacker Data\"."
+      - text: "On your own door, K delivered it like a diary: the window closed, then \"+800 Credits\" and \"Silver Odyssey files folder · Add file 5CRYPt0L (3)\"."
+      - text: "A hint unlocked at the same time: \"Use the logistics robot to identify 'Passenger_stuff' containers — one of them contains Bobby's bits (the hacker's belongings). Search inside and collect the data storage.\""
+        hint: true
+      - text: "Check the Passenger stuff containers first. Since checking is free, a sweep of every reachable container also works within one 40-minute run."
+        hint: true
+      - text: "Opening 5CRYPt0L (3) from the folder flashes a red banner, \"ACCESS DENIED · UNSUPPORTED SOFTWARE BY CURRENT VERSION OF CORIE.\" Nothing else follows."
+      - text: "Per the mistarg wiki, 5CRYPt0L (3) is needed in Act 3, which starts when you buy a ticket or leave the ship."
+        hint: true
+    mentions: [cleaner-bot, fetcher-242, silver-odyssey]
+
+  - id: robot-cleaner-diary-1
+    title: "Robot Cleaner: the last diary"
+    file: Robot Cleaner
+    path: Terminal › cb_direct_control
+    kind: text
+    chapter: ch19
+    summary: "28 Nov, afternoon: the yellow diary, the last of the three, fetched from its tech-deck room and delivered with a single knock. The folder gains record_1043."
+    points:
+      - text: "The tech door's \"O · Open tech door\" prompt shows only while the robot stands on the door tile itself, not beside it."
+      - text: "Parked on the yellow container: \"Diary found · T Pick up diary\". T took it, and the container vanished from the map."
+      - text: "One knock on your own door delivered it: the robot window closed, and \"Silver Odyssey files folder · Add file record_1043\" appeared."
+      - text: "No credits and no new hint came with it."
+      - text: "The new file, record_1043, is an audio recording of the crew talking about the hacker's belongings."
+    mentions: [cleaner-bot, silver-odyssey, record-1043]
+
+  - id: record-1043
+    title: "record_1043"
+    file: record_1043
+    path: Desktop › Silver Odyssey files
+    kind: audio
+    chapter: ch19
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/gjklfdvjcskjdhvfgkjhjkevh3jk43/43hgkjfngkjekjcngjkb4kj3hcwkjhmklhjmlk3h2k.mp3
+    summary: "A minute-long recording from the crew, delivered with the last diary. A crew member reminds the captain how security, while the ship was docked, asked for the hacker's things, and how the crew claimed to have got rid of them. Summarised by ear by the player; Claude can't listen to audio."
+    points:
+      - text: "About 63 seconds of audio. The player window shows only a spectrum animation, with no captions."
+      - text: "A crew member reminds the captain (\"cap\") about the hacker and his belongings. While the ship was docked, security asked for all of it to be handed over."
+      - text: "The pilot was annoyed that there might be contraband down in the hold, and threatened to report the crew member \"if that happens again\"."
+      - text: "The crew member stressed that they had only wondered \"if\" there was something down there, not that there was."
+      - text: "So they told security they had got rid of all of it, and security believed them."
+      - text: "The captain told the crew member to space anything to do with the hacker or contraband, and said he would check personally."
+      - text: "The hacker's things were kept on board after all, which would explain the data storage turning up in a container in the hold."
+        inferred: true
+      - text: "Playing it to the end brought no notification, hint or credits."
+    mentions: [silver-odyssey, cargo-deck-search]

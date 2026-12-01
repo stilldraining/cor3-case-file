@@ -1,0 +1,367 @@
+# Connections: how things tie together. Each one is a first-class claim.
+#   kind: stated   both ends are in the documents and the link is explicit
+#         inferred a link this case file draws; the documents don't say it
+#         open     a link the documents raise but can't settle
+#   hint: true     hidden unless the reader turns Hints on (may help solve a puzzle)
+#   links: the entries it ties together, in reading order
+#   src: the documents it rests on. When it's revealed is worked out from these (the latest one).
+#   thread: which lead it belongs to, or "across" for links between leads
+connections:
+
+  - id: c-nordman-ops
+    title: "The man who buried the Skylift case is in the new registry"
+    kind: stated
+    thread: lead-skylift
+    links: [nordman, usol-ci-2193, ops-archive]
+    text: "Major Augustus Nordman closed the Skylift investigation in 2193. His name is also on the personnel registry that appeared alongside Aurana's manifest. The registry gives no reason for listing him."
+    src: [usol-ci-2193, ops-archive]
+
+  - id: c-tripe-skylift
+    title: "Operation \"Tripe\" and the Skylift incident may be one event"
+    kind: inferred
+    thread: lead-skylift
+    links: [operation-tripe, skylift-incident, sky-arch, skylift]
+    text: "Both date to 2191. Tripe has CORE abandoning a planet and a unit shutting down an energy corridor at the \"Sky Arch\"; at the Skylift an EMP-like wave cripples the station that powered USOL. Nothing names them as the same event."
+    src: [operation-tripe, rec-a3, s17k]
+
+  - id: c-arch-arc
+    title: "Sky Arch, ARC and the Skylift"
+    kind: inferred
+    thread: lead-skylift
+    links: [sky-arch, sky-arc, skylift]
+    text: "A CMU unit heads for \"the great Sky Arch\", and sky_arc.txt holds corrupted logs from an \"ARC\" system that complains about manifests from \"the old route\". The names suggest one structure. No document confirms it."
+    src: [operation-tripe, sky-arc]
+
+  - id: c-lost-hours
+    title: "Lost hours"
+    kind: inferred
+    thread: across
+    links: [vanished-squad, beck, john, skylift-incident]
+    text: "Sgt. Beck lost three hours while \"the sun did not move\". The Engineer at the Skylift stood still for three hours by his own sensors while his clothes moved away. Both remember almost nothing."
+    src: [the-interrogation, report-z5815]
+
+  - id: c-cmu
+    title: "Who controls the CMU?"
+    kind: open
+    thread: across
+    links: [cmu, core, johnston, the-algorithm]
+    text: "In 2183 CORE Biotech says the CMU are \"not OUR personnel. We do not control them either.\" In 2191 a CMU unit with a Ring 1 Conjurer works toward CORE's goals and closes with \"let the Algorithm guide us\"."
+    src: [biofarm-revision, operation-tripe]
+
+  - id: c-algorithm-contact
+    title: "The Algorithm is in your contacts"
+    kind: inferred
+    thread: across
+    links: [the-algorithm, operation-tripe]
+    text: "The machine CORE's Overseers trust in Operation \"Tripe\" shares its name with one of your Messenger contacts. Whether they're the same is unconfirmed."
+    src: [operation-tripe]
+
+  - id: c-cain-evacuation
+    title: "Cain's evacuation and the downed craft"
+    kind: inferred
+    thread: lead-artemis
+    links: [cain, artemis-evacuation, radio-log, black-box, geremy]
+    text: "Cain planned to fly data, people and samples out by VTOL while shuttles were being shot down. The radio log has a Simon sending his best pilot into a sandstorm with crates. The black box has a crew under fire dropping crates from a five-ton cargo before they crash."
+    src: [reports-2, radio-log, black-box]
+
+  - id: c-three-simons
+    title: "Three Simons"
+    kind: open
+    thread: across
+    links: [simon, cain, webb]
+    text: "Simon Cain ran a CORE complex in the 2170s, Simon Webb tested the couplings for VIIBOT, and a Simon speaks in the radio log. The log doesn't say which."
+    src: [radio-log, reports-1, assessment-ct1702]
+
+  - id: c-mo2-lost-complex
+    title: "Is MO 2 the complex that revived Artemis?"
+    kind: inferred
+    hint: true
+    thread: lead-artemis
+    links: [complex-mo2, cain, project-artemis-term]
+    text: "MO 2 sealed its data in a vault in 2178. Cain believed his complex's research would restore Artemis. Artemis was later revived from \"the information from the [redacted] complex, which was considered lost\". All three may be the same place."
+    src: [complex-status, reports-2, project-artemis]
+
+  - id: c-daisy-artemis
+    title: "Daisy looks like Artemis hardware"
+    kind: inferred
+    thread: lead-artemis
+    links: [daisy, project-artemis-term, core]
+    text: "CORE Arms built Artemis's railguns. The DSI-15 \"Daisy\" is a CORE Arms prototype, 2 m long at 1500 m/s, from 2195, which is consistent with a railgun round."
+    src: [blueprint-m-vi571, project-artemis]
+
+  - id: c-farm-compound
+    title: "The biofarm deal fits the tainted-compound lead"
+    kind: inferred
+    thread: lead-compound
+    links: [generational-farm, astrocrop, lead-compound, cdea]
+    text: "Astrocrop agreed to grow CORE's specimen plant \"without asking questions\" and expected to test the food on someone. Your diary describes a compound added to food and tested on people. No document names the plant as the compound."
+    src: [biofarm-revision, diary]
+
+  - id: c-magnetic-center
+    title: "The Magnetic center outranks everything"
+    kind: stated
+    thread: across
+    links: [magnetic-center, magnetism, generational-farm]
+    text: "Core Tech asked the Magnetic center for energy-field specialists in 2172. In 2183 CORE Biotech said the Magnetic center was a higher priority than the farm. It's the only facility two separate teams defer to."
+    src: [magnetism, biofarm-revision]
+
+  - id: c-soyuz-watching
+    title: "SOYUZ is watching CORE's sites"
+    kind: inferred
+    thread: across
+    links: [soyuz, the-ring, the-couplings]
+    text: "A Soyuz geologist scanned the ring from orbit and planned \"deniable\" unmanned access past CORE forces. Years later the couplings reach VIIBOT by way of a SOYUZ testing site, and staff are told to avoid an incident with SOYUZ troops."
+    src: [geological-scan, assessment-ct1702]
+
+  - id: c-usol-core
+    title: "USOL and CORE"
+    kind: inferred
+    thread: across
+    links: [usol, core, skylift-incident]
+    text: "Marchers call USOL CORE's \"pets\". USOL fought near Cain's CORE complex in 2176, guarded the Skylift in 2191, and its CI branch buried the case in 2193. Whose side USOL is on isn't clear."
+    src: [s17k, reports-2, usol-ci-2193]
+
+  - id: c-ship
+    title: "The diary wants a ship; the manifest is full of them"
+    kind: inferred
+    hint: true
+    thread: lead-couplings
+    links: [the-couplings, lead-couplings, cargo-manifest]
+    text: "The couplings reached a secret complex by accident, so the diary suggests finding the ship that carried them. Aurana's manifest lists 37 ships with their routes erased."
+    src: [diary, cargo-manifest]
+
+  - id: c-1702
+    title: "1702, twice"
+    kind: inferred
+    hint: true
+    thread: across
+    links: [experiment-1702, assessment-ct1702]
+    text: "CORE BioTech's autopsy is Experiment 1702. VIIBOT's couplings assessment is CT1702. It may be a coincidence."
+    src: [experiment-1702, assessment-ct1702]
+
+  - id: c-first-colonists
+    title: "The first colonists, twice"
+    kind: inferred
+    hint: true
+    thread: across
+    links: [skylift-incident, experiment-1702]
+    text: "The Skylift march fell on \"day of the first colonists\". The 2240 specimen was identified as \"one of the first colonists\", changed by \"local emanations\"."
+    src: [rec-a3, experiment-1702]
+
+  - id: c-radiation
+    title: "Radiation without a source"
+    kind: inferred
+    hint: true
+    thread: across
+    links: [magnetism, vanished-squad, experiment-1702, the-ring]
+    text: "Core Tech samples show gamma rays with \"no indication of any radiation\". The vanished squad's bodies carry residual radiation. The 2240 specimen's nerves spike with it. A Soyuz scan found a 3 km ring that may be a distortion field."
+    src: [magnetism, the-interrogation, experiment-1702, geological-scan]
+
+  - id: c-one-planet
+    title: "One planet?"
+    kind: inferred
+    hint: true
+    thread: across
+    links: [skylift, the-ring, complex-mo2, generational-farm]
+    text: "CORE abandons \"the whole planet\"; the farm could feed \"half of the planet\"; the radio log fights a sandstorm and \"terraformers\"; the ring sits under a planet's surface. Your diary suspects \"it's all in one place\". No document names the planet."
+    src: [operation-tripe, biofarm-revision, radio-log, geological-scan, diary]
+
+  - id: c-solaris-repnode
+    title: "The couplings ship left from REPNODE-M7"
+    kind: stated
+    thread: lead-couplings
+    links: [cargo-manifest, solaris-record, repnode-m7, the-couplings]
+    text: "One of the manifest's garbled \"Solaris\" entries is the SPI-S Solaris. Its last known point of origin is REPNODE-M7, a REPENT facility in Martian orbit, in Aug 2198. You told Aurana this is the ship that delivered the couplings."
+    src: [cargo-manifest, solaris-record, aurana-report]
+
+  - id: c-sbs4-rite
+    title: "Astrocrop's growth stimulant was given to Brothers on Mars"
+    kind: stated
+    thread: lead-compound
+    links: [sbs4, demeter-document, malkob, generational-farm]
+    text: "Astrocrop's 2182 letter presents SBS4 as a safe plant stimulant, with animal tests next and human trials \"not planned yet\". Seamus Malkob says \"they\" gave SBS4 to Brothers at a rite on Mars, and afterwards \"others started to die, horribly\". The canister says \"Product of MARTIAN GENERAL FARM\"."
+    src: [demeter-document, demeter-photo, malkob-chat]
+
+  - id: c-malkob-cult
+    title: "Malkob's congregation and the Cult"
+    kind: inferred
+    thread: lead-compound
+    links: [malkob, the-cult, matheus]
+    text: "Malkob was a Brother in a congregation that \"worshipped our home planet\", Mars. The Skylift marchers followed a Brother Matheus and \"the Spirit\", and Malkob signs off \"May the Spirit guide your path\". They may be the same faith. No document says so."
+    src: [malkob-chat, s17k]
+
+  - id: c-gobbler-artemis
+    title: "The only railgun trace is Gobbler"
+    kind: stated
+    thread: lead-artemis
+    links: [albertson, gobbler, project-artemis-term]
+    text: "CORE Arms' sales database has no railgun prototypes \"at the warehouse or anywhere in storage\", only \"Gobbler\". You call it a mining outpost with a complex inside a mountain; the Hirer found that complex but couldn't get in."
+    src: [albertson-chat, gobbler-image, aurana-report]
+
+  - id: c-kirch
+    title: "The Skylift verdict was dictated"
+    kind: stated
+    thread: lead-skylift
+    links: [nordman, kirch, usol-ci-2193, skylift-incident]
+    text: "Nordman's 2193 report blamed a power surge and volatile gases. He now says Colonel Kirch of the CDC \"advised\" him to end the investigation; Kirch \"retired\" and Nordman was promoted."
+    src: [usol-ci-2193, nordman-chat]
+
+  - id: c-all-mars
+    title: "All four leads end on Mars"
+    kind: stated
+    thread: across
+    links: [lead-couplings, lead-compound, lead-artemis, lead-skylift, mars]
+    text: "The couplings ship left REPNODE-M7 in Martian orbit. SBS4 is a Martian farm product given at a Martian rite. Nordman calls the Skylift \"the Martian one\". Aurana confirms the place: \"it's Mars\"."
+    src: [solaris-record, demeter-photo, malkob-chat, nordman-chat, aurana-report]
+
+  - id: c-mfield-arms
+    title: "Core Tech's magnetic weapons, made with CORE Arms"
+    kind: inferred
+    thread: lead-artemis
+    links: [core, coretech-site, project-artemis-term, magnetism]
+    text: "CoreTech's own site says its mField ® magnetic technology is used in mining \"as well as weapon systems development in the collaboration with CORE Arms\". Project Artemis built railguns, which are magnetic weapons. The site doesn't mention Artemis."
+    src: [coretech-site, project-artemis]
+
+  - id: c-semakin-vladimir
+    title: "\"VLADIMIR - WE HAVE A CRIMINAL\""
+    kind: open
+    thread: across
+    links: [semakin, police-report, launch-site]
+    text: "In the police report, a stranger running from the launch site shouts \"VLADIMIR\" at the witness. Then a Vladimir Semakin sends you that very report. The witness's name is redacted."
+    src: [police-report, semakin-chat]
+
+  - id: c-flanders-usol
+    title: "The missing girl's mother runs part of USOL's founder"
+    kind: inferred
+    thread: across
+    links: [flanders, exar-solis, usol, jean-flanders]
+    text: "Suzanna Flanders is a General Manager at Exar-Solis, the company that led the merger into USOL and still holds Luna's Helium-3. Her daughter vanished at a PMC launch site on Luna. No document links the company to the case."
+    src: [advisor-profiles, infinite-memory, police-report]
+
+  - id: c-tantrum-cdea
+    title: "The same drug, three years apart"
+    kind: stated
+    thread: lead-compound
+    links: [the-tantrum, cdea, launch-site, palimpsest]
+    text: "Barrels of The Tantrum were seized from the CDEA's Flavius lab in 2247 and \"isolated in a secure vault\". In 2250 the same kind of barrels turn up in a hidden hill on Luna, with Jean Flanders's DNA. Your diary already suspected the CDEA, or people posing as them, of spreading a tainted compound."
+    src: [additional-info, investigation-result, diary]
+
+  - id: c-ring7-council
+    title: "Ring 7 runs the Council table"
+    kind: stated
+    thread: across
+    links: [rings, cadl, council, infinite-memory]
+    text: "In 2205 \"Ring 7, Mister J. S. Comtor, CADL\" presides over the Perpetual Council and closes the Horizon affair with \"all CORE assets are with us\". Ring 7 is the senior CORE rank already seen receiving Ring 5's reports."
+    src: [infinite-memory, reports-1]
+
+  - id: c-pmc-distribution
+    title: "PMCs around The Tantrum"
+    kind: inferred
+    thread: lead-compound
+    links: [the-tantrum, palimpsest, private-club, fung, velluto]
+    text: "Jean Flanders vanished at a PMC-guarded launch site; the suspect was a PMC corporal; PALIMPSEST's deliveries to Velluto travel with a PMC security detail; and PALIMPSEST blames whoever \"is distributing\" their serum. Your own note turns toward the PMCs. No document names the distributor."
+    src: [police-report, investigation-result, vokrt-dialogues, unknown-chat, note-palimpest-2]
+
+  - id: c-boyfriend-fung
+    title: "Jean's \"boyfriend\" and Jack Fung"
+    kind: open
+    thread: lead-compound
+    links: [jean-flanders, fung, private-club, unknown-breach]
+    text: "Jean went out with a boyfriend whose name is redacted. The suspect, James \"Jack\" Fung, is a Private Club PMC corporal whom Private Club disowns. PALIMPSEST now say her boyfriend worked for Private Club and betrayed them. Whether the boyfriend is Fung isn't stated."
+    src: [police-report, investigation-result, unknown-breach]
+
+  - id: c-acid-trail
+    title: "The acid barrels and MO Chemical"
+    kind: inferred
+    thread: lead-compound
+    links: [jean-flanders, harry-wells, mo-chemical, private-club]
+    text: "Jean Flanders's DNA was on barrels of acid. Daniel says MO Chemical's Harry Wells leaves waste acid barrels lying around. Private Club's files show its logistics people modifying acid barrel manifests and rerouting acid shipments to private docks linked to MO Chemical, and a financial analyst who flagged \"irregular acid shipment invoices\" was reassigned. No document puts Jean's barrels in that chain."
+    src: [investigation-result, daniel-chat, pc-employeesinfo, pc-partners]
+
+  - id: c-theta9-9912
+    title: "Theta-9 and the 9912 blast"
+    kind: inferred
+    thread: lead-compound
+    links: [theta-9, convoy-blast, markus-vale, palimpsest]
+    text: "The police found a transport blown apart at 03:18 on an unregistered route. PALIMPSEST say one operative lived. Private Club's files describe Convoy Theta-9, rerouted into a fringe corridor between 02:24 and 02:37, blown up, with one survivor, Markus Vale, rewarded \"for completing the task\". The files never use the number 9912."
+    src: [incident-9912, unknown-breach, pc-route-auth, pc-employeesinfo]
+
+  - id: c-jj-watchlist
+    title: "\"JJ\" on Private Club's watchlist"
+    kind: inferred
+    thread: lead-compound
+    links: [jean-flanders, gravers, private-club]
+    text: "Jean called herself JayJay among the Gravers. Private Club watched the Gravers, flagged a subject \"JJ\", and took \"JJ\" off the watchlist as \"No Longer Active Threat\" two weeks before a disappearance report. The files don't give JJ's full name."
+    src: [suzanna-chat, pc-employeesinfo, pc-personnel]
+
+  - id: c-acid-cargo
+    title: "PALIMPSEST's lost cargo"
+    kind: inferred
+    thread: lead-compound
+    links: [palimpsest, convoy-blast, dc7-447-x, private-club, fung]
+    text: "PALIMPSEST first sent you after a shipment whose escort was blown apart. Now they say Private Club blew up a convoy carrying their acid batch and moved the cargo to a shuttle, which a Private Club satellite logs as DC7-447-X. Private Club's interrogator drugged Jack with a substance he was \"supposed to help deliver\" and suspects him of a part in \"That convoy that got hit\". It all reads as the same convoy, though no document names 9912-47-L."
+    src: [unknown-chat, incident-9912, unknown-vernon, pc-ghost-site, unknown-cargo]
+
+  - id: c-gargoyle-site
+    title: "The Gargoyle launch site"
+    kind: inferred
+    thread: lead-compound
+    links: [launch-site, fung, jean-flanders, private-club]
+    text: "Jean vanished at a PMC-guarded launch site on Luna, later found sealed and empty. Private Club questioned Jack at a \"Gargoyle\" launch site on Luna about losing \"that girl\", then ordered \"Destroy all evidence and evac\" because the site no longer belonged to them. They are probably the same place."
+    src: [police-report, search-party-report, pc-ghost-site]
+
+  - id: c-emilia-price
+    title: "Emilia's price"
+    kind: inferred
+    thread: lead-compound
+    links: [emilia, zonitch, velluto, convoy-blast, palimpsest]
+    text: "Anton wanted Emilia out of Velluto. To keep her safe, the manager told him to stay out of their business (\"No questions. No routes. No curiosity.\") and said \"the delivery\" was \"Handled.\" Velluto later told him he had already paid in \"Control. Predictability. Silence.\" \"Without realizing it.\" Her file is numbered 7712-EM, PALIMPSEST's lost order was V-7712, and she left for \"external custody\" after it vanished. Anton's silence about the delivery looks like what bought her."
+    src: [backroom-local, velluto-files, velluto-staff]
+
+  - id: c-staged-kidnap
+    title: "The staged kidnapping"
+    kind: inferred
+    thread: lead-compound
+    links: [fung, jean-flanders, launch-site, private-club]
+    text: "Jack says he faked Jean's kidnapping as \"a failed kidnapping attempt with a very unfortunate end\" and lost her at \"that garage near the base\". The search party found her car stripped inside an artificial hill near the launch site, with barrels holding several people's DNA, and the witness saw a man open a hidden garage there. Private Club itself blamed Jack for losing \"that girl\". The garage in the hill is probably where they parted, and the dissolved-body story was the staging."
+    src: [fung-chat, search-party-report, police-report, pc-ghost-site, investigation-result]
+
+  - id: c-semakin-core
+    title: "Who Vladimir really is"
+    kind: open
+    thread: lead-compound
+    links: [semakin, fung, operation-aquarium, core]
+    text: "Vladimir told you he was a 54-year-old garbage disposal manager and the witness at the hill. Your diary already felt he was \"not telling me everything\". Jack now says his organisation has watched the PMCs and Jack himself for months, that he was \"either CORE or an affiliate\", and that Operation Aquarium may explain him."
+    src: [advisor-profiles, diary-ghost-site, fung-chat]
+
+  - id: c-osiris-employer
+    title: "Who you really work for"
+    kind: stated
+    thread: lead-compound
+    links: [osiris, history-unfolded, semakin, aurana, the-hirer]
+    text: "Your contract came from History Unfolded through the Handler, Aurana, and the Hirer was off limits. Vladimir now says History Unfolded is one of Osiris's agencies, that Osiris has watched you to \"come to know you better\", and that \"me or She\" will debrief you on Mars."
+    src: [contract, vladimir-osiris]
+
+  - id: c-aquarium-ai
+    title: "The Aquarium's AI"
+    kind: inferred
+    thread: lead-compound
+    links: [operation-aquarium, g-rack, technofreedom, osiris, semakin]
+    text: "ROSTEK swore the Aquarium was not AI. The interrogator called it a clone of \"an early version of a Holoscene AI\", and Vladimir says Technofreedom was cover to \"acquire the AI prototype and replace it with something much simpler\". So the system that killed the liner was probably the simpler replacement, and the planted \"engineer\" Alexey probably Osiris's man."
+    src: [new-karfagen-disaster, interrogation-protocol, vladimir-osiris]
+
+  - id: c-jean-aurana
+    title: "Jean is Aurana"
+    kind: stated
+    thread: across
+    links: [jean-flanders, aurana, osiris, semakin, the-hirer]
+    text: "The woman Vladimir sent you to find is the Handler who hired you. Jean escaped her father's office, was taken in by a nameless man's group and renamed herself Aurana; Vladimir confirms it and calls the search Osiris's \"introduction and an invitation\"."
+    src: [jean-journal, vladimir-aurana]
+
+  - id: c-jack-handler
+    title: "Who steered Jean"
+    kind: inferred
+    thread: across
+    links: [fung, jean-flanders, douglas-flanders, osiris, usol]
+    text: "An agent's INT-JF reports turned Jean against her father to get at his secrets. Jean blamed Jack, Jack admits he \"had to push her a bit\" while watching her father, and Vladimir calls him a partner agent who worked for someone else. The reports and her rescue reached her through a third party, probably Osiris."
+    src: [int-jf-reports, jean-journal, fung-offer, vladimir-aurana]

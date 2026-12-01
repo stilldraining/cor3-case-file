@@ -1,0 +1,20 @@
+# Objects first met in chapter 18.
+type: object
+items:
+
+  - id: cleaner-bot
+    name: "cleaner_bot_4_2"
+    aliases: [cleaner_bot_4_2, cleaner bot, PurBot 4E, Robot Cleaner]
+    summary: "The Silver Odyssey's PurBot 4E cleaning robot, reachable from your terminal. Act 2's last drive fragment lies at the end of its route."
+    chapter: ch18
+    facts:
+      - { text: "\"Model - PurBot 4E [Code 33R12-85] · Manufacturer - Viibot Automation · Firmware ver. - VP5014697-1809\".", src: cleaner-bot-session }
+      - { text: "Its task list held Charlie's letters to \"Jane\" until you removed them.", src: cleaner-bot-session }
+      - { text: "Direct control shows the passenger deck: three corridors of cabins, an elevator and two ladders. A dropped connection put it on a two-hour cooldown.", src: robot-cleaner-run }
+      - { text: "Its waste goes into the deck's \"Air Support unit\", behind a yellow tech door. Its elevator reaches a locked \"Tech Deck\".", src: robot-cleaner-floor }
+      - { text: "The Tech Deck opened on 19 Nov. Its rooms hold diaries to deliver to your cabin. Too many wrong knocks give error 719, \"[MANUAL CONTROL OVERRIDE]\".", src: robot-cleaner-tech-deck }
+      - { text: "Your own cabin door accepts a carried diary on a knock. Delivering one opened the Silver Odyssey files; delivering the red one restored fragment 20.", src: robot-cleaner-cabin }
+      - { text: "Its elevator later reaches a third floor, the Cargo Deck, where Fetcher_242 works.", src: robot-cleaner-diary-3 }
+      - { text: "The third diary, the yellow one, added a file, record_1043, to the Silver Odyssey files.", src: robot-cleaner-diary-1 }
+      - { text: "On the Cargo Deck it can check containers for free. A Passenger stuff container held a data storage, which your door took for 800 credits and a program, 5CRYPt0L (3).", src: cargo-deck-search }
+    related: [silver-odyssey, charlie, fetcher-242]

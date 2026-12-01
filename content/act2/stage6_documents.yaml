@@ -1,0 +1,174 @@
+# Documents from chapter 11, Act 2 stage 6 (played 2026-11-17).
+type: document
+items:
+
+  - id: backroom-local
+    title: "backroom.local"
+    file: backroom.local
+    path: Terminal › connect backroom.local
+    kind: text
+    chapter: ch11
+    transcript: act2_backroom_local.txt
+    summary: "The Vokrt gang's server. An old password list gives away another server's key, and Anton's private file shows him trying to buy a woman out of Velluto."
+    points:
+      - text: "Files include guns_list_new.xlsx, cash_approx.txt, raid_notes_store.txt, deliveries_rough.csv and velluto_incident_internal.txt. Every file opened costs a terminal attempt; only two were read."
+      - text: "server_passwords_old.txt ends with a password \"not from our server at all! Who thought of writing it down here?\""
+      - text: "That stray password opens the Velluto server."
+        hint: true
+      - text: "Anton's thread with Velluto's manager: \"I want her out … I will pay. More than anyone.\" The manager: \"If you want her safe, you stay out of our business. No questions. No routes. No curiosity.\""
+      - text: "\"What about the delivery?\" \"Handled.\" \"By who?\" \"Professionals.\""
+      - text: "The file opens with a woman's name taken from the velluto.club site."
+        hint: true
+    mentions: [voktr, zonitch, velluto, emilia]
+
+  - id: antonovich-chat
+    title: "Antonovich: a deal"
+    file: Antonovich
+    path: Messenger › Antonovich
+    kind: text
+    chapter: ch11
+    transcript: act2_messenger_antonovich.txt
+    summary: "Anton catches you on his server and threatens you, until you mention Emilia. He swears the Vokrt didn't touch the shipment and hands over the police file on it."
+    points:
+      - text: "\"I'm sending my boys to you right now — they'll beat all that curiosity out of you real quick.\""
+      - text: "\"I already told those freaks that we had nothing to do with it. Do I look like an idiot who'd go against the cartel?\""
+      - text: "The deal: his secret stays secret, and he sends \"Police Incident Report 9912-47-L\"."
+    mentions: [zonitch, emilia, palimpsest, incident-9912]
+
+  - id: incident-9912
+    title: "Incident 9912-47-L: overview"
+    file: incident_overview_report.txt
+    path: Desktop › Police Incident Report 9912-47-L
+    kind: text
+    chapter: ch11
+    transcript: act2_incident_9912_overview.txt
+    summary: "An Outer Transit Patrol report: a transport vehicle blown apart on an unregistered route at 03:18, multiple human remains, no witnesses."
+    points:
+      - text: "Reported by automated traffic sensors and confirmed from orbit. \"The remains of a transport vehicle were found scattered across the site. Multiple human remains\"."
+      - text: "\"Damage pattern is consistent with an explosive event.\" Case pending laboratory results."
+      - text: "This is the lost PALIMPSEST shipment whose escort was \"deconstructed to small pieces\"."
+        inferred: true
+    mentions: [convoy-blast]
+
+  - id: explosives-report
+    title: "Incident 9912-47-L: explosives"
+    file: explosive_materials_forensic_report.txt
+    path: Desktop › Police Incident Report 9912-47-L
+    kind: text
+    chapter: ch11
+    transcript: act2_incident_9912_explosives.txt
+    summary: "The lab's verdict: a professionally made military-grade charge, precisely placed, matching no terrorist, cartel or PMC profile."
+    points:
+      - text: "RDX and PETN in a polymer-bonded matrix; \"inconsistent with improvised explosive devices\"; \"Laboratory-controlled synthesis\"."
+      - text: "\"Directed energy release … Precise charge placement … Pre-calculated detonation geometry\"."
+      - text: "Does not match \"Known terrorist attack profiles … Recent cartel-related explosive incidents … Common PMC operational munitions\"."
+    mentions: [convoy-blast]
+
+  - id: dna-analysis
+    title: "Incident 9912-47-L: DNA analysis"
+    file: dna_fragment_analysis_batch.png
+    path: Desktop › Police Incident Report 9912-47-L
+    kind: image
+    chapter: ch11
+    src: assets/act2/dna_fragment_analysis_batch.jpg
+    thumb: assets/thumbs/act2_dna_fragment_analysis.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/jerkhgjkerhkjdshvkjdfbhkjrh34kj4n6kjehvke/dhg3vhkjerbktrvhcjkdhbkjgfnjkvchdkjbghrjk3.jpg
+    summary: "The Council Forensic Genetics Unit's sheet for the blast: 48 tissue fragments, each with an STR gel lane, none good enough for a full profile."
+    points:
+      - text: "\"STR Profiling / Partial Remains Identification\", 48 samples, FRG-01 to FRG-48."
+      - text: "\"NONE OF THE SAMPLES WERE SUITABLE FOR FULL-PROFILE EXTRACTION … EXTERNAL DATABASE MATCHING WAS NOT PERFORMED\"."
+      - text: "Opening it sets off a hint about four groups of radio signals."
+        hint: true
+    mentions: [convoy-blast]
+
+  - id: signal-hint
+    title: "Hint: four signal groups"
+    file: (notification)
+    path: Notifications
+    kind: text
+    chapter: ch11
+    transcript: act2_hint_signal_groups.txt
+    summary: "A game hint on how to build the address and password of a closed server from four groups of radio signals."
+    points:
+      - text: "\"Result: connect [section1][section2][section3] --password=[password]\"."
+        hint: true
+    mentions: []
+
+  - id: unknown-radio
+    title: "Unknown: closed channels"
+    file: Unknown
+    path: Messenger › Unknown
+    kind: text
+    chapter: ch11
+    transcript: act2_messenger_unknown_radio.txt
+    summary: "You ask PALIMPSEST for the escort's dossiers. They say the operative data travels on a closed radio channel, and retune a transmitter so your terminal can hear it."
+    points:
+      - text: "\"You might as well ask for access to the main CORE server… Their servers are scattered\"."
+    mentions: [palimpsest, core]
+
+  - id: privateclub-node
+    title: "Velluto and the PrivateClub node"
+    file: velluto / PrivateClubID…employeesinfo
+    path: Terminal › connect velluto, connect PrivateClub…
+    kind: text
+    chapter: ch11
+    transcript: act2_velluto_privateclub_terminal.txt
+    summary: "You get into Velluto's server and Private Club PMC's employee node. Opening the employee files cuts you off, and fragment 12 comes back."
+    points:
+      - text: "Velluto's server has security, suppliers, logistics, staff, incidents, correspondence, finance and archive folders. You download an encrypted intercepted message."
+      - text: "The PrivateClub node holds employees_info, biometric_data and dna_registry."
+      - text: "Its address and password are decoded from four groups of closed-channel radio signals."
+        hint: true
+    mentions: [velluto, private-club]
+
+  - id: unknown-breach
+    title: "Unknown: you opened the door"
+    file: Unknown
+    path: Messenger › Unknown
+    kind: text
+    chapter: ch11
+    transcript: act2_messenger_unknown_breach.txt
+    summary: "PALIMPSEST used your breach to take what they needed from Private Club. In return: Jean's \"boyfriend\" worked for Private Club PMC and betrayed them."
+    points:
+      - text: "\"You made a breach, we followed. And got what we needed.\""
+      - text: "One of the escort survived and \"tried to burn the bridges\"; \"We will find him and talk to him. Or our friends will.\""
+      - text: "\"she is connected to the Private Club PMC. Her \"boyfriend\", or whomever he is, was working for them. And we think that he backstabbed his employer somehow.\""
+      - text: "Next: their site, Private-Club.PMC.corie, once the route is stabilised from the terminal."
+    mentions: [palimpsest, private-club, jean-flanders, convoy-blast]
+
+  - id: stream-0x4f9e
+    title: "STREAM_0X4F9E"
+    file: STREAM_0X4F9E
+    path: MR-7 › EVID-CIS-MAIN-C2R1856.2
+    kind: image
+    chapter: ch11
+    date: { sort: "2110", label: "2110" }
+    src: assets/act2/stream_0x4f9e.png
+    thumb: assets/thumbs/act2_stream_0x4f9e.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/200/timelines/1/ashjgkewhkjdhkjthkjvdshvjkdfhckj4343jkhgk4223kjh.png
+    summary: "Fragment 12, restored when the Private Club node dropped your connection: a dark, torn frame with the words \"ISLAND SPACE CONTROL\"."
+    points:
+      - text: "Historical Time 2110."
+      - text: "Faint text near the bottom, partly mirrored, reads \"ISLAND SPACE CONTROL\"."
+      - text: "The 2092 FARSIGHT entry in Infinite Memory mentions \"the Island\". This may be the same place."
+        inferred: true
+    mentions: [mr7-reader]
+
+  - id: intercepted-message
+    title: "intercepted_message.raw"
+    file: intercepted_message.raw
+    path: Terminal › velluto › suppliers › intercepted_message.raw
+    kind: image
+    chapter: ch11
+    src: assets/act2/intercepted_message.png
+    thumb: assets/thumbs/act2_intercepted_message.jpg
+    cdn: https://cdn.cor3.gg/corie/loops/acts/2/jerkhgjkerhkjdshvkjdfbhkjrh34kj4n6kjehvke/fdhklerj43jklhkjgfhkjberwcjkerjblnewjkgsajvhdfjv.png
+    summary: "A message from Velluto's suppliers folder, downloaded to your desktop and written entirely in an invented script: a three-line header, then seven paragraphs."
+    points:
+      - text: "Opening the file in Velluto's terminal downloads it to the desktop; it opens there as an image."
+      - text: "It is laid out like a mail: three header lines with colons, then seven paragraphs ending in \"!\", \"?\" and \"…\". Quoted words appear in two places."
+      - text: "Kept in the suppliers folder, beside Velluto's analysis of PALIMPSEST: probably a message between PALIMPSEST and someone it supplies, intercepted by Velluto."
+        inferred: true
+      - text: "Players haven't fully solved it. The wiki's partial letter substitution (\"based on guesses\") gives fragments such as PALIMPSEST, SERHIO, DATA CORRUPT, VELLUTO and BACCROOM.LOCAL."
+        hint: true
+    mentions: [velluto]

@@ -1,0 +1,15 @@
+# Objects first met in chapter 13.
+type: object
+items:
+
+  - id: black-sun
+    name: "The Black sun (Schwarze Sonne)"
+    aliases: [Black sun, Black Sun, black sun, Schwarze Sonne]
+    summary: "A microwave \"neural modifier\" meant to make people submissive. In practice it erases them. Its makers want it placed at a target location, unnoticed."
+    chapter: ch13
+    facts:
+      - { text: "\"a microwave emitter that can affect a human's brain, turning him into a submissive half-slave\"; range 10 to 20 meters.", src: pc-sonne-supplemental }
+      - { text: "Its power cell comes \"from their Martian research facility\".", src: pc-sonne-supplemental }
+      - { text: "Tampered with in transit, it ran in \"cleanse\" mode. \"We need control.\"", src: pc-sonne-4 }
+      - { text: "\"It erases one’s self. People become empty, dead inside.\"", src: pc-sonne-5 }
+    related: [feud, zonge, packston, gamma-party]

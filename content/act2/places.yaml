@@ -1,0 +1,17 @@
+type: place
+items:
+
+  - id: launch-site
+    name: "The private launch site"
+    aliases: [private launch site, launch site]
+    summary: "A PMC-guarded spaceport on Luna, behind privacy jammers, where a missing woman's trail ends. A hidden garage sits in a hill nearby."
+    chapter: ch8
+    facts:
+      - { text: "\"private property and protected by the local [REDACTED] PMC. Access is restricted without a warrant.\"", src: police-report }
+      - { text: "Drones couldn't scan inside \"because of the privacy protection jammers\".", src: police-report }
+      - { text: "Nearby, a rock opens an \"artificial hill\" garage after \"Please state your name and rank\".", src: police-report }
+      - { text: "Inside the hill: the stripped car and barrels with traces of several people's DNA.", src: search-party-report }
+      - { text: "Now sealed, with no personnel; its security system \"requires additional codes for access\".", src: search-party-report }
+      - { text: "Jean Flanders's DNA was on the barrels; acid likely dissolved her body.", src: investigation-result }
+      - { text: "Private Club interrogated Jack Fung at \"Luna, “Gargoyle” launch site\", then ordered \"This site does not belong to us any more. Destroy all evidence and evac.\" Probably this site, found sealed and empty.", src: pc-ghost-site, inferred: true }
+    related: [luna, flanders, semakin, jean-flanders, the-tantrum, fung, private-club]
